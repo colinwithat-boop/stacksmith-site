@@ -99,6 +99,13 @@ morning).
   ~600 a run) and Scryfall's bulk data (the set code and collector number
   in a product's name name the printing; the pure parsing and matching is
   `scripts/hareruya-data.mjs`, checked by `scripts/hareruya-data-check.mjs`).
+  Two promo families are filed under no set of their own and match by
+  their one foil printing of the name across Scryfall's sets of the
+  family (`matchPromoFamily`): the Planeswalker Championship / Players'
+  Showcase promos (`pwcs`; Hareruya's "(PWCS)", "(PWFM)" or
+  "(プレインズウォーカー・シリーズ)" under [流星マーク]) and the judge gifts
+  (`jgp`, `g99` to `p23`; the code [ジャッジ褒賞] or a "(ジャッジ褒賞)"
+  note, whose "2007年版" picks the year's set).
   Hareruya is read once a day: the prices workflow builds only when the
   live `cards.json` is over 20 hours old (or its `hareruya` input is
   ticked) and republishes the live files otherwise. Never committed. By
@@ -110,8 +117,10 @@ morning).
   `https://www.bigweb.co.jp/ja/products/mtg/cardViewer/<product>`. Built by
   `scripts/build-bigweb.mjs` from Bigweb's own product API
   (api.bigweb.co.jp, JSON, 100 listings a page: the set list once, every
-  set whose code names a Scryfall set page by page, the sealed goods
-  whole; one request every 0.4 s, ~2,800 a run). A variant printing's
+  set whose code names a Scryfall set page by page, and the promo sets
+  pJGP (judge gifts) and Promos (of which only the listings whose comment
+  names PWCS, PWFM or PWS, the `pwcs` promos, are matched), the sealed
+  goods whole; one request every 0.4 s, ~2,800 a run). A variant printing's
   listing carries its collector number ("(363"), a plain one matches by
   name within the set, a double-sided token by both names; the parsing
   and matching is `scripts/bigweb-data.mjs`, checked by

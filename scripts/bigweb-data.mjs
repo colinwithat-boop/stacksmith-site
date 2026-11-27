@@ -17,7 +17,7 @@
 //                  Scryfall's with a suffix for a part of the set
 //   is_box         a sealed product (a blank condition), named
 //                  "日本語版 ファウンデーションズ コレクター・ブースターBOX（12パック入）"
-import { buildScryfallIndex, isPromoCode, matchSealed, nameKey, normalizeNumber, normalizeSetCode, parseSealedName } from './hareruya-data.mjs';
+import { buildScryfallIndex, isPromoCode, matchPromoFamily, matchSealed, nameKey, normalizeNumber, normalizeSetCode, parseSealedName } from './hareruya-data.mjs';
 
 export { buildScryfallIndex };
 
@@ -28,6 +28,16 @@ export { buildScryfallIndex };
 const SUFFIX_SETS = { TSB: 'tsb' };
 
 /**
+ * Bigweb's promo cardsets that hold a promo family (hareruya-data's
+ * matchPromoFamily): pJGP (ジャッジ褒賞) the judge gifts, and Promos (その他
+ * のプロモ), where a listing is a Planeswalker Championship / Players'
+ * Showcase promo only when its comment names the event ("PWCS2022
+ * Autumn", "PWFM2024 Spring", "PWS 2025 Summer"); the rest of Promos is
+ * nothing the files can price.
+ */
+const FAMILY_CARDSETS = { PJGP: 'judge', PROMOS: 'pwcs' };
+
+/**
  * Bigweb's set code as Scryfall's: the base code (its own aliases through
  * normalizeSetCode) and the suffix, which names a part of the set (BF the
  * Booster Fun printings, EX extended art, JP Japanese alternate art, CMD
@@ -36,6 +46,8 @@ const SUFFIX_SETS = { TSB: 'tsb' };
 export function bigwebSet(raw) {
   const code = String(raw ?? '').trim().replace(/\.$/, '');
   if (!code) return { set: '', variant: '', raw: code };
+  const family = FAMILY_CARDSETS[code.toUpperCase()];
+  if (family) return { set: '', variant: '', raw: code, family };
   const m = code.match(/^([^_]+)(?:_(.+))?$/);
   const base = m ? m[1] : code;
   const variant = m && m[2] ? m[2].toUpperCase() : '';
@@ -43,6 +55,12 @@ export function bigwebSet(raw) {
   // "pPRE", "pFNM": promo listings with no set of their own.
   if (/^p[A-Z]+$/.test(base)) return { set: '', variant, raw: code };
   return { set: normalizeSetCode(base), variant, raw: code };
+}
+
+/** Whether the build reads a Bigweb cardset: its code names a Scryfall set in `sets`, or it holds a promo family. */
+export function bigwebSetIsRead(raw, sets) {
+  const b = bigwebSet(raw);
+  return Boolean(b.family) || (Boolean(b.set) && sets.has(b.set));
 }
 
 const VARIANT_SUFFIXES = new Set(['BF', 'EX', 'JP', 'ALT', 'BLK', 'HO', 'VIP', 'RA']);
@@ -82,9 +100,21 @@ export function parseBigwebSingle(item) {
   // An etched foil is a 特殊FOIL whose comment says so ("105<br>Etched Foil").
   const etched = /エッチング|etched/i.test(`${condition} ${item.sale_words ?? ''} ${comment}`);
   const finish = etched ? 'etched' : /FOIL/i.test(condition) ? 'foil' : 'nonfoil';
-  const { set, variant, raw } = bigwebSet(item.cardset?.slip ?? item.cardset?.code);
+  const { set, variant, raw, family: cardsetFamily } = bigwebSet(item.cardset?.slip ?? item.cardset?.code);
+  // A promo family's listing (FAMILY_CARDSETS); a judge gift's year from
+  // "2008年版", "ジャッジプロモ2015", "Judge Academy 2023" or the name's
+  // "(2018)" (read above as a number).
+  let family = null;
+  let year = null;
+  if (cardsetFamily === 'pwcs') family = /\bPW(?:CS|FM|S)\s*\d{4}/i.test(comment) ? 'pwcs' : null;
+  else if (cardsetFamily === 'judge') {
+    family = 'judge';
+    const y = comment.match(/(\d{4})年版|ジャッジプロモ\s*(\d{4})|Judge Academy\s*(\d{4})/i);
+    if (y) year = Number(y[1] ?? y[2] ?? y[3]);
+    else if (/^(19|20)\d\d$/.test(String(number ?? ''))) year = Number(number);
+  }
   const stock = !item.is_sold_out && !item.is_preorder_item && Number(item.stock_count) > 0;
-  return { product: Number(item.id), name, faces, nameJa: String(item.fname ?? ''), number, lang, finish, price, stock, set, variant, rawSet: raw };
+  return { product: Number(item.id), name, faces, nameJa: String(item.fname ?? ''), number, lang, finish, price, stock, set, variant, rawSet: raw, family, year };
 }
 
 /**
@@ -97,6 +127,7 @@ export function parseBigwebSingle(item) {
  */
 export function matchBigwebSingle(parsed, index) {
   if (!parsed) return { id: null, why: 'not a single' };
+  if (parsed.family) return matchPromoFamily(parsed, [parsed.name], index);
   const set = parsed.set;
   if (!set) return { id: null, why: 'no set code' };
   // A token: named so, or a double-sided one (two names), or filed in a

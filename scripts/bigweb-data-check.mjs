@@ -2,9 +2,10 @@
 // Bigweb's product API answers them (2026-10-10):
 //   node scripts/bigweb-data-check.mjs
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import { buildScryfallIndex, matchSealed } from './hareruya-data.mjs';
-import { bigwebSet, matchBigwebSealed, matchBigwebSingle, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
+import { bigwebSet, bigwebSetIsRead, matchBigwebSealed, matchBigwebSingle, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
 
 let passed = 0;
 const check = (name, fn) => {
@@ -86,6 +87,42 @@ check('a match: by number, by the one name, by the kind the suffix names; the re
   assert.equal(m({ name: 'Counterspell', cardset: { slip: 'FDN' } }).why, 'name not in the set');
   assert.equal(m({ name: 'Lightning Bolt(999', cardset: { slip: 'FDN' } }).id, 'bolt-fdn', 'a number not in the set falls back to the name');
   assert.equal(m({ name: 'Counterspell(216', cardset: { slip: 'FDN' } }).id, null, 'a number whose printing has another name is not trusted');
+});
+
+const promo = JSON.parse(readFileSync(new URL('./fixtures/promo-families-2026-11-27.json', import.meta.url), 'utf8'));
+const promoIndex = buildScryfallIndex(promo.printings);
+
+check('2026-11-27: pJGP and the PWCS listings of Promos are read and match their one foil printing', () => {
+  assert.equal(bigwebSet('pJGP').family, 'judge');
+  assert.equal(bigwebSet('Promos').family, 'pwcs');
+  assert.equal(bigwebSet('pJGP').set, '', 'never a set of its own');
+  const sets = new Set(['fra']);
+  assert.equal(bigwebSetIsRead('pJGP', sets), true);
+  assert.equal(bigwebSetIsRead('Promos', sets), true);
+  assert.equal(bigwebSetIsRead('FRA_BF', sets), true);
+  assert.equal(bigwebSetIsRead('pPRE', sets), false, 'other promo sets are still skipped');
+  assert.equal(bigwebSetIsRead('pFNM', sets), false);
+  assert.equal(bigwebSetIsRead('pMPR', sets), false);
+  assert.equal(bigwebSetIsRead('XYZ', sets), false);
+  for (const it of promo.bigweb) {
+    const parsed = parseBigwebSingle(it);
+    assert.equal(parsed ? matchBigwebSingle(parsed, promoIndex).id : null, it.expected, `${it.id} ${it.name} [${it.comment}]`);
+  }
+  const p = (o) => parseBigwebSingle(item({ condition: FOIL_NM, language: JP, ...o }));
+  assert.equal(p({ name: 'The Wandering Emperor', cardset: { slip: 'Promos' }, comment: 'PWCS2022 Autumn' }).family, 'pwcs');
+  assert.equal(p({ name: 'Inti, Seneschal of the Sun', cardset: { slip: 'Promos' }, comment: '2 PWS 2025 Summer ' }).family, 'pwcs');
+  assert.equal(p({ name: 'Flame Slash', cardset: { slip: 'Promos' }, comment: 'Store Championship' }).family, null);
+  assert.equal(matchBigwebSingle(p({ name: 'Flame Slash', cardset: { slip: 'Promos' }, comment: 'Store Championship' }), promoIndex).why, 'no set code');
+  const vt = p({ name: 'Vampiric Tutor (2018)', cardset: { slip: 'pJGP' }, comment: 'なんば店で展示中 2018年版' });
+  assert.equal(vt.name, 'Vampiric Tutor');
+  assert.equal(vt.year, 2018);
+  assert.equal(p({ name: 'Vampiric Tutor (2018)', cardset: { slip: 'pJGP' }, comment: '' }).year, 2018, "the name's (2018) is a year, not a number");
+  assert.equal(p({ name: 'Wasteland', cardset: { slip: 'pJGP' }, comment: 'ジャッジプロモ2015　' }).year, 2015);
+  assert.equal(matchBigwebSingle(p({ name: 'Vindicate', cardset: { slip: 'pJGP' }, comment: '' }), promoIndex).why, 'several printings in the promo family');
+  assert.equal(matchBigwebSingle(p({ name: "Gaea's Cradle", cardset: { slip: 'pJGP' }, condition: NM }), promoIndex).why, 'promo family listing not foil');
+  const cells = pickBigwebPrices(promo.bigweb.map((it) => parseBigwebSingle(it)).filter(Boolean).map((s) => ({ ...s, id: matchBigwebSingle(s, promoIndex).id })));
+  assert.equal(cells.get('6e0602c9-ee32-4aa1-a6e7-3b92e3d90152|ja|foil').price, 80000, 'The Wandering Emperor PWCS #2022-4');
+  assert.equal(cells.get('9a3cccac-c826-41ad-b595-4d53db1ab8fa|en|foil').price, 1200000, "Gaea's Cradle JGP #3, NM only");
 });
 
 check('the cheapest in stock per printing, language and finish, else the cheapest listed', () => {

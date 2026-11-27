@@ -17,9 +17,11 @@
 //
 // Read through Bigweb's own product API (api.bigweb.co.jp, JSON, 100
 // listings a page; its site calls it the same way): the set list once,
-// then every set whose code names a Scryfall set, page by page, and the
-// sealed goods (is_box=1) whole. One request every SPACING_MS with an
-// identifying User-Agent, about 2,800 requests a run (~20 minutes), and a
+// then every set whose code names a Scryfall set, and the two promo sets
+// that hold a promo family (pJGP, Promos: bigweb-data's FAMILY_CARDSETS),
+// page by page, and the sealed goods (is_box=1) whole. One request every
+// SPACING_MS with an identifying User-Agent, about 2,800 requests a run
+// (~20 minutes; the promo sets add about ten), and a
 // run only when the live file is older than MAX_AGE_H hours (or
 // FORCE=true); any other run republishes the live files. A run that fails
 // leaves the live files as they are (the workflow's keep step). NM copies
@@ -40,7 +42,7 @@ import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
 
 import { cardRows, cardsBody, scryfallCardSummary, sealedBody } from './hareruya-data.mjs';
-import { bigwebSet, buildScryfallIndex, matchBigwebSealed, matchBigwebSingle, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
+import { bigwebSetIsRead, buildScryfallIndex, matchBigwebSealed, matchBigwebSingle, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
@@ -206,14 +208,14 @@ const sets = await cardSets();
 const index = buildScryfallIndex(await scryfall);
 console.log(`${sets.length} card sets at Bigweb, ${index.byNumber.size} paper printings from Scryfall`);
 
-// Singles: the sets whose code names a Scryfall set (supplies, promos
-// with no set and unknown codes are skipped and reported).
+// Singles: the sets whose code names a Scryfall set, and the promo-family
+// sets (supplies, other promos with no set and unknown codes are skipped
+// and reported).
 const unknownSets = [];
 const singles = [];
 let setsRead = 0;
 for (const set of sets) {
-  const { set: code } = bigwebSet(set.code);
-  if (!code || !index.sets.has(code)) {
+  if (!bigwebSetIsRead(set.code, index.sets)) {
     unknownSets.push({ id: set.id, code: set.code, name: set.name });
     continue;
   }

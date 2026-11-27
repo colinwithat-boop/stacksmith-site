@@ -218,6 +218,47 @@ check('feedback #12: explicit Spotlight Series event prices the pictured Cloud #
   assert.equal(matchSingle(unnamed, 'Cloud, Midgar Mercenary', feedbackIndex).id, null);
 });
 
+const promo = JSON.parse(readFileSync(new URL('./fixtures/promo-families-2026-11-27.json', import.meta.url), 'utf8'));
+const promoIndex = buildScryfallIndex(promo.printings);
+
+check('2026-11-27: PWCS and judge gift promos match their one foil printing; their neighbours keep theirs', () => {
+  for (const d of promo.listings) {
+    const parsed = parseSingleName(d.product_name);
+    assert.equal(matchSingle(parsed, d.card_name, promoIndex).id, d.expected, d.product_name);
+  }
+  const p = (name) => parseSingleName(name);
+  assert.equal(p('【Foil】《放浪皇/The Wandering Emperor》(PWCS)[流星マーク] 白').family, 'pwcs');
+  assert.equal(p('【Foil】《華やいだエルズペス/Elspeth Resplendent》(PWFM)[流星マーク] 白').family, 'pwcs');
+  assert.equal(p('【Foil】《勝利の楽士/Voice of Victory》(プレインズウォーカー・シリーズ)[流星マーク] 白').family, 'pwcs');
+  assert.equal(p('【Foil】■ボーダーレス■《永遠の放浪者/The Eternal Wanderer》(その他プロモ)[流星マーク] 白').family, null, 'the bare shooting-star mark is no family');
+  const cradle = p("【Foil】《ガイアの揺籃の地/Gaea's Cradle》(ジャッジ褒賞)[USG-P] 土地");
+  assert.equal(cradle.family, 'judge');
+  assert.equal(cradle.year, null);
+  assert.equal(cradle.finish, 'foil');
+  assert.equal(p('【Foil】《名誉回復/Vindicate》(2007年版ジャッジ褒賞)[DCIマーク] 金').year, 2007);
+  assert.equal(p('【Foil】《悪魔の教示者/Demonic Tutor》(2020年版)[ジャッジ褒賞] 黒').year, 2020);
+  assert.equal(p('【Foil】《火薬樽/Powder Keg》(褒賞プログラム)[DCIマーク] 茶').family, null, 'Player Rewards is not a judge gift');
+  assert.equal(p('(褒賞プログラム)■テキストレス■《調和/Harmonize》[PWシンボル付き再版] 緑R').family, null, 'a List reprint stays The List');
+  // Why the refused ones are refused.
+  const why = (name, card) => matchSingle(p(name), card, promoIndex).why;
+  assert.equal(why('【Foil】■フルアート■《平地/Plains》(Illus.Terese Nielsen)[ジャッジ褒賞] 土地', 'Plains'), 'several printings in the promo family');
+  assert.equal(why('《ケンタウルストークン/Centaur Token》(RTR)[ジャッジ褒賞] 緑', 'Centaur Token'), 'promo family listing not foil');
+  assert.equal(why('《放浪皇/The Wandering Emperor》(PWCS)[流星マーク] 白', 'The Wandering Emperor'), 'promo family listing not foil');
+  assert.equal(why('【Foil】《名誉回復/Vindicate》(ジャッジ褒賞)[DCIマーク] 金', 'Vindicate'), 'several printings in the promo family', 'two years and none given');
+  assert.equal(why('【Foil】《名誉回復/Vindicate》(2024年版ジャッジ褒賞)[流星マーク] 金', 'Vindicate'), 'name not in the promo family', 'a year with no set never widens to the others');
+  assert.equal(why('【Foil】《ヴェールのリリアナ/Liliana of the Veil》(ジャッジ褒賞)[流星マーク] 黒', 'Liliana of the Veil'), 'name not in the promo family', 'never another family or the base set');
+  assert.equal(why('【Foil】■ファイレクシア語■《大修道士、エリシュ・ノーン/Elesh Norn, Grand Cenobite》(ジャッジ褒賞)[流星マーク] 白', 'Elesh Norn, Grand Cenobite'), 'Phyrexian-language promo');
+  // The prices land in the foil cells of the promo printing only.
+  const docs = promo.listings.map((d) => {
+    const parsed = parseSingleName(d.product_name);
+    return { ...d, parsed, id: matchSingle(parsed, d.card_name, promoIndex).id };
+  });
+  const cells = pickPrices(docs);
+  assert.equal(cells.get('6e0602c9-ee32-4aa1-a6e7-3b92e3d90152|ja|foil').price, 90000, 'The Wandering Emperor PWCS #2022-4');
+  assert.equal(cells.get('9a3cccac-c826-41ad-b595-4d53db1ab8fa|en|foil').price, 1200000, "Gaea's Cradle JGP #3");
+  assert.equal([...cells.keys()].filter((k) => k.startsWith('9a3cccac')).length, 1, 'the foil English cell only');
+});
+
 check('the Scryfall summary keeps paper cards and marks special printings', () => {
   assert.equal(scryfallCardSummary({ id: 'x', set: 'fra', digital: true }), null);
   const s = scryfallCardSummary({ id: 'x', set: 'fra', collector_number: '343', name: 'N', card_faces: [{ name: 'A' }, { name: 'B' }], frame_effects: ['showcase'] });

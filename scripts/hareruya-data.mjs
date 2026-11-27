@@ -178,13 +178,62 @@ export function parseSingleName(name) {
   // the explicit event name identifies Spotlight Series (feedback #12,
   // Cloud #4); never map every [流星マーク] listing to that set.
   if ((code === '流星マーク' || code === 'その他プロモ') && /\(スポットライトシリーズプロモ\)/.test(s)) code = 'PSPL';
+  // Promo families filed under no set of their own (matchPromoFamily):
+  // the Planeswalker Championship / Players' Showcase promos, by their
+  // explicit event note under the shooting-star mark; the judge gifts,
+  // by the code ジャッジ褒賞 or a "(ジャッジ褒賞)" / "(2007年版ジャッジ
+  // 褒賞)" note under whatever code (DCIマーク, 流星マーク, USG-P,
+  // 旧枠プロモ ...). The year, when given, names the year's set.
+  let family = null;
+  let year = null;
+  if ((code === '流星マーク' || code === 'その他プロモ') && /\((PWCS|PWFM|プレインズウォーカー・シリーズ)\)/.test(s)) family = 'pwcs';
+  else if (code === 'ジャッジ褒賞' || /\((\d{4}年版)?ジャッジ褒賞\)/.test(s)) {
+    family = 'judge';
+    const y = s.match(/\((\d{4})年版/);
+    year = y ? Number(y[1]) : null;
+  }
   // The names: every 《ja/en》, the English after the last '/'.
   const faces = [...s.matchAll(/《([^》]*)》/g)].map((m) => m[1]);
   const english = faces.map((f) => {
     const i = f.lastIndexOf('/');
     return (i >= 0 ? f.slice(i + 1) : f).trim();
   });
-  return { finish, number, code, frames, tags, english, lot: false };
+  return { finish, number, code, frames, tags, english, lot: false, family, year };
+}
+
+/**
+ * Scryfall's judge gift sets by year (Judge Gift Cards 1998 to 2023), and
+ * the sets of each promo family a shop files under no set of its own.
+ */
+export const JUDGE_GIFT_SETS = {
+  1998: 'jgp', 1999: 'g99', 2000: 'g00', 2001: 'g01', 2002: 'g02', 2003: 'g03', 2004: 'g04', 2005: 'g05', 2006: 'g06', 2007: 'g07',
+  2008: 'g08', 2009: 'g09', 2010: 'g10', 2011: 'g11', 2012: 'j12', 2013: 'j13', 2014: 'j14', 2015: 'j15', 2016: 'j16', 2017: 'j17',
+  2018: 'j18', 2019: 'j19', 2020: 'j20', 2021: 'pj21', 2022: 'p22', 2023: 'p23',
+};
+export const PROMO_FAMILY_SETS = { pwcs: ['pwcs'], judge: Object.values(JUDGE_GIFT_SETS) };
+
+/**
+ * The Scryfall printing a promo-family listing is: the one printing of the
+ * name across the family's sets (the year's set alone when the listing
+ * gives a judge gift's year). The shops' numbers for these are their own
+ * (a season's ordinal, a year) and are never read. Every printing in these
+ * families is foil, so a listing that is not foil matches nothing, and two
+ * printings of the name (Vindicate 2007 and 2013, the 2014 and 2023
+ * full-art basics) with no year to choose match nothing either: no price
+ * is better than another printing's.
+ */
+export function matchPromoFamily({ family, year = null, finish }, names, index) {
+  const all = PROMO_FAMILY_SETS[family];
+  if (!all) return { id: null, why: `unknown promo family ${family}` };
+  if (finish !== 'foil') return { id: null, why: 'promo family listing not foil' };
+  const sets = family === 'judge' && year ? [JUDGE_GIFT_SETS[year]].filter(Boolean) : all;
+  for (const n of names.filter(Boolean)) {
+    const hits = new Map();
+    for (const s of sets) for (const h of index.byName.get(`${s}|${nameKey(n)}`) ?? []) hits.set(h.id, h);
+    if (hits.size === 1) return { id: [...hits.keys()][0], why: null };
+    if (hits.size > 1) return { id: null, why: 'several printings in the promo family' };
+  }
+  return { id: null, why: 'name not in the promo family' };
 }
 
 /** A collector number as both sides compare it: leading zeros off the digits, '★' kept, letters lower-cased. */
@@ -214,6 +263,13 @@ export function nameKey(name) {
  */
 export function matchSingle(parsed, cardName, index, hareruyaSet = '') {
   if (!parsed) return { id: null, why: 'lot' };
+  // A promo family is matched within its own sets only, never the set its
+  // code names (a judge gift's USG-P is not Urza's Saga's promos).
+  if (parsed.family) {
+    // A Phyrexian-language copy is not the English printing's price.
+    if (parsed.frames.some((f) => /ファイレクシア語/.test(f))) return { id: null, why: 'Phyrexian-language promo' };
+    return matchPromoFamily(parsed, [cardName, ...parsed.english], index);
+  }
   let set = normalizeSetCode(parsed.code);
   if (!set && SET_BY_HARERUYA_NAME[hareruyaSet]) set = SET_BY_HARERUYA_NAME[hareruyaSet];
   if (!set) return { id: null, why: 'no set code' };
