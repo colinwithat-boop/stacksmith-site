@@ -2,14 +2,6 @@
  "v": 1,
  "db": "cards-v13.db",
  "sets": {
-  "nau": {
-   "count": 24,
-   "bundleCount": 0,
-   "scryfallCount": 24,
-   "cards": "nau.json",
-   "sigs": "nau.bin",
-   "records": 24
-  },
   "nac": {
    "count": 4,
    "bundleCount": 0,
@@ -17,6 +9,14 @@
    "cards": "nac.json",
    "sigs": "nac.bin",
    "records": 4
+  },
+  "nau": {
+   "count": 24,
+   "bundleCount": 0,
+   "scryfallCount": 24,
+   "cards": "nau.json",
+   "sigs": "nau.bin",
+   "records": 24
   },
   "pw27": {
    "count": 4,
@@ -146,29 +146,29 @@
    "bytes": 2710
   },
   "ja": {
-   "file": "ja-de7398657df240c3a70cd86f697d707cbd6730e232671214569928e214281d7c.json",
-   "version": "de7398657df240c3a70cd86f697d707cbd6730e232671214569928e214281d7c",
-   "bytes": 315515
+   "file": "ja-54e7d251bda5c202f44a133d3b3a8d98c9ac07c077b24ca8dfd1259b168600d0.json",
+   "version": "54e7d251bda5c202f44a133d3b3a8d98c9ac07c077b24ca8dfd1259b168600d0",
+   "bytes": 351015
   },
   "de": {
-   "file": "de-fed1cb7e5d6fa77b2201e64fff8147acaa61b09e46d79a15e4401422bc12ffdb.json",
-   "version": "fed1cb7e5d6fa77b2201e64fff8147acaa61b09e46d79a15e4401422bc12ffdb",
-   "bytes": 257034
+   "file": "de-be5fb5f6ccdd3f979913646f47d00a83b7981d12fd083ccb5d1090c1458700bc.json",
+   "version": "be5fb5f6ccdd3f979913646f47d00a83b7981d12fd083ccb5d1090c1458700bc",
+   "bytes": 286038
   },
   "fr": {
-   "file": "fr-1e428466cb98b18cd275c2daa30925fa17384f486496c033dd393b36f54e3ceb.json",
-   "version": "1e428466cb98b18cd275c2daa30925fa17384f486496c033dd393b36f54e3ceb",
-   "bytes": 259006
+   "file": "fr-837d386f8a9630746bf02c2ab79dcae85a353861701ddd2cb1620686c86998c4.json",
+   "version": "837d386f8a9630746bf02c2ab79dcae85a353861701ddd2cb1620686c86998c4",
+   "bytes": 288205
   },
   "es": {
-   "file": "es-051dd931ae2191067067ba09a261754e29a2ae131bd091a361db46b2692ffca9.json",
-   "version": "051dd931ae2191067067ba09a261754e29a2ae131bd091a361db46b2692ffca9",
-   "bytes": 229408
+   "file": "es-7c821a84afde922875b6d5ad0e916caa029354c7d54f755c615a3d6baebdcde2.json",
+   "version": "7c821a84afde922875b6d5ad0e916caa029354c7d54f755c615a3d6baebdcde2",
+   "bytes": 257298
   },
   "it": {
-   "file": "it-27383024a5a7fe04a9bddca17c20e99f62f1431e2e1b6deb62534bbd419adea5.json",
-   "version": "27383024a5a7fe04a9bddca17c20e99f62f1431e2e1b6deb62534bbd419adea5",
-   "bytes": 229180
+   "file": "it-58a8f51c8475ebf4712bb94c07371af034a92314141cd9ca24cb9811f812f696.json",
+   "version": "58a8f51c8475ebf4712bb94c07371af034a92314141cd9ca24cb9811f812f696",
+   "bytes": 256850
   },
   "pt": {
    "file": "pt-72ab0ad4a64e148709b10ebdc6de987a295b55d4d79e992d0e6a178446f56ae5.json",
