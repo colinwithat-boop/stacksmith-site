@@ -8,7 +8,7 @@
 //    nothing more (code, English name, date, cards so far, icon URL).
 //  - Scryfall's card search on e:sld: the Secret Lair cards from a few
 //    weeks back to the newest announced, with their sale day (released_at,
-//    the US day) and a small picture.
+//    the US day) and a small picture (under its WebP name, currentImageUrl).
 //  - MTGJSON's SLD.json (MIT): each card's drop name (`subsets`).
 // Grouping: by sale day, then by drop name. A card with no drop name whose
 // neighbours on both sides (collector numbers n-1 and n+1, the same day)
@@ -79,9 +79,26 @@ export function searchUrl(numbers) {
   return `https://scryfall.com/search?q=${encodeURIComponent(q)}&unique=prints`;
 }
 
-/** A card's small picture from a Scryfall card object (the front face of a two-faced one). */
+/**
+ * A card picture URL under Scryfall's current image names: an old name
+ * (small, normal, large, png, art_crop or border_crop, .jpg or .png) comes
+ * back as the WebP name at the same pixel size, keeping any `?<timestamp>`;
+ * anything else comes back unchanged. The old JPEG and PNG names stop
+ * serving after 2027-01-01 (Scryfall's blog, 2026-10-14). The same mapping
+ * as the app's currentScryfallImageUrl (lib/scryfallImage.ts): installed
+ * apps from 2.1.3 down draw this URL as it is, newer ones rewrite it too.
+ */
+export function currentImageUrl(uri) {
+  const m = /^https:\/\/cards\.scryfall\.io\/(small|normal|large|png|art_crop|border_crop)\/(front|back)\/([0-9a-f])\/([0-9a-f])\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.(?:jpg|png)(\?.*)?$/.exec(uri);
+  if (!m) return uri;
+  const name = m[1] === 'small' ? 'thumb' : m[1] === 'normal' ? 'grid' : m[1] === 'art_crop' ? 'art' : m[1] === 'border_crop' ? 'crop' : 'display';
+  return `https://cards.scryfall.io/${name}/${m[2]}/${m[3]}/${m[4]}/${m[5]}.webp${m[6] ?? ''}`;
+}
+
+/** A card's small picture from a Scryfall card object (the front face of a two-faced one), under the current name. */
 export function pictureOf(card) {
-  return card.image_uris?.small ?? card.card_faces?.[0]?.image_uris?.small ?? null;
+  const small = card.image_uris?.small ?? card.card_faces?.[0]?.image_uris?.small ?? null;
+  return small === null ? null : currentImageUrl(small);
 }
 
 /**

@@ -4,7 +4,7 @@
 // the Scryfall links and the file's shape. The prices workflow runs it
 // before the Home build. Usage:
 //   node scripts/home-data-check.mjs
-import { FORMAT, MAX_SETS, PICTURES_PER_DROP, STORE_URL, carriedWaves, dayBefore, groupDrops, homeBody, saleAtOf, searchUrl, upcomingSets } from './home-data.mjs';
+import { FORMAT, MAX_SETS, PICTURES_PER_DROP, STORE_URL, carriedWaves, currentImageUrl, dayBefore, groupDrops, homeBody, pictureOf, saleAtOf, searchUrl, upcomingSets } from './home-data.mjs';
 
 let checks = 0;
 let failed = 0;
@@ -46,6 +46,19 @@ expect('link: a gap', query(searchUrl(['12', '10'])), 'e:sld (cn:10 or cn:12)');
 expect('link: one card', query(searchUrl(['7'])), 'e:sld (cn:7)');
 expect('link: a star number', query(searchUrl(['7', '7★'])), 'e:sld (cn:"7" or cn:"7★")');
 expect('link: prints', searchUrl(['1']).endsWith('&unique=prints'), true);
+
+// ------------------------------------------------- the picture names
+const ID = '0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d';
+const old = (name, ext = 'jpg') => `https://cards.scryfall.io/${name}/front/0/a/${ID}.${ext}?1700000000`;
+const now = (name) => `https://cards.scryfall.io/${name}/front/0/a/${ID}.webp?1700000000`;
+expect('names: small is thumb', currentImageUrl(old('small')), now('thumb'));
+expect('names: normal is grid', currentImageUrl(old('normal')), now('grid'));
+expect('names: large and png are display', [currentImageUrl(old('large')), currentImageUrl(old('png', 'png'))], [now('display'), now('display')]);
+expect('names: art_crop and border_crop', [currentImageUrl(old('art_crop')), currentImageUrl(old('border_crop'))], [now('art'), now('crop')]);
+expect('names: a back face', currentImageUrl(old('small').replace('/front/', '/back/')), now('thumb').replace('/front/', '/back/'));
+expect('names: no timestamp', currentImageUrl(`https://cards.scryfall.io/small/front/0/a/${ID}.jpg`), `https://cards.scryfall.io/thumb/front/0/a/${ID}.webp`);
+expect('names: a new name, another host and a short id stay', [now('thumb'), 'https://x/201f.jpg', 'https://cards.scryfall.io/small/front/100.jpg'].map(currentImageUrl), [now('thumb'), 'https://x/201f.jpg', 'https://cards.scryfall.io/small/front/100.jpg']);
+expect('names: pictureOf a card and a two-faced card', [pictureOf({ image_uris: { small: old('small') } }), pictureOf({ card_faces: [{ image_uris: { small: old('small') } }, {}] }), pictureOf({})], [now('thumb'), now('thumb'), null]);
 
 // ------------------------------------------------------------- the drops
 const card = (n, day, small = `https://cards.scryfall.io/small/front/${n}.jpg`) => ({ collector_number: String(n), released_at: day, image_uris: { small } });
