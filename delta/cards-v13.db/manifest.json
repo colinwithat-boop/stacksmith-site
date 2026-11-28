@@ -58,14 +58,6 @@
    "sigs": "slz.bin",
    "records": 17
   },
-  "pf26": {
-   "count": 2,
-   "bundleCount": 17,
-   "scryfallCount": 19,
-   "cards": "pf26.json",
-   "sigs": "pf26.bin",
-   "records": 2
-  },
   "pw26": {
    "count": 1,
    "bundleCount": 23,
@@ -73,6 +65,14 @@
    "cards": "pw26.json",
    "sigs": "pw26.bin",
    "records": 1
+  },
+  "pf26": {
+   "count": 2,
+   "bundleCount": 17,
+   "scryfallCount": 19,
+   "cards": "pf26.json",
+   "sigs": "pf26.bin",
+   "records": 2
   },
   "pspl": {
    "count": 2,
