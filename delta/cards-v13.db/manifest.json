@@ -26,14 +26,6 @@
    "sigs": "pw27.bin",
    "records": 4
   },
-  "sds": {
-   "count": 29,
-   "bundleCount": 1,
-   "scryfallCount": 30,
-   "cards": "sds.json",
-   "sigs": "sds.bin",
-   "records": 29
-  },
   "trk": {
    "count": 451,
    "bundleCount": 135,
@@ -41,6 +33,14 @@
    "cards": "trk.json",
    "sigs": "trk.bin",
    "records": 451
+  },
+  "sds": {
+   "count": 29,
+   "bundleCount": 1,
+   "scryfallCount": 30,
+   "cards": "sds.json",
+   "sigs": "sds.bin",
+   "records": 29
   },
   "trc": {
    "count": 515,
