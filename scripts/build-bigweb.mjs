@@ -17,11 +17,11 @@
 //
 // Read through Bigweb's own product API (api.bigweb.co.jp, JSON, 100
 // listings a page; its site calls it the same way): the set list once,
-// then every set whose code names a Scryfall set, and the two promo sets
-// that hold a promo family (pJGP, Promos: bigweb-data's FAMILY_CARDSETS),
-// page by page, and the sealed goods (is_box=1) whole. One request every
-// SPACING_MS with an identifying User-Agent, about 2,800 requests a run
-// (~20 minutes; the promo sets add about ten), and a
+// then every set whose code names a Scryfall set, and the three promo sets
+// that hold a promo family (pJGP, Promos, pFNM: bigweb-data's
+// FAMILY_CARDSETS), page by page, and the sealed goods (is_box=1) whole.
+// One request every SPACING_MS with an identifying User-Agent, about 2,800
+// requests a run (~20 minutes; the promo sets add about fifteen), and a
 // run only when the live file is older than MAX_AGE_H hours (or
 // FORCE=true); any other run republishes the live files. A run that fails
 // leaves the live files as they are (the workflow's keep step). NM copies

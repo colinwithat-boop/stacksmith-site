@@ -99,13 +99,21 @@ morning).
   ~600 a run) and Scryfall's bulk data (the set code and collector number
   in a product's name name the printing; the pure parsing and matching is
   `scripts/hareruya-data.mjs`, checked by `scripts/hareruya-data-check.mjs`).
-  Two promo families are filed under no set of their own and match by
+  Three promo families are filed under no set of their own and match by
   their one foil printing of the name across Scryfall's sets of the
   family (`matchPromoFamily`): the Planeswalker Championship / Players'
   Showcase promos (`pwcs`; Hareruya's "(PWCS)", "(PWFM)" or
-  "(プレインズウォーカー・シリーズ)" under [流星マーク]) and the judge gifts
+  "(プレインズウォーカー・シリーズ)" under [流星マーク]), the judge gifts
   (`jgp`, `g99` to `p23`; the code [ジャッジ褒賞] or a "(ジャッジ褒賞)"
-  note, whose "2007年版" picks the year's set).
+  note, whose "2007年版" picks the year's set) and the Friday Night Magic
+  promos (2026-12-07: `fnm`, `f01` to `f18`, and from 2018 to 2019 the
+  printings Scryfall labels FNM in `pdom`, `pm19`, `pgrn`, `prna` and
+  `pwar`; a "(FNM)" note under [DCIマーク], [流星マーク], [6ED-P],
+  [DOM-P] and so on, whose "2016年度版" or "2013年版" picks the year's
+  set). A card with two printings in a family and no year (Goblin
+  Warchief, FNM 2006 and 2016) matches nothing, and so does a listing
+  that is not foil (FNM 2012's Human // Wolf token, the one non-foil FNM
+  promo). A double-sided token matches only the card both its sides name.
   Hareruya is read once a day: the prices workflow builds only when the
   live `cards.json` is over 20 hours old (or its `hareruya` input is
   ticked) and republishes the live files otherwise. Never committed. By
@@ -118,8 +126,10 @@ morning).
   `scripts/build-bigweb.mjs` from Bigweb's own product API
   (api.bigweb.co.jp, JSON, 100 listings a page: the set list once, every
   set whose code names a Scryfall set page by page, and the promo sets
-  pJGP (judge gifts) and Promos (of which only the listings whose comment
-  names PWCS, PWFM or PWS, the `pwcs` promos, are matched), the sealed
+  pJGP (judge gifts), Promos (of which only the listings whose comment
+  names PWCS, PWFM or PWS, the `pwcs` promos, are matched) and pFNM (the
+  `fnm` promos, since 2026-12-07; a year in the comment, "2006年度版" or
+  "FNM2007", picks the year's set; about four requests), the sealed
   goods whole; one request every 0.4 s, ~2,800 a run). A variant printing's
   listing carries its collector number ("(363"), a plain one matches by
   name within the set, a double-sided token by both names; the parsing

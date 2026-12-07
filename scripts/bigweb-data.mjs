@@ -33,9 +33,13 @@ const SUFFIX_SETS = { TSB: 'tsb' };
  * のプロモ), where a listing is a Planeswalker Championship / Players'
  * Showcase promo only when its comment names the event ("PWCS2022
  * Autumn", "PWFM2024 Spring", "PWS 2025 Summer"); the rest of Promos is
- * nothing the files can price.
+ * nothing the files can price; and pFNM (Friday Night Magic) the FNM
+ * promos, named in English, a year in the comment when the card has two
+ * ("2006年度版", "5 2016年度版", "5 FNM2007"). pFNM also holds the
+ * Japanese FNM campaign's Duel Masters cards ("Serra Angel(FNMキャンペーン"),
+ * which are in no FNM set and match nothing.
  */
-const FAMILY_CARDSETS = { PJGP: 'judge', PROMOS: 'pwcs' };
+const FAMILY_CARDSETS = { PJGP: 'judge', PROMOS: 'pwcs', PFNM: 'fnm' };
 
 /**
  * Bigweb's set code as Scryfall's: the base code (its own aliases through
@@ -52,7 +56,7 @@ export function bigwebSet(raw) {
   const base = m ? m[1] : code;
   const variant = m && m[2] ? m[2].toUpperCase() : '';
   if (SUFFIX_SETS[variant]) return { set: SUFFIX_SETS[variant], variant, raw: code };
-  // "pPRE", "pFNM": promo listings with no set of their own.
+  // "pPRE", "pMPR": promo listings with no set of their own.
   if (/^p[A-Z]+$/.test(base)) return { set: '', variant, raw: code };
   return { set: normalizeSetCode(base), variant, raw: code };
 }
@@ -103,7 +107,8 @@ export function parseBigwebSingle(item) {
   const { set, variant, raw, family: cardsetFamily } = bigwebSet(item.cardset?.slip ?? item.cardset?.code);
   // A promo family's listing (FAMILY_CARDSETS); a judge gift's year from
   // "2008年版", "ジャッジプロモ2015", "Judge Academy 2023" or the name's
-  // "(2018)" (read above as a number).
+  // "(2018)" (read above as a number); an FNM promo's from "2006年度版" or
+  // "FNM2007" (never from a number: pFNM's numbers are the cards').
   let family = null;
   let year = null;
   if (cardsetFamily === 'pwcs') family = /\bPW(?:CS|FM|S)\s*\d{4}/i.test(comment) ? 'pwcs' : null;
@@ -112,6 +117,10 @@ export function parseBigwebSingle(item) {
     const y = comment.match(/(\d{4})年版|ジャッジプロモ\s*(\d{4})|Judge Academy\s*(\d{4})/i);
     if (y) year = Number(y[1] ?? y[2] ?? y[3]);
     else if (/^(19|20)\d\d$/.test(String(number ?? ''))) year = Number(number);
+  } else if (cardsetFamily === 'fnm') {
+    family = 'fnm';
+    const y = comment.match(/(\d{4})年度?版|FNM\s*(\d{4})/i);
+    if (y) year = Number(y[1] ?? y[2]);
   }
   const stock = !item.is_sold_out && !item.is_preorder_item && Number(item.stock_count) > 0;
   return { product: Number(item.id), name, faces, nameJa: String(item.fname ?? ''), number, lang, finish, price, stock, set, variant, rawSet: raw, family, year };
@@ -127,7 +136,9 @@ export function parseBigwebSingle(item) {
  */
 export function matchBigwebSingle(parsed, index) {
   if (!parsed) return { id: null, why: 'not a single' };
-  if (parsed.family) return matchPromoFamily(parsed, [parsed.name], index);
+  // A double-sided token ("VAMPIRE | TREASURE") is the card both sides
+  // name: Scryfall's "Vampire // Treasure".
+  if (parsed.family) return matchPromoFamily(parsed, [parsed.faces.length ? [parsed.name, ...parsed.faces].join(' // ') : parsed.name], index);
   const set = parsed.set;
   if (!set) return { id: null, why: 'no set code' };
   // A token: named so, or a double-sided one (two names), or filed in a

@@ -259,12 +259,56 @@ check('2026-11-27: PWCS and judge gift promos match their one foil printing; the
   assert.equal([...cells.keys()].filter((k) => k.startsWith('9a3cccac')).length, 1, 'the foil English cell only');
 });
 
+const fnm = JSON.parse(readFileSync(new URL('./fixtures/fnm-promos-2026-12-07.json', import.meta.url), 'utf8'));
+const fnmIndex = buildScryfallIndex(fnm.printings);
+
+check('2026-12-07: FNM promos match their one foil printing (testers: Quirion Ranger F01 #9, Llanowar Elves FNM #11)', () => {
+  for (const d of fnm.listings) {
+    const parsed = parseSingleName(d.product_name);
+    assert.equal(matchSingle(parsed, d.card_name, fnmIndex).id, d.expected, `${d.product} ${d.product_name}`);
+  }
+  const p = (name) => parseSingleName(name);
+  const quirion = p('【Foil】《クウィリーオン・レインジャー/Quirion Ranger》(FNM)[DCIマーク] 緑');
+  assert.equal(quirion.family, 'fnm');
+  assert.equal(quirion.year, null);
+  assert.equal(p('【Foil】《ゴブリンの戦長/Goblin Warchief》(2016年度版FNM)[流星マーク] 赤').year, 2016);
+  assert.equal(p('【Foil】《聖遺の塔/Reliquary Tower》(2013年版FNM)[流星マーク] 土地').year, 2013);
+  assert.equal(p('【Foil】《稲妻の一撃/Lightning Strike》(FNMプロモ)[流星マーク] 赤').family, null, '"(FNMプロモ)" names no FNM set\'s card');
+  assert.equal(p('【Foil】《喪心/Cast Down》(FNM)[DOM-P] 黒U').family, 'fnm', 'never the set promo matcher, which wants a "p" number');
+  assert.equal(p('【Foil】《放浪皇/The Wandering Emperor》(PWCS)[流星マーク] 白').family, 'pwcs', 'the other families keep theirs');
+  assert.equal(p('【Foil】(042)《放浪皇/The Wandering Emperor》[NEO] 白R').family, null);
+  // Why the refused ones are refused.
+  const why = (name, card) => matchSingle(p(name), card, fnmIndex).why;
+  assert.equal(why('【Foil】《ゴブリンの戦長/Goblin Warchief》(FNM)[DCIマーク] 赤', 'Goblin Warchief'), 'several printings in the promo family', 'FNM 2006 and 2016, and no year');
+  assert.equal(why('【Foil】《ゴブリンの戦長/Goblin Warchief》(2010年度版FNM)[流星マーク] 赤', 'Goblin Warchief'), 'name not in the promo family', 'a year never widens to the others');
+  assert.equal(why('《ラノワールのエルフ/Llanowar Elves》(FNM)[DCIマーク] 緑', 'Llanowar Elves'), 'promo family listing not foil');
+  assert.equal(why('【Foil】《稲妻の一撃/Lightning Strike》(FNMプロモ)[流星マーク] 赤', 'Lightning Strike'), 'unknown set 流星マーク');
+  assert.equal(why('【Foil】《吸血鬼+海賊トークン/Vampire+Pirate Token》(FNM)[XLN-P] 白/黒', 'Vampire Token/Pirate Token'), 'name not in the promo family', 'a double-sided token needs both sides');
+  // A set's promo set: only the printing Scryfall labels FNM, never the
+  // Open House or League promo beside it.
+  const noLabel = buildScryfallIndex(fnm.printings.map(({ fnm: _, ...c }) => c));
+  assert.equal(matchSingle(p('【Foil】《喪心/Cast Down》(FNM)[DOM-P] 黒U'), 'Cast Down', noLabel).why, 'name not in the promo family');
+  // The prices land in the foil cells of the FNM printing only.
+  const docs = fnm.listings.map((d) => {
+    const parsed = parseSingleName(d.product_name);
+    return { ...d, parsed, id: matchSingle(parsed, d.card_name, fnmIndex).id };
+  });
+  const rows = cardRows(pickPrices(docs));
+  assert.deepEqual(rows.find((r) => r[0] === 'a7a64413-ab7b-4f0d-8e9a-3d1fbe66a99f'), ['a7a64413-ab7b-4f0d-8e9a-3d1fbe66a99f', null, null, null, null, 40000, null, 29899, 0], 'Quirion Ranger F01 #9, English foil, sold out');
+  assert.deepEqual(rows.find((r) => r[0] === '82c547f6-31e3-4e0b-b548-a0e467ceaa84'), ['82c547f6-31e3-4e0b-b548-a0e467ceaa84', null, null, null, null, 20000, null, 29896, 16], 'Llanowar Elves FNM #11, English foil, in stock');
+  const own = new Set(fnm.listings.map((d) => d.expected));
+  assert.deepEqual(rows.map((r) => r[0]).filter((id) => !own.has(id)), [], 'no neighbour (the base sets, the Open House Llanowar Elves, the League Reliquary Tower) gets a price');
+});
+
 check('the Scryfall summary keeps paper cards and marks special printings', () => {
   assert.equal(scryfallCardSummary({ id: 'x', set: 'fra', digital: true }), null);
   const s = scryfallCardSummary({ id: 'x', set: 'fra', collector_number: '343', name: 'N', card_faces: [{ name: 'A' }, { name: 'B' }], frame_effects: ['showcase'] });
   assert.deepEqual(s, { id: 'x', set: 'fra', collector_number: '343', name: 'N', faces: ['A', 'B'], special: true, retro: false });
   assert.equal(scryfallCardSummary({ id: 'z', set: '30a', collector_number: '300', name: 'N', frame: '1993' }).retro, true);
   assert.equal(scryfallCardSummary({ id: 'y', set: 'fra', collector_number: '1', name: 'N' }).special, false);
+  // Scryfall's FNM label, kept only where it is set.
+  assert.equal(scryfallCardSummary({ id: 'f', set: 'pdom', collector_number: '81', name: 'Cast Down', promo: true, promo_types: ['setpromo', 'fnm'] }).fnm, true);
+  assert.equal('fnm' in scryfallCardSummary({ id: 'o', set: 'pdom', collector_number: '168', name: 'Llanowar Elves', promo: true, promo_types: ['openhouse', 'setpromo'] }), false);
 });
 
 check('the cheapest NM copy in stock per printing, language and finish; the rows', () => {

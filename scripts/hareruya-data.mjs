@@ -183,13 +183,21 @@ export function parseSingleName(name) {
   // explicit event note under the shooting-star mark; the judge gifts,
   // by the code ジャッジ褒賞 or a "(ジャッジ褒賞)" / "(2007年版ジャッジ
   // 褒賞)" note under whatever code (DCIマーク, 流星マーク, USG-P,
-  // 旧枠プロモ ...). The year, when given, names the year's set.
+  // 旧枠プロモ ...); the Friday Night Magic promos, by a "(FNM)",
+  // "(2016年度版FNM)" or "(2013年版FNM)" note under whatever code
+  // (DCIマーク, 流星マーク, 6ED-P, DOM-P ...; "(FNMプロモ)" is not one:
+  // its one card, Lightning Strike, is in no FNM set). The year, when
+  // given, names the year's set.
   let family = null;
   let year = null;
   if ((code === '流星マーク' || code === 'その他プロモ') && /\((PWCS|PWFM|プレインズウォーカー・シリーズ)\)/.test(s)) family = 'pwcs';
   else if (code === 'ジャッジ褒賞' || /\((\d{4}年版)?ジャッジ褒賞\)/.test(s)) {
     family = 'judge';
     const y = s.match(/\((\d{4})年版/);
+    year = y ? Number(y[1]) : null;
+  } else if (/\((\d{4}年度?版)?FNM\)/.test(s)) {
+    family = 'fnm';
+    const y = s.match(/\((\d{4})年度?版FNM/);
     year = y ? Number(y[1]) : null;
   }
   // The names: every 《ja/en》, the English after the last '/'.
@@ -210,26 +218,49 @@ export const JUDGE_GIFT_SETS = {
   2008: 'g08', 2009: 'g09', 2010: 'g10', 2011: 'g11', 2012: 'j12', 2013: 'j13', 2014: 'j14', 2015: 'j15', 2016: 'j16', 2017: 'j17',
   2018: 'j18', 2019: 'j19', 2020: 'j20', 2021: 'pj21', 2022: 'p22', 2023: 'p23',
 };
-export const PROMO_FAMILY_SETS = { pwcs: ['pwcs'], judge: Object.values(JUDGE_GIFT_SETS) };
+/**
+ * Scryfall's Friday Night Magic sets by year (2000 to 2018). From 2018
+ * (Dominaria to War of the Spark) Scryfall files the FNM promos in the
+ * set's own promo set instead, numbered as the set's card; there only the
+ * printings Scryfall labels FNM count (scryfallCardSummary's `fnm`), since
+ * other promos of the same card sit beside them (Dominaria's Open House
+ * Llanowar Elves, Core Set 2019's League Reliquary Tower).
+ */
+export const FNM_SETS = {
+  2000: 'fnm', 2001: 'f01', 2002: 'f02', 2003: 'f03', 2004: 'f04', 2005: 'f05', 2006: 'f06', 2007: 'f07', 2008: 'f08', 2009: 'f09',
+  2010: 'f10', 2011: 'f11', 2012: 'f12', 2013: 'f13', 2014: 'f14', 2015: 'f15', 2016: 'f16', 2017: 'f17', 2018: 'f18',
+};
+export const FNM_SET_PROMO_SETS = ['pdom', 'pm19', 'pgrn', 'prna', 'pwar'];
+export const PROMO_FAMILY_SETS = { pwcs: ['pwcs'], judge: Object.values(JUDGE_GIFT_SETS), fnm: [...Object.values(FNM_SETS), ...FNM_SET_PROMO_SETS] };
+/** The families whose listings may give a year, and the year's set. */
+const FAMILY_YEAR_SETS = { judge: JUDGE_GIFT_SETS, fnm: FNM_SETS };
 
 /**
  * The Scryfall printing a promo-family listing is: the one printing of the
  * name across the family's sets (the year's set alone when the listing
- * gives a judge gift's year). The shops' numbers for these are their own
- * (a season's ordinal, a year) and are never read. Every printing in these
- * families is foil, so a listing that is not foil matches nothing, and two
- * printings of the name (Vindicate 2007 and 2013, the 2014 and 2023
- * full-art basics) with no year to choose match nothing either: no price
- * is better than another printing's.
+ * gives a judge gift's or an FNM promo's year). The shops' numbers for
+ * these are their own (a season's ordinal, a year) and are never read.
+ * Every printing in these families is foil (but FNM 2012's Human // Wolf
+ * token, which stays unpriced), so a listing that is not foil matches
+ * nothing, and two printings of the name (Vindicate 2007 and 2013, the
+ * 2014 and 2023 full-art basics, Goblin Warchief FNM 2006 and 2016) with
+ * no year to choose match nothing either: no price is better than another
+ * printing's.
  */
 export function matchPromoFamily({ family, year = null, finish }, names, index) {
   const all = PROMO_FAMILY_SETS[family];
   if (!all) return { id: null, why: `unknown promo family ${family}` };
   if (finish !== 'foil') return { id: null, why: 'promo family listing not foil' };
-  const sets = family === 'judge' && year ? [JUDGE_GIFT_SETS[year]].filter(Boolean) : all;
+  const years = FAMILY_YEAR_SETS[family];
+  const sets = years && year ? [years[year]].filter(Boolean) : all;
   for (const n of names.filter(Boolean)) {
     const hits = new Map();
-    for (const s of sets) for (const h of index.byName.get(`${s}|${nameKey(n)}`) ?? []) hits.set(h.id, h);
+    for (const s of sets)
+      for (const h of index.byName.get(`${s}|${nameKey(n)}`) ?? []) {
+        // A set's promo set holds its FNM promos beside its other promos.
+        if (family === 'fnm' && FNM_SET_PROMO_SETS.includes(s) && !h.fnm) continue;
+        hits.set(h.id, h);
+      }
     if (hits.size === 1) return { id: [...hits.keys()][0], why: null };
     if (hits.size > 1) return { id: null, why: 'several printings in the promo family' };
   }
@@ -268,7 +299,10 @@ export function matchSingle(parsed, cardName, index, hareruyaSet = '') {
   if (parsed.family) {
     // A Phyrexian-language copy is not the English printing's price.
     if (parsed.frames.some((f) => /ファイレクシア語/.test(f))) return { id: null, why: 'Phyrexian-language promo' };
-    return matchPromoFamily(parsed, [cardName, ...parsed.english], index);
+    // A double-sided token, "Pirate+Treasure Token", is Scryfall's
+    // "Pirate // Treasure": both sides must be the card's.
+    const tokens = parsed.english.filter((n) => /\+/.test(n) && /\sToken$/i.test(n)).map((n) => n.replace(/\s+Token$/i, '').split('+').join(' // '));
+    return matchPromoFamily(parsed, [cardName, ...parsed.english, ...tokens], index);
   }
   let set = normalizeSetCode(parsed.code);
   if (!set && SET_BY_HARERUYA_NAME[hareruyaSet]) set = SET_BY_HARERUYA_NAME[hareruyaSet];
@@ -368,7 +402,8 @@ export function namesAgree(parsed, cardName, card) {
  * The index of Scryfall's default_cards for matchSingle, built from the
  * fields the build keeps per paper card: {id, set, collector_number, name,
  * faces (the face names), special (a frame effect, promo or variation: a
- * printing a plain name does not mean)}.
+ * printing a plain name does not mean), retro, and fnm (only on a printing
+ * Scryfall labels a Friday Night Magic promo)}.
  */
 export function buildScryfallIndex(cards) {
   const byNumber = new Map();
@@ -395,7 +430,11 @@ export function scryfallCardSummary(c) {
   const promoTypes = (c.promo_types ?? []).filter((t) => t !== 'universesbeyond');
   const special = Boolean((c.frame_effects && c.frame_effects.length) || c.promo || c.variation || c.full_art || c.border_color === 'borderless' || c.textless || promoTypes.length);
   const retro = c.frame === '1993' || c.frame === '1997';
-  return { id: c.id, set: c.set, collector_number: c.collector_number, name: c.name, faces, special, retro };
+  const summary = { id: c.id, set: c.set, collector_number: c.collector_number, name: c.name, faces, special, retro };
+  // Scryfall's FNM label, which tells a set promo set's FNM promo from its
+  // other promos of the card (matchPromoFamily); kept only where true.
+  if (promoTypes.includes('fnm')) summary.fnm = true;
+  return summary;
 }
 
 /**

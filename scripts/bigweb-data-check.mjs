@@ -101,7 +101,7 @@ check('2026-11-27: pJGP and the PWCS listings of Promos are read and match their
   assert.equal(bigwebSetIsRead('Promos', sets), true);
   assert.equal(bigwebSetIsRead('FRA_BF', sets), true);
   assert.equal(bigwebSetIsRead('pPRE', sets), false, 'other promo sets are still skipped');
-  assert.equal(bigwebSetIsRead('pFNM', sets), false);
+  assert.equal(bigwebSetIsRead('pFNM', sets), true, 'the FNM promos, since 2026-12-07');
   assert.equal(bigwebSetIsRead('pMPR', sets), false);
   assert.equal(bigwebSetIsRead('XYZ', sets), false);
   for (const it of promo.bigweb) {
@@ -123,6 +123,31 @@ check('2026-11-27: pJGP and the PWCS listings of Promos are read and match their
   const cells = pickBigwebPrices(promo.bigweb.map((it) => parseBigwebSingle(it)).filter(Boolean).map((s) => ({ ...s, id: matchBigwebSingle(s, promoIndex).id })));
   assert.equal(cells.get('6e0602c9-ee32-4aa1-a6e7-3b92e3d90152|ja|foil').price, 80000, 'The Wandering Emperor PWCS #2022-4');
   assert.equal(cells.get('9a3cccac-c826-41ad-b595-4d53db1ab8fa|en|foil').price, 1200000, "Gaea's Cradle JGP #3, NM only");
+});
+
+const fnm = JSON.parse(readFileSync(new URL('./fixtures/fnm-promos-2026-12-07.json', import.meta.url), 'utf8'));
+const fnmIndex = buildScryfallIndex(fnm.printings);
+
+check('2026-12-07: pFNM is read and its FNM promos match their one foil printing (testers: Quirion Ranger, Llanowar Elves)', () => {
+  assert.equal(bigwebSet('pFNM').family, 'fnm');
+  assert.equal(bigwebSet('pFNM').set, '', 'never a set of its own');
+  for (const it of fnm.bigweb) {
+    const parsed = parseBigwebSingle(it);
+    assert.equal(parsed ? matchBigwebSingle(parsed, fnmIndex).id : null, it.expected, `${it.id} ${it.name} [${it.comment}]`);
+  }
+  const p = (o) => parseBigwebSingle(item({ condition: FOIL_NM, cardset: { slip: 'pFNM' }, ...o }));
+  assert.equal(p({ name: 'Goblin Warchief', comment: '2006年度版' }).year, 2006);
+  assert.equal(p({ name: 'Goblin Warchief', comment: '5 2016年度版' }).year, 2016);
+  assert.equal(p({ name: 'Wonder', comment: '5 FNM2007' }).year, 2007);
+  assert.equal(p({ name: 'Remand', comment: '1' }).year, null, "a number is the card's, never a year");
+  assert.equal(matchBigwebSingle(p({ name: 'Goblin Warchief', comment: '' }), fnmIndex).why, 'several printings in the promo family', 'two years and none given');
+  assert.equal(matchBigwebSingle(p({ name: 'Goblin Warchief', comment: '2010年度版' }), fnmIndex).why, 'name not in the promo family', 'a year never widens to the others');
+  assert.equal(matchBigwebSingle(p({ name: 'Llanowar Elves', condition: NM }), fnmIndex).why, 'promo family listing not foil');
+  assert.equal(matchBigwebSingle(p({ name: 'VAMPIRE | PIRATE' }), fnmIndex).id, null, 'a double-sided token needs both sides');
+  const cells = pickBigwebPrices(fnm.bigweb.map((it) => parseBigwebSingle(it)).filter(Boolean).map((s) => ({ ...s, id: matchBigwebSingle(s, fnmIndex).id })));
+  assert.deepEqual(cells.get('a7a64413-ab7b-4f0d-8e9a-3d1fbe66a99f|en|foil'), { price: 40000, stock: false, product: 114358 }, 'Quirion Ranger F01 #9: the NM copy, not the played one');
+  assert.deepEqual(cells.get('82c547f6-31e3-4e0b-b548-a0e467ceaa84|en|foil'), { price: 20000, stock: false, product: 114355 }, 'Llanowar Elves FNM #11');
+  assert.equal([...cells.keys()].filter((k) => k.startsWith('27a21d19') || k.startsWith('581b7327')).length, 0, "Dominaria's Llanowar Elves, base and Open House, keep their own prices");
 });
 
 check('the cheapest in stock per printing, language and finish, else the cheapest listed', () => {
