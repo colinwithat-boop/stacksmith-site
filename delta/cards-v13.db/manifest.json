@@ -18,6 +18,14 @@
    "sigs": "nac.bin",
    "records": 4
   },
+  "pf27": {
+   "count": 1,
+   "bundleCount": 1,
+   "scryfallCount": 2,
+   "cards": "pf27.json",
+   "sigs": "pf27.bin",
+   "records": 1
+  },
   "pw27": {
    "count": 4,
    "bundleCount": 0,
@@ -26,13 +34,13 @@
    "sigs": "pw27.bin",
    "records": 4
   },
-  "pf27": {
-   "count": 1,
+  "sds": {
+   "count": 29,
    "bundleCount": 1,
-   "scryfallCount": 2,
-   "cards": "pf27.json",
-   "sigs": "pf27.bin",
-   "records": 1
+   "scryfallCount": 30,
+   "cards": "sds.json",
+   "sigs": "sds.bin",
+   "records": 29
   },
   "trk": {
    "count": 451,
@@ -49,14 +57,6 @@
    "cards": "trc.json",
    "sigs": "trc.bin",
    "records": 515
-  },
-  "sds": {
-   "count": 29,
-   "bundleCount": 1,
-   "scryfallCount": 30,
-   "cards": "sds.json",
-   "sigs": "sds.bin",
-   "records": 29
   },
   "slz": {
    "count": 17,
