@@ -2,14 +2,6 @@
  "v": 1,
  "db": "cards-v13.db",
  "sets": {
-  "nau": {
-   "count": 24,
-   "bundleCount": 0,
-   "scryfallCount": 24,
-   "cards": "nau.json",
-   "sigs": "nau.bin",
-   "records": 24
-  },
   "nac": {
    "count": 4,
    "bundleCount": 0,
@@ -17,6 +9,14 @@
    "cards": "nac.json",
    "sigs": "nac.bin",
    "records": 4
+  },
+  "nau": {
+   "count": 24,
+   "bundleCount": 0,
+   "scryfallCount": 24,
+   "cards": "nau.json",
+   "sigs": "nau.bin",
+   "records": 24
   },
   "pw27": {
    "count": 4,
@@ -66,20 +66,20 @@
    "sigs": "slz.bin",
    "records": 17
   },
-  "pf26": {
-   "count": 2,
-   "bundleCount": 17,
-   "scryfallCount": 19,
-   "cards": "pf26.json",
-   "sigs": "pf26.bin",
-   "records": 2
-  },
   "pw26": {
    "count": 2,
    "bundleCount": 23,
    "scryfallCount": 25,
    "cards": "pw26.json",
    "sigs": "pw26.bin",
+   "records": 2
+  },
+  "pf26": {
+   "count": 2,
+   "bundleCount": 17,
+   "scryfallCount": 19,
+   "cards": "pf26.json",
+   "sigs": "pf26.bin",
    "records": 2
   },
   "pspl": {
