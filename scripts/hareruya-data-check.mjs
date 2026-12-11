@@ -23,6 +23,7 @@ import {
   parseSealedName,
   parseSingleName,
   pickPrices,
+  readAll,
   scryfallCardSummary,
   sealedBody,
   sealedLanguage,
@@ -423,6 +424,64 @@ check('the sealed file', () => {
   assert.deepEqual(parsed.ja.a, [50, 1, 0], 'the stock cell stays');
   assert.deepEqual(Object.keys(parsed.ja), ['a', 'b']);
   assert.deepEqual(parsed.en, {});
+});
+
+// ---- Reading a set past one query's limit.
+const acheck = async (name, fn) => {
+  await fn();
+  passed++;
+  console.log(`ok ${passed} ${name}`);
+};
+
+/** A stand-in shop: filters as the site's, at most 4,000 rows an answer, rarity by number only. */
+function shop(docs) {
+  const asked = [];
+  const warned = [];
+  const within = (d, filters) =>
+    Object.entries(filters).every(([k, v]) => {
+      if (k === 'fq.price') {
+        const [from, to] = v.split('~');
+        return Number(d.price) >= Number(from) && (to === '*' || Number(d.price) <= Number(to));
+      }
+      const field = { 'fq.cardset': 'set', 'fq.language': 'language', 'fq.foil_flg': 'foil_flg', 'fq.rarity': 'rarity' }[k];
+      return field === undefined || v.split('|').includes(d[field]);
+    });
+  const count = async (f) => {
+    asked.push(f);
+    return docs.filter((d) => within(d, f)).length;
+  };
+  const pages = async (f) => docs.filter((d) => within(d, f)).slice(0, 4000);
+  return { asked, warned, deps: { count, pages, warn: (t) => warned.push(t) } };
+}
+const lot = (n, of) => Array.from({ length: n }, (_, i) => ({ set: '280', language: '2', foil_flg: '0', rarity: '1', price: '100', key: `${JSON.stringify(of)}${i}`, ...of }));
+
+await acheck("The List's English non-foils, over the limit, are read by rarity (feedback #112)", async () => {
+  // As the shop answered on 2026-12-11: 131 Japanese, 225 foil, 5,145 English non-foils.
+  const docs = [...lot(131, { language: '1' }), ...lot(225, { foil_flg: '1' }), ...lot(1904, {}), ...lot(1701, { rarity: '2' }), ...lot(1190, { rarity: '3' }), ...lot(300, { rarity: '4' }), ...lot(39, { rarity: '5' }), ...lot(11, { rarity: '7' })];
+  const s = shop(docs);
+  const got = await readAll({ 'fq.cardset': '280' }, s.deps);
+  assert.equal(got.length, docs.length);
+  assert.equal(new Set(got.map((d) => d.key)).size, docs.length, 'none twice');
+  assert.deepEqual(s.warned, []);
+});
+
+await acheck('a filter whose values stopped matching is named and another split reads the set', async () => {
+  const docs = [...lot(3000, { rarity: 'common' }), ...lot(2000, { rarity: 'rare', price: '500' })];
+  const s = shop(docs);
+  const got = await readAll({ 'fq.cardset': '280' }, s.deps);
+  assert.equal(got.length, 5000);
+  assert.equal(s.warned.length, 1);
+  assert.match(s.warned[0], /5000 rows, but split by fq\.rarity only 0/);
+});
+
+await acheck('a set within the limit is read whole, an empty one not at all, and one nothing splits says so', async () => {
+  const small = shop(lot(10, {}));
+  assert.equal((await readAll({ 'fq.cardset': '280' }, small.deps)).length, 10);
+  assert.equal(small.asked.length, 1);
+  assert.deepEqual(await readAll({ 'fq.cardset': '1' }, small.deps), []);
+  const same = shop(lot(4500, {}));
+  assert.equal((await readAll({ 'fq.cardset': '280' }, same.deps)).length, 4000);
+  assert.match(same.warned.at(-1), /cannot be split further: the first 4000 taken/);
 });
 
 console.log(`${passed} checks passed`);

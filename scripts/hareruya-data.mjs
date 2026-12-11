@@ -687,3 +687,52 @@ export function sealedBody({ built, scraped, ja, en, counts, source = 'hareruya'
   const sorted = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
   return `{"v":${FORMAT},"source":"${source}","currency":"JPY","built":"${built}","scraped":"${scraped}","counts":${JSON.stringify(counts)},"ja":${JSON.stringify(sorted(ja))},"en":${JSON.stringify(sorted(en))}}\n`;
 }
+
+/** The most rows one Hareruya query answers (its third page of 2,000 is the second again); a filter answering more is split. */
+export const CAP = 4000;
+
+/**
+ * The ways a filter is split when it answers more than the cap, in order:
+ * by language, finish, rarity, then price bands. Rarity is by number since
+ * the site changed its filter (1 common, 2 uncommon, 3 rare, 4 mythic, 5
+ * basic land, 6 special, 7 token): the letters sent until 2026-12-11
+ * matched nothing, so The List's 5,145 English non-foils, the one lot that
+ * gets this far, had no yen price (feedback #112, Brallin, Skyshark Rider).
+ */
+export const SPLITS = [
+  ['fq.language', ['1', '2', Object.keys(LANGUAGES).filter((k) => k !== '1' && k !== '2').join('|')]],
+  ['fq.foil_flg', ['0', '1']],
+  ['fq.rarity', ['1', '2', '3', '4', '5|6|7|8|9|10']],
+  ['fq.price', ['1~99', '100~199', '200~299', '300~999', '1000~4999', '5000~*']],
+];
+
+/**
+ * Every document a filter answers: whole when it answers no more than the
+ * cap, else in the parts of the first split whose parts together still
+ * answer it. `count` and `pages` ask the shop. A split that loses rows (its
+ * filter's values changed) is named in a warning and the next one is used,
+ * so a set never goes missing without a word.
+ */
+export async function readAll(filters, { count, pages, warn, splits = SPLITS, cap = CAP }, depth = 0, known = null) {
+  const n = known ?? (await count(filters));
+  if (n === 0) return [];
+  if (n <= cap) return pages(filters);
+  for (let i = depth; i < splits.length; i++) {
+    const [field, values] = splits[i];
+    const parts = [];
+    for (const v of values) {
+      const part = { ...filters, [field]: v };
+      parts.push([part, await count(part)]);
+    }
+    const sum = parts.reduce((total, [, rows]) => total + rows, 0);
+    if (sum < n * 0.98) {
+      warn(`${JSON.stringify(filters)} answers ${n} rows, but split by ${field} only ${sum}: split another way`);
+      continue;
+    }
+    const docs = [];
+    for (const [part, rows] of parts) docs.push(...(await readAll(part, { count, pages, warn, splits, cap }, i + 1, rows)));
+    return docs;
+  }
+  warn(`${JSON.stringify(filters)} answers ${n} rows and cannot be split further: the first ${cap} taken`);
+  return pages(filters);
+}

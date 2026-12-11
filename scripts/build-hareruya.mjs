@@ -44,7 +44,6 @@ import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
 
 import {
-  LANGUAGES,
   buildScryfallIndex,
   cardRows,
   cardsBody,
@@ -54,6 +53,7 @@ import {
   parseSealedName,
   parseSingleName,
   pickPrices,
+  readAll,
   scryfallCardSummary,
   sealedBody,
   sealedLanguage,
@@ -78,8 +78,6 @@ const HARERUYA = 'https://www.hareruyamtg.com';
 const API = `${HARERUYA}/ja/products/search/unisearch_api`;
 const SPACING_MS = 400;
 const ROWS = 2000;
-/** The most rows one query answers; a filter answering more is split. */
-const CAP = 4000;
 const SETS_DIR = path.join(ROOT, 'sealed', 'sets');
 /** Sealed goods (未開封商品), read whole, and its subcategories, which say what a listing is. */
 const SEALED = '177:505';
@@ -188,30 +186,8 @@ async function pages(filters) {
   }
 }
 
-/**
- * The ways a filter is split when it answers more than the cap, in
- * order: by language, finish, rarity, then price bands.
- */
-const SPLITS = [
-  ['fq.language', ['1', '2', Object.keys(LANGUAGES).filter((k) => k !== '1' && k !== '2').join('|')]],
-  ['fq.foil_flg', ['0', '1']],
-  ['fq.rarity', ['C', 'U', 'R', 'M', 'L|S|T|P|B']],
-  ['fq.price', ['1~299', '300~999', '1000~4999', '5000~*']],
-];
-
-async function all(filters, depth = 0) {
-  const n = await count(filters);
-  if (n === 0) return [];
-  if (n <= CAP) return pages(filters);
-  if (depth >= SPLITS.length) {
-    console.warn(`::warning::${JSON.stringify(filters)} answers ${n} rows and cannot be split further: the first ${CAP} taken`);
-    return pages(filters);
-  }
-  const [field, values] = SPLITS[depth];
-  const docs = [];
-  for (const v of values) docs.push(...(await all({ ...filters, [field]: v }, depth + 1)));
-  return docs;
-}
+/** Every document a filter answers, split where it answers more than one query gives (hareruya-data.mjs readAll). */
+const all = (filters) => readAll(filters, { count, pages, warn: (text) => console.warn(`::warning::${text}`) });
 
 /** Hareruya's card sets (id and name) from its search form. */
 async function cardSets() {
