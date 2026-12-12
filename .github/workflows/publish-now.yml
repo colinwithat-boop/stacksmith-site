@@ -6,8 +6,9 @@
 # address the app and the /get/ link use; GitHub Pages catches up at
 # prices.yml's next run. Its own queue, so it never waits behind prices.yml
 # (whichever finishes last is live; both publish the same data). Runs when
-# this file, the feedback page or its Function is pushed (so a feedback
-# change is live in minutes), otherwise only by hand from the Actions tab.
+# this file, the feedback page, its Function or the update history page is
+# pushed (so a change to them is live in minutes), otherwise only by hand
+# from the Actions tab.
 # (A push of this file is also how new secrets reach the Pages project at
 # once; last done 2026-10-21 for the GitHub issue token.)
 name: Publish site now (shop prices kept)
@@ -15,7 +16,7 @@ name: Publish site now (shop prices kept)
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/publish-now.yml', 'feedback.html', 'functions/**']
+    paths: ['.github/workflows/publish-now.yml', 'feedback.html', 'updates.html', 'functions/**']
   workflow_dispatch:
 
 permissions:
@@ -40,7 +41,7 @@ jobs:
       - name: Copy the site
         run: |
           mkdir -p _site
-          cp index.html privacy.html support.html feedback.html 404.html _site/
+          cp index.html privacy.html support.html feedback.html updates.html 404.html _site/
           cp -r packs sets delta sealed get _site/
       - name: Check the price file layout
         run: node scripts/price-changes-check.mjs

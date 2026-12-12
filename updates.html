@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in Stacksmith</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 32px 16px 64px; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f6f7f9; color: #10141b; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 0; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 12px 0 0; }
+  a { color: #2b6cb0; }
+  .intro { color: #5b6472; margin-bottom: 24px; }
+  .langs { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; margin-bottom: 12px; }
+  .langs span { font-weight: 600; }
+  article { background: #fff; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 18px 6px; margin: 0 0 16px; }
+  .tag { display: inline-block; margin: 6px 0 0; padding: 1px 10px; border-radius: 999px; background: #e8eef7; color: #2c4a72; font-size: 13px; font-weight: 600; }
+  .legal { margin-top: 40px; padding-top: 16px; border-top: 1px solid #dfe3ea; color: #5b6472; font-size: 14px; }
+  section { scroll-margin-top: 32px; }
+  #ja { display: none; }
+  #ja:target { display: block; }
+  #ja:target ~ #en { display: none; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f1115; color: #e9edf3; }
+    a { color: #7fb4ee; }
+    .intro, .legal { color: #98a1b0; }
+    .legal { border-top-color: #282d36; }
+    article { background: #171a20; border-color: #282d36; }
+    .tag { background: #1f2a3a; color: #b5cdf0; }
+  }
+</style>
+</head>
+<body>
+<main>
+<section id="ja" lang="ja">
+  <nav class="langs" aria-label="Language">
+      <a href="#en" lang="en" hreflang="en">English</a>
+      <span aria-current="page">日本語</span>
+  </nav>
+  <h1>Stacksmithの更新内容</h1>
+  <p class="intro">アップデートごとの更新内容を、新しい順に掲載しています。</p>
+
+  <article>
+    <h2><time datetime="2026-12-07">2026年12月7日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>「同じカードをまとめる」をオフにすると、カードを1枚だけ選んで移動や削除ができます。</li>
+      <li>デッキのサイドボードに直接スキャンできます。「カードを追加」でサイドボードを選び、スキャンボタンをタップしてください。</li>
+      <li>コレクションに、デッキに入っているカードを表示する絞り込みが加わりました。</li>
+      <li>パウパーコマンダーのデッキで、アンコモンの統率者が「適正ではない」と表示されなくなりました。</li>
+      <li>ほかのカードの後に同じカードを再びスキャンすると、スキャンリストに別の行として表示されます。</li>
+      <li>スキャン結果に、見つけた版のセットシンボルが表示されます。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-12-05">2026年12月5日</time></h2>
+    <p class="tag">バージョン 2.1.5</p>
+    <ul>
+      <li>「プレイ」が専用のタブになりました。</li>
+      <li>ホームからカメラでカードを調べられます（追加はしません）。</li>
+      <li>カード1枚ごとに状態を設定でき、プレイ済みのカードは価格が下がります。</li>
+      <li>「同じカードをまとめる」をオフにすると1枚ずつ表示。1枚に入れた購入価格はその1枚に残ります。</li>
+      <li>各自の端末で遊ぶとき、タブレットを卓の真ん中の「みんなで見る画面」にできます。</li>
+      <li>古いカードの版をより正しく見分け、日本語のカードは日本語で保存されます。</li>
+      <li>Androidのカメラ映像がより鮮明になりました。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-28">2026年11月28日</time></h2>
+    <p class="tag">バージョン 2.1.4</p>
+    <ul>
+      <li>Androidの手持ちスキャンを暗所で改善し、重ねたカードも見つけやすくしました。</li>
+      <li>認識できないカードが続いたときのReset、カメラのRetryを追加。</li>
+      <li>スキャン一覧で確認・編集・削除。名前やデッキから追加。iPhoneのレンズも自動選択。</li>
+      <li>カード詳細からカードの問題を報告できます。日本語カード名の表示も修正。</li>
+      <li>カード画像グリッドの横並び枚数を選べます。</li>
+      <li>マイデッキの並べ替え、デッキページの絞り込みとセクション表示を改善。</li>
+      <li>候補に所持数・価格・おすすめ理由を表示し、重複を減らしてテーマや色に合わせます。</li>
+      <li>足りないカードをウィッシュリストへ追加。重複するデッキ名は番号で区別。</li>
+      <li>一部のコピーだけを移動し、最後の1枚を削除した後もUndoできます。</li>
+      <li>複数選択のカード数・コピー数・合計金額を表示。セットや形式、価格で絞り込めます。</li>
+      <li>バックアップをこの端末に保存し、日付やサイズを確認して復元できます。</li>
+      <li>途中で止まったインポートや読み込めない行を案内。CSV共有・コピーも改善。</li>
+      <li>日と夜、指輪の誘惑を記録できます。Planechaseにも対応。</li>
+      <li>ライフの一括変更や直接入力、毒・統率者ダメージ・カスタムカウンターを管理。</li>
+      <li>プレイヤーをドラッグで移動し、毒の対象を各パネルに表示。</li>
+      <li>タイマー、コイン投げ、退出案内、ゲーム終了前の確認を改善。</li>
+      <li>一部プロモの価格を修正。未所持カードにも価格アラートを設定できます。</li>
+      <li>通知済みアラートの価格と日付を確認でき、為替レートの取得は再試行できます。</li>
+      <li>購入エラー時に、ストアへのサインインと接続の確認を案内。</li>
+      <li>デッキ価格の計算方法とカード画像URLを改善。</li>
+      <li>共有対戦では全員が同じバージョンを使ってください。カード画像を引き続き表示するには、アプリを最新版に更新してください。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-17">2026年11月17日</time></h2>
+    <p class="tag">バージョン 2.1.3</p>
+    <ul>
+      <li>マイデッキで、デッキをフォルダに分けて整理できるようになりました。</li>
+      <li>カードをデッキに直接スキャンできます。デッキの⋮メニューを開いて「このデッキにスキャン」をタップしてください。</li>
+      <li>フォルダにデッキをまとめて入れていませんか？そのフォルダをそのままデッキにできるようになりました。</li>
+      <li>「インポート/エクスポート」から、すべてのフォルダ、またはすべてのデッキを1つのCSVファイルに書き出せます。</li>
+      <li>カードをまとめて買ったときは、購入価格を一度にまとめて設定できます。</li>
+      <li>コレクションをセットで絞り込めるようになりました。</li>
+      <li>デッキページで、カードをリストの代わりに画像で表示できます。</li>
+      <li>プレイで、各統率者をどの版で表示するか選べます。</li>
+      <li>手持ちモードでのスキャン中に、ピンチ操作でズームできます。</li>
+      <li>より多くのカードの日本語名が正しく表示されるようになりました。</li>
+      <li>スキャン中にカードが2回追加されることがある不具合を修正しました。</li>
+      <li>2台のデバイスで同期やカードの送信をする前に、両方をこのバージョンにアップデートしてください。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-13">2026年11月13日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>カードが多いコレクションでの動作が大幅に速くなりました。コレクション画面の表示や、スキャン・枚数の変更・移動の後の更新が速くなり、大量に取り込んだカードの価格を読み込む間も動作が重くなりません。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-10">2026年11月10日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>1台での対戦と「自分のライフカウンター」で、プレイヤーの背景に統率者のアートや好きな写真を設定できるようになりました。写真はプレイヤーのプロフィールにも保存できます。背景の設定は無料です。</li>
+      <li>プレイヤーの番号をタップして、12色から色を選べるようになりました。1台で新しく対戦を始めるときは、統率者戦・4人が選ばれています。「同じメンバーでもう一度」では、これまでどおり前のメンバーを使えます。</li>
+      <li>1台での対戦では、自分の統率者のダメージ画面から統率者税も変更できるようになりました。統率者のカードを選んでいなくても使えます。</li>
+      <li>大量のカードのインポートや、大きなフォルダーの削除でAndroidアプリが終了する問題を修正しました。Sortedのフォルダー名を引き継ぎ、トークンや一部の特殊なフォイル仕様をより正確に判定できるようになりました。</li>
+      <li>インポート時に、YYYY-MM-DD形式の購入日や追加日を引き継げるようになりました。価格の通貨がファイルに書かれていない場合は、取り込む前に選べます。購入額は元の通貨で保存し、最初の評価額は利用できる為替レートで価格参照先の通貨に換算します。</li>
+      <li>ファイル内のフォルダーをそのまま取り込み、その中からデッキにするものとフォーマットを選べるようになりました。各デッキの統率者は後から設定できます。</li>
+      <li>無料のフォルダー数上限に達していなければ、上限を超える場合でもファイル内の全フォルダーを取り込めます。上限に達した後、さらにフォルダーを作るにはProが必要です。</li>
+      <li>Scryfallで日本語名が入れ替わっていた《戦天使》と《コーの戦士》を、アプリ側で修正しました。以前、別のカードとして保存された分は、誤った項目を削除して正しいカードを追加し直してください。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-08">2026年11月8日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>すべての価格の参照先と表示通貨を無料で使えるようになりました。TCGplayerのLow・Mid・High、Card Kingdom 現金買取も含みます。</li>
+      <li>「各自の端末で遊ぶ」に「自分のライフカウンター」を追加しました。自分のライフだけをこのスマホで管理できます。</li>
+      <li>「同じメンバーでもう一度」の「リセット」で、次のゲームをプレイヤー名なしで始められます。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-04">2026年11月4日</time></h2>
+    <p class="tag">バージョン 2.1.1</p>
+    <ul>
+      <li>カード画像を見ながら組める、新しいデッキ作成画面を追加しました。統率者やテーマ、デッキに足りない役割に合うカードをおすすめします。カードをタップすると、おすすめの理由や、そのカードで完成するコンボを確認できます。</li>
+      <li>予算や目指す強さを設定できるようになりました。統率者戦ではブラケットを選べます。おすすめを所持カードだけに絞ることもでき、デッキ作成ガイドにも同じ目標が反映されます。</li>
+      <li>複数のカードや基本土地をまとめて追加し、変更を取り消せるようになりました。「作成モード」と「リストモード」を切り替えながらデッキを組めます。</li>
+      <li>カードの絞り込みに「ルール文章」を追加しました。コレクション、ほしい物リスト、デッキにカードを追加するときも、他の条件と組み合わせて検索できます。</li>
+      <li>両面トークンを1枚のカードとして管理できるようになりました。裏面をスキャンや名前検索で選ぶか、別々に読み取った表裏を1枚にまとめられます。デッキに必要なトークンの確認にも両面を使います。表裏を設定したトークンを送るときは、両方のデバイスでアプリを更新してください。</li>
+      <li>カード詳細、サンプルハンド、対戦画面で両面カードの表裏を切り替えられるようになりました。《魔導戦士、ティナ》と《見習いの愚行》など、両面カードを含むコンボが見つからない問題も修正しました。ブラケットの数字が表示からはみ出す問題も修正しました。</li>
+      <li>3人対戦のレイアウトを見直し、統率者の画像を大きくしました。3人で先攻を決めるダイスは通常の6面ダイスになりました。共有対戦でも、統率者を選ばずに統率者税を記録できます。共有対戦を遊ぶには、全員がアプリを更新してください。</li>
+      <li>iPhoneでは、スキャン以外のタブで画面の左端からスワイプして戻れるようになりました。</li>
+      <li>Scryfall上の日本語版《統率の塔》の画像に誤りがあります。FINAL FANTASY統率者の3種類（FIC 484・485・486）をアプリ側で個別に指定し、正しい絵柄の英語版画像を使うようにしました。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-31">2026年10月31日</time></h2>
+    <p class="tag">バージョン 2.1.0</p>
+    <ul>
+      <li>保存したデッキや、新しいデッキを探す機能を「デッキ」タブにまとめました。 切り替えボタンをコンパクトにし、デッキのカード一覧と統計を同じページにまとめました。</li>
+      <li>近くのデバイスとカードやデッキを送受信できます。「デバイスを同期」では、内容を確認してから相手のコレクションを置き換えられます。インターネットは不要です。 コレクションでは送るフォルダを選ぶか、すべて選択できます。アプリの全内容の送受信は設定から行います。</li>
+      <li>各プレイヤーが自分のスマホで対戦を共有できます。ライフ、カウンター、統率者ダメージ、ダイス、ターンのタイマーを、インターネットなしで共有します。 自分のライフを大きく、統率者カードを小さく表示し、スマホの横向き用レイアウトを追加しました。</li>
+      <li>対戦を終了したら、同じメンバーですぐに再戦できます。統率者と一緒にプレイヤーを保存でき、ダイスにはD12が加わりました。</li>
+      <li>コレクションで未開封品を管理し、構築済みデッキの商品ページから中身のカードを追加できます。「単色」や「デッキに入っていない」で絞り込んだり、カードの価格を非表示にしたりできます。</li>
+      <li>一度開いたデッキのページとコンボはオフラインでも表示できます。スキャンや近くのデバイスとの接続、アプリの文章も改善しました。</li>
+      <li>応援メニューを設定に移しました。「ブースターパックをおごる」から1回限りの応援の金額を選べます。応援は任意で、追加機能はありません。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-25">2026年10月25日</time></h2>
+    <p class="tag">バージョン 2.0.2</p>
+    <ul>
+      <li>カード詳細で1枚ずつプロキシに切り替えられ、手入力での追加時にも指定できます。「P」で区別し、価格は表示せず、所持資産の合計にも含めません。</li>
+      <li>スキャン中のメモリの解放を改善し、メモリ不足によるクラッシュのリスクを軽減。カメラの解像度と文字認識の頻度は変わりません。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-25">2026年10月25日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>「Chun-Li, Countless Kicks」など、特別な別名を持つ版では印刷された英語名を表示。カードの識別と版の選択は変わりません。</li>
+      <li>所持カードのメニューから「すべてのカード」を開くと、全フォルダのカードをまとめて確認。見出しのボタンでリストとグリッドを切り替えられます。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-24">2026年10月24日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>デッキのメインとサイドボードを所持カードへまとめて追加。保存前に追加先フォルダを選べます。</li>
+      <li>スキャン中にライトを点灯できるようになりました。対応機種では明るさも調整できます。</li>
+      <li>ほしい物の絞り込みを項目ごとに開閉。条件に合うカードを画像で確認し、チェックしてまとめて追加できます。</li>
+      <li>共闘の統率者を大きなカードで選択。相手の統率者はタップでダメージを1追加、長押しで編集できます。</li>
+      <li>メインデッキの概算金額を見やすく表示。サイドボードと検討中のカードを含む合計も確認できます。</li>
+      <li>晴れる屋のデッキをブラウザで書き出して貼り付け。統率者とサイドボードの区分も引き継げます。</li>
+      <li>Dragon ShieldのCSVを取り込めない問題を修正。正しいファイルを書き出すための案内も見直しました。</li>
+      <li>タグのメニューから名前変更・削除が可能に。カードと、そのカードに付けたほかのタグは残ります。</li>
+      <li>日本語名をふりがなの有無にかかわらず検索可能に。FF・継承史全64種の別名にも対応しました。</li>
+      <li>カードを手入力で追加する際に、版と絵柄を画像一覧から選べるようになりました。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-23">2026年10月23日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>所持カードの3点メニューに「すべてのカード」を追加しました。</li>
+      <li>フォルダ削除時に、カードをスキャンリストや別のフォルダへ移すか、一緒に削除するか選べます。</li>
+      <li>設定でサウンドと振動を別々に切り替えられるようになりました。</li>
+      <li>所持カードとほしい物で、色・マナ総量を含む同じ並べ替え項目を使えます。</li>
+      <li>ほしい物を開くと、フォルダ一覧を表示するようになりました。</li>
+      <li>カードを複数選択し、まとめてタグを付けられます。</li>
+      <li>取り込み操作を整理し、カードの言語の決まり方を説明する案内を追加しました。</li>
+      <li>「裏稼業の男、サラマンダー」の日本語検索を修正しました。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-23">2026年10月23日</time></h2>
+    <p class="tag">アプリ内アップデート</p>
+    <ul>
+      <li>枠なしショックランドなどのリバーシブル・カードが、デッキで正しく認識されるようになりました。</li>
+      <li>デッキで選んだ土地の版を保持し、基本土地の所持状況を正しく表示します。</li>
+      <li>スキャンしたカードの言語を手動で選び、その言語の価格を表示できるようになりました。</li>
+      <li>自分の統率者から受けたダメージを記録できるようになりました。</li>
+      <li>サイコロの色を切り替える項目名を「反転」に変更しました。</li>
+      <li>ストアから遅れて届いた確認結果により、購入済みのProがロックされることがある問題を修正しました。</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-22">2026年10月22日</time></h2>
+    <p class="tag">バージョン 2.0.1</p>
+    <ul>
+      <li>伝説、トークン、英雄譚、基本でない土地、サブタイプ、能力でカードを絞り込めます。能力はアプリの言語で検索できます。</li>
+      <li>プレイのライフ表示を修正し、大きな画面ではカードと数字を拡大しました。席順は時計回りになり、タイマーと端末の回転設定への対応を改善しました。プレイヤー名も保存します。</li>
+      <li>パートナーを追加しやすくなり、卓上で統率者税を確認できます。相手の統率者をタップするとダメージが増えます。統率者のスキャン画面はカードを選ぶプレイヤーの向きになります。</li>
+      <li>設定やダイスメニューで、テーマと同じ色か反対の色のダイスを選べます。</li>
+      <li>デッキにメインデッキの合計金額と、価格がないカードの数を表示します。</li>
+      <li>日本の価格に店舗の在庫状況を表示し、日本の店舗に掲載がない場合はTCGplayerの価格を円換算します。他の市場の価格にはアスタリスクを付け、価格の参照先が変わった際の不自然な値動きを防ぎます。</li>
+      <li>日本語でのカード検索とインポートを改善しました。リストを英語や日本語で共有し、不足カードをコピーして晴れる屋で使えます。新しいカードの翻訳も更新されます。</li>
+      <li>検索、フィルター、統率者、タグの入力欄がキーボードに隠れにくくなりました。</li>
+      <li>設定からフィードバックを送れます。更新後に変更内容を表示し、対応する小さな修正はストアの更新を待たずに届きます。</li>
+    </ul>
+  </article>
+
+  <p class="legal"><a href="support.html">サポート</a> · <a href="privacy.html">プライバシーポリシー</a><br>
+  Magic: The Gathering is copyrighted by Wizards of the Coast. Stacksmith is not produced, endorsed, supported, or affiliated with Wizards of the Coast.</p>
+</section>
+
+<section id="en" lang="en">
+  <nav class="langs" aria-label="Language">
+      <span aria-current="page">English</span>
+      <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+  </nav>
+  <h1>What's new in Stacksmith</h1>
+  <p class="intro">The notes from every update, newest first.</p>
+
+  <article>
+    <h2><time datetime="2026-12-07">December 7, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Turn off Group identical cards, then pick one copy of a card to move or delete just that copy.</li>
+      <li>Scan cards straight onto a deck's sideboard: in Add card, pick Sideboard, then tap the scan button.</li>
+      <li>A new Inventory filter shows the cards that are in a deck.</li>
+      <li>Pauper Commander decks no longer mark an uncommon commander as not legal.</li>
+      <li>A card you scan again after other cards gets its own line in the scan list.</li>
+      <li>The scan panel shows the set symbol of the printing it found.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-12-05">December 5, 2026</time></h2>
+    <p class="tag">Version 2.1.5</p>
+    <ul>
+      <li>Play has its own tab now.</li>
+      <li>Look up a card with the camera from Home, without adding it.</li>
+      <li>Each copy of a card can have its own condition. Played copies are worth less.</li>
+      <li>Turn off Group identical cards to see every copy on its own line. A price you paid for one copy stays with that copy.</li>
+      <li>When each player has a device, a tablet can be the shared screen in the middle of the table.</li>
+      <li>Scanning finds the right printing of older cards more often, and Japanese cards are saved in Japanese.</li>
+      <li>On Android the camera picture is sharper.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-28">November 28, 2026</time></h2>
+    <p class="tag">Version 2.1.4</p>
+    <ul>
+      <li>Handheld scanning on Android works better in low light and finds stacked cards more easily.</li>
+      <li>If cards stop scanning, tap the new Reset button. If the camera can’t start, tap Retry.</li>
+      <li>Check, change or remove cards in the scan list. Add cards by name or from a deck. iPhones now pick the lens on their own.</li>
+      <li>Report a problem with a card from its details. Japanese card names are fixed too.</li>
+      <li>Choose how many cards go in each row of a picture grid.</li>
+      <li>My Decks has more ways to sort, and deck pages have better filters and sections.</li>
+      <li>Suggestions show how many you own, the price and why a card fits. They repeat less and match your themes and colors better.</li>
+      <li>Add a deck’s missing cards to your wishlist. Decks with the same name get a number.</li>
+      <li>Move only some copies of a card, and undo even after you delete the last copy.</li>
+      <li>A selection shows how many cards and copies it has and their total value. Filter by set, format or price.</li>
+      <li>Save a backup to this device. Before you restore, you can see each backup’s date and size.</li>
+      <li>The app tells you when an import stops partway or a line can’t be read. Sharing and copying CSV lists is better too.</li>
+      <li>Track day and night and the Ring’s temptations. Planechase is here too.</li>
+      <li>Change life 10 at a time or type it in. Track poison, commander damage and custom counters.</li>
+      <li>Drag players to move them. Poison shows on every player’s panel.</li>
+      <li>Improved the timer, the coin flip, what you see when you leave a game and the check before a game ends.</li>
+      <li>Fixed the prices of some promos. You can set a price alert on a card you don’t own.</li>
+      <li>An alert that went off keeps its price and date. If exchange rates don’t load, you can retry.</li>
+      <li>If a purchase fails, the app asks you to check that you’re online and signed in to the store.</li>
+      <li>Improved how deck prices are worked out and how card pictures load.</li>
+      <li>In a Nearby game, everyone needs the same version. To keep seeing card pictures, keep the app up to date.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-17">November 17, 2026</time></h2>
+    <p class="tag">Version 2.1.3</p>
+    <ul>
+      <li>You can now sort your decks into folders in My Decks.</li>
+      <li>Scan cards straight into a deck. Open the deck's ⋮ menu and tap Scan into this deck.</li>
+      <li>Have a deck sitting in a folder? You can now turn that folder into a deck.</li>
+      <li>Export all your folders, or all your decks, to a single CSV file from Import/Export.</li>
+      <li>Bought a pile of cards at once? Set the price you paid for all of them in one go.</li>
+      <li>You can now filter your Inventory by set.</li>
+      <li>Deck pages can show your cards as pictures instead of a list.</li>
+      <li>In Play, you can pick which printing of each commander to show.</li>
+      <li>Pinch to zoom when you scan in Handheld mode.</li>
+      <li>More Japanese card names now show correctly.</li>
+      <li>Fixed a bug where a card was sometimes added twice while scanning.</li>
+      <li>Before you sync or send cards between two devices, update both to this version.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-13">November 13, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Large collections are much faster. Inventory opens and updates more quickly after a scan, a quantity change or a move, and the app no longer slows down while a big import's prices load.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-10">November 10, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Use commander artwork or a custom photo as a player background in one-phone games and the Personal life counter. Custom photos can be saved with player profiles. These backgrounds are free to use.</li>
+      <li>Tap a player's numbered badge to choose from 12 colors. A new one-phone game now starts with Commander and four players selected; Play again with these players still reuses your table.</li>
+      <li>On a one-phone table, adjust commander tax in your own commander's damage popup, even if you haven't selected a commander.</li>
+      <li>Fixed an Android crash when importing large collections or deleting large folders. Sorted imports now keep the file's folder names and recognize more token names, and some special-foil printings match more accurately.</li>
+      <li>Imports can keep purchase or added dates written as YYYY-MM-DD. If prices have no currency, choose it before importing. Paid amounts keep their original currency, while starting values are converted to your price source's currency using the available exchange rate.</li>
+      <li>Keep the folders listed in your import file, then choose which ones to turn into decks and select their formats. You can set each deck's commander afterward.</li>
+      <li>If you're below the free folder limit, an import can bring in all the file's folders, even if that takes you over the limit. Once you reach the limit, you'll need Pro to create more folders.</li>
+      <li>Scryfall had the Japanese names of Warrior Angel and Warrior en-Kor swapped. The app now corrects those names. If a copy was previously saved as the wrong card, remove that incorrect entry and add the correct card again.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-08">November 8, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Every price source and display currency is now free, including TCGplayer Low, Mid and High and the Card Kingdom cash buylist.</li>
+      <li>Choose Each player has a device, then Personal life counter to track just your own life total on this phone.</li>
+      <li>Tap Reset under Play again with these players to start your next game without their names.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-11-04">November 4, 2026</time></h2>
+    <p class="tag">Version 2.1.1</p>
+    <ul>
+      <li>Build decks with card images and suggestions based on your commander, themes and the roles your deck needs. Tap a suggestion to see why it fits and which combos it can complete.</li>
+      <li>Set a budget and a target Commander bracket or power level, or limit suggestions to cards you own. These goals also guide the deck wizard.</li>
+      <li>Add several cards at once, fill in basic lands and undo changes. Switch between Build mode and List mode as you work.</li>
+      <li>Search rules text alongside the existing card filters, including when adding cards to your collection, wishlist or deck.</li>
+      <li>Set a token’s back side by scanning or searching, or link two separately scanned faces as one card. Both faces count toward the tokens your decks need. Update the app on both devices before sending paired tokens.</li>
+      <li>Flip double-faced cards in card details, test hands and Play. Fixed missing combos involving double-faced cards, including Terra and The Apprentice’s Folly. Bracket numbers now stay visible in their badges.</li>
+      <li>Larger commander images and a clearer three-player layout. Three-player games now use a regular six-sided die to choose who goes first. Shared games also support commander tax without a selected commander. For shared games, update the app on every player’s phone.</li>
+      <li>On iPhone, swipe in from the left edge to go back in every tab except Scan.</li>
+      <li>Scryfall has incorrect images for three Japanese Command Tower printings from FINAL FANTASY Commander (FIC 484, 485 and 486). We added a manual workaround that shows their English images with the correct artwork.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-31">October 31, 2026</time></h2>
+    <p class="tag">Version 2.1.0</p>
+    <ul>
+      <li>Your saved decks, deck discovery and deck search are now together in the Decks tab. Navigation takes up less space, and deck cards and stats share one page.</li>
+      <li>Send cards and decks to a nearby device. Use Sync device to copy your collection to another device, with a review before replacing its collection. No internet needed. In Inventory, choose which folders to send or select all. Whole-app transfers stay in Settings.</li>
+      <li>Play a shared game with each player on their own phone. Keep life totals, counters, commander damage, dice and turn timers together without internet. Your life total is larger, your commander cards are smaller, and phone landscape has a layout of its own.</li>
+      <li>End a game and start a rematch with the same players. Save player profiles with their commanders, and roll the new D12.</li>
+      <li>Track sealed products in Inventory, add a precon’s cards from its product page, and find spare cards with the Monocolor and Not in a deck filters. You can also hide card values.</li>
+      <li>Deck pages and combos you have opened stay available offline. Scanning, nearby connections and wording have also been improved.</li>
+      <li>Open support from Settings. Buy me a booster pack lets you choose a one-time tip amount. Tips are optional and do not unlock extra features.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-25">October 25, 2026</time></h2>
+    <p class="tag">Version 2.0.2</p>
+    <ul>
+      <li>Mark individual copies as proxies in card details or when adding cards manually. Proxies show a P marker, have no displayed price and do not contribute to your collection value.</li>
+      <li>Improved memory cleanup while scanning to reduce the risk of crashes when memory is low. Camera resolution and OCR frequency are unchanged.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-25">October 25, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Special printings with alternate titles now show their printed English name, including Chun-Li, Countless Kicks. Card identity and printing selection are unchanged.</li>
+      <li>Open All cards from the Inventory menu to see cards across folders, then switch between list and grid using the button beside the heading.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-24">October 24, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Add a deck’s main cards and sideboard to Inventory, choosing a destination folder before saving new copies.</li>
+      <li>Turn on the flashlight while scanning, and adjust its brightness on cameras that support brightness control.</li>
+      <li>Expand only the Wishlist filters you need, see matching card images as you filter, and check several to add together.</li>
+      <li>Choose Partner commanders from larger cards. Tap an opposing commander to add one damage, or hold to edit.</li>
+      <li>See the main deck estimate more clearly, alongside a separate total including the sideboard and Considering cards.</li>
+      <li>Import Hareruya decks by exporting text in your browser and pasting it here, with commander and sideboard sections preserved.</li>
+      <li>Fixed Dragon Shield CSV files that failed to import, with clearer guidance for exporting the correct file.</li>
+      <li>Rename or delete tags from the tag menu, keeping your cards and any other tags attached to them.</li>
+      <li>Search Japanese names with or without furigana, including all 64 alternate names from FINAL FANTASY Through the Ages.</li>
+      <li>When adding cards manually, browse printing images and choose the edition and artwork you want before adding.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-23">October 23, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Added All cards to Inventory’s three-dot menu.</li>
+      <li>Deleting a folder now lets you move its cards to Scan list or another folder, or delete them too.</li>
+      <li>Sound and vibration now have separate controls in Settings.</li>
+      <li>Inventory and wishlists use the same sort options, including color and mana value.</li>
+      <li>Wishlists now open to a folder list.</li>
+      <li>Select multiple cards and tag them all at once.</li>
+      <li>Tidied up the import controls and added a note explaining how card language is chosen.</li>
+      <li>Fixed Japanese searches for 「裏稼業の男、サラマンダー」.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-23">October 23, 2026</time></h2>
+    <p class="tag">In-app update</p>
+    <ul>
+      <li>Fixed deck recognition for reversible cards, including borderless shocklands.</li>
+      <li>Decks keep your chosen land printing and correctly show owned basic lands.</li>
+      <li>You can set a scanned copy’s language by hand and see the matching price.</li>
+      <li>You can now track damage you take from your own commander.</li>
+      <li>The dice color switch is now called “Invert”.</li>
+      <li>Fixed an issue where a delayed store check could lock Pro after a completed purchase.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2><time datetime="2026-10-22">October 22, 2026</time></h2>
+    <p class="tag">Version 2.0.1</p>
+    <ul>
+      <li>Find cards with Legendary, Token, Saga, nonbasic land, subtype and ability filters. Search abilities in your app language.</li>
+      <li>Play has clearer life totals and larger cards on big screens, clockwise seats, improved timers and rotation that follows your device setting. Player names are remembered.</li>
+      <li>Add a partner more easily, see commander tax on the table and tap an opposing commander to add damage. Commander scanning faces the player choosing the card.</li>
+      <li>Choose dice colors that match or contrast with your theme, from Settings or the dice menu.</li>
+      <li>Deck pages show the main deck's total value and count cards without a price.</li>
+      <li>Japanese prices show shop stock and use converted TCGplayer prices when no Japanese shop lists a card. An asterisk marks prices from another market, and switching price sources no longer creates misleading value jumps.</li>
+      <li>Japanese card searches and imports work more reliably. Share lists in English or Japanese, copy missing-card lists for Hareruya and receive updated translations for new cards.</li>
+      <li>Search, filter, commander and tag fields make more room for the keyboard.</li>
+      <li>Send feedback from Settings, see release notes after updates and receive compatible small fixes between store releases.</li>
+    </ul>
+  </article>
+
+  <p class="legal"><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a><br>
+  Magic: The Gathering is copyrighted by Wizards of the Coast. Stacksmith is not produced, endorsed, supported, or affiliated with Wizards of the Coast.</p>
+</section>
+</main>
+<script>
+  if (!location.hash && /^ja\b/i.test(navigator.language || '')) location.replace('#ja');
+  var titles = {"en":"What's new in Stacksmith","ja":"Stacksmithの更新内容"};
+  function shown() {
+    var lang = location.hash === '#ja' ? 'ja' : 'en';
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+  }
+  addEventListener('hashchange', shown);
+  shown();
+</script>
+</body>
+</html>

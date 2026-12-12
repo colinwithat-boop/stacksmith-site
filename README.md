@@ -12,6 +12,12 @@ morning).
 - `privacy.html`, `support.html`, `index.html`: the app's privacy policy and
   support pages (the policy's source copy lives in the app repo under
   `store/`; copy it here after a change).
+- `updates.html`: every update's in-app notes, newest first, in English
+  and Japanese (Japanese at `updates.html#ja`, and for a Japanese browser).
+  Generated, never edited by hand: the app repo's
+  `scripts/site/updates-page.mjs` writes it from that repo's
+  `store/release-history.json`. Pushing it publishes it in minutes
+  (publish-now.yml).
 - `feedback.html` (served at /feedback): the Japanese feedback page, for
   bug reports and feature requests from users in Japan. It posts to
   `functions/api/feedback.js`, a Cloudflare Pages Function (`wrangler pages
