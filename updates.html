@@ -14,15 +14,20 @@
   ul { padding-left: 22px; margin: 12px 0 0; }
   a { color: #2b6cb0; }
   .intro { color: #5b6472; margin-bottom: 24px; }
-  .langs { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; margin-bottom: 12px; }
-  .langs span { font-weight: 600; }
+  .langs { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+  .toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: #e3e7ee; }
+  .toggle a { padding: 9px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; line-height: 1.4; color: #4a5361; text-decoration: none; }
+  html.js[lang="en"] .toggle a[data-lang="en"], html.js[lang="ja"] .toggle a[data-lang="ja"] { background: #fff; color: #10141b; box-shadow: 0 1px 3px rgba(16, 20, 27, 0.18); }
   article { background: #fff; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 18px 6px; margin: 0 0 16px; }
   .tag { display: inline-block; margin: 6px 0 0; padding: 1px 10px; border-radius: 999px; background: #e8eef7; color: #2c4a72; font-size: 13px; font-weight: 600; }
   .legal { margin-top: 40px; padding-top: 16px; border-top: 1px solid #dfe3ea; color: #5b6472; font-size: 14px; }
-  section { scroll-margin-top: 32px; }
-  #ja { display: none; }
-  #ja:target { display: block; }
-  #ja:target ~ #en { display: none; }
+  /* A link to #ja or #en opens at the top, toggle in view, not scrolled to the section. */
+  section { scroll-margin-top: 100vh; }
+  html.js section { display: none; }
+  html.js[lang="en"] #en, html.js[lang="ja"] #ja { display: block; }
+  html:not(.js) #ja { display: none; }
+  html:not(.js) #ja:target { display: block; }
+  html:not(.js) #ja:target ~ #en { display: none; }
   @media (prefers-color-scheme: dark) {
     body { background: #0f1115; color: #e9edf3; }
     a { color: #7fb4ee; }
@@ -30,16 +35,63 @@
     .legal { border-top-color: #282d36; }
     article { background: #171a20; border-color: #282d36; }
     .tag { background: #1f2a3a; color: #b5cdf0; }
+    .toggle { background: #1d2129; }
+    .toggle a { color: #98a1b0; }
+    html.js[lang="en"] .toggle a[data-lang="en"], html.js[lang="ja"] .toggle a[data-lang="ja"] { background: #343a46; color: #e9edf3; box-shadow: none; }
   }
 </style>
+<script>
+(function () {
+  var langs = ["en","ja"], titles = {"en":"What's new in Stacksmith","ja":"Stacksmithの更新内容"}, labels = {"en":"Language","ja":"言語"}, key = 'stacksmith-updates-lang';
+  var root = document.documentElement;
+  function known(l) { return langs.indexOf(l) >= 0 ? l : null; }
+  function pick() {
+    var l = known(location.hash.slice(1));
+    if (l) return l;
+    try { l = known(localStorage.getItem(key)); } catch (e) {}
+    if (l) return l;
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < list.length; i++) {
+      l = known(String(list[i]).toLowerCase().split('-')[0]);
+      if (l) return l;
+    }
+    var zone = '';
+    try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    for (i = 0; i < list.length; i++) if (/-jp$/i.test(String(list[i]))) zone = 'Asia/Tokyo';
+    return zone === 'Asia/Tokyo' ? 'ja' : 'en';
+  }
+  function mark() {
+    var nav = document.querySelector('.langs');
+    if (!nav) return;
+    nav.setAttribute('aria-label', labels[root.lang]);
+    var links = nav.querySelectorAll('a[data-lang]');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('data-lang') === root.lang) links[i].setAttribute('aria-current', 'true');
+      else links[i].removeAttribute('aria-current');
+    }
+  }
+  function show(l) { root.lang = l; document.title = titles[l]; mark(); }
+  root.className = 'js';
+  show(pick());
+  document.addEventListener('DOMContentLoaded', mark);
+  addEventListener('hashchange', function () { show(pick()); });
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-lang]') : null;
+    if (!a) return;
+    e.preventDefault();
+    var l = a.getAttribute('data-lang');
+    show(l);
+    try { localStorage.setItem(key, l); } catch (err) {}
+    try { history.replaceState(null, '', '#' + l); } catch (err) {}
+  });
+})();
+</script>
 </head>
 <body>
 <main>
+<nav class="langs" aria-label="Language"><span class="toggle"><a href="#en" data-lang="en" lang="en" hreflang="en">English</a><a href="#ja" data-lang="ja" lang="ja" hreflang="ja">日本語</a></span></nav>
+
 <section id="ja" lang="ja">
-  <nav class="langs" aria-label="Language">
-      <a href="#en" lang="en" hreflang="en">English</a>
-      <span aria-current="page">日本語</span>
-  </nav>
   <h1>Stacksmithの更新内容</h1>
   <p class="intro">アップデートごとの更新内容を、新しい順に掲載しています。</p>
 
@@ -264,10 +316,6 @@
 </section>
 
 <section id="en" lang="en">
-  <nav class="langs" aria-label="Language">
-      <span aria-current="page">English</span>
-      <a href="#ja" lang="ja" hreflang="ja">日本語</a>
-  </nav>
   <h1>What's new in Stacksmith</h1>
   <p class="intro">The notes from every update, newest first.</p>
 
@@ -491,16 +539,5 @@
   Magic: The Gathering is copyrighted by Wizards of the Coast. Stacksmith is not produced, endorsed, supported, or affiliated with Wizards of the Coast.</p>
 </section>
 </main>
-<script>
-  if (!location.hash && /^ja\b/i.test(navigator.language || '')) location.replace('#ja');
-  var titles = {"en":"What's new in Stacksmith","ja":"Stacksmithの更新内容"};
-  function shown() {
-    var lang = location.hash === '#ja' ? 'ja' : 'en';
-    document.documentElement.lang = lang;
-    document.title = titles[lang];
-  }
-  addEventListener('hashchange', shown);
-  shown();
-</script>
 </body>
 </html>

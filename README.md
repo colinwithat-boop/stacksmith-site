@@ -13,7 +13,8 @@ morning).
   support pages (the policy's source copy lives in the app repo under
   `store/`; copy it here after a change).
 - `updates.html`: every update's in-app notes, newest first, in English
-  and Japanese (Japanese at `updates.html#ja`, and for a Japanese browser).
+  or Japanese, with a toggle at the top (the first language follows the
+  visitor's browser, or Japan time; `#en` / `#ja` in a link pick one).
   Generated, never edited by hand: the app repo's
   `scripts/site/updates-page.mjs` writes it from that repo's
   `store/release-history.json`. Pushing it publishes it in minutes
