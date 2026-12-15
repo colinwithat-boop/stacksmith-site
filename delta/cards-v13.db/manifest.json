@@ -2,14 +2,6 @@
  "v": 1,
  "db": "cards-v13.db",
  "sets": {
-  "nac": {
-   "count": 4,
-   "bundleCount": 0,
-   "scryfallCount": 4,
-   "cards": "nac.json",
-   "sigs": "nac.bin",
-   "records": 4
-  },
   "nau": {
    "count": 24,
    "bundleCount": 0,
@@ -18,13 +10,13 @@
    "sigs": "nau.bin",
    "records": 24
   },
-  "pf27": {
-   "count": 1,
-   "bundleCount": 1,
-   "scryfallCount": 2,
-   "cards": "pf27.json",
-   "sigs": "pf27.bin",
-   "records": 1
+  "nac": {
+   "count": 4,
+   "bundleCount": 0,
+   "scryfallCount": 4,
+   "cards": "nac.json",
+   "sigs": "nac.bin",
+   "records": 4
   },
   "pw27": {
    "count": 4,
@@ -34,13 +26,21 @@
    "sigs": "pw27.bin",
    "records": 4
   },
-  "sds": {
-   "count": 29,
+  "pf27": {
+   "count": 1,
    "bundleCount": 1,
-   "scryfallCount": 30,
-   "cards": "sds.json",
-   "sigs": "sds.bin",
-   "records": 29
+   "scryfallCount": 2,
+   "cards": "pf27.json",
+   "sigs": "pf27.bin",
+   "records": 1
+  },
+  "ttrk": {
+   "count": 26,
+   "bundleCount": 1,
+   "scryfallCount": 27,
+   "cards": "ttrk.json",
+   "sigs": "ttrk.bin",
+   "records": 26
   },
   "ttrc": {
    "count": 14,
@@ -50,6 +50,14 @@
    "sigs": "ttrc.bin",
    "records": 14
   },
+  "sds": {
+   "count": 29,
+   "bundleCount": 1,
+   "scryfallCount": 30,
+   "cards": "sds.json",
+   "sigs": "sds.bin",
+   "records": 29
+  },
   "trc": {
    "count": 515,
    "bundleCount": 41,
@@ -57,14 +65,6 @@
    "cards": "trc.json",
    "sigs": "trc.bin",
    "records": 515
-  },
-  "ttrk": {
-   "count": 26,
-   "bundleCount": 1,
-   "scryfallCount": 27,
-   "cards": "ttrk.json",
-   "sigs": "ttrk.bin",
-   "records": 26
   },
   "trk": {
    "count": 451,
@@ -90,20 +90,20 @@
    "sigs": "smsh.bin",
    "records": 1
   },
-  "pw26": {
-   "count": 2,
-   "bundleCount": 23,
-   "scryfallCount": 25,
-   "cards": "pw26.json",
-   "sigs": "pw26.bin",
-   "records": 2
-  },
   "pf26": {
    "count": 2,
    "bundleCount": 17,
    "scryfallCount": 19,
    "cards": "pf26.json",
    "sigs": "pf26.bin",
+   "records": 2
+  },
+  "pw26": {
+   "count": 2,
+   "bundleCount": 23,
+   "scryfallCount": 25,
+   "cards": "pw26.json",
+   "sigs": "pw26.bin",
    "records": 2
   },
   "stla": {
@@ -171,12 +171,12 @@
    "records": 2
   },
   "sld": {
-   "count": 74,
+   "count": 91,
    "bundleCount": 2843,
-   "scryfallCount": 2917,
+   "scryfallCount": 2919,
    "cards": "sld.json",
    "sigs": "sld.bin",
-   "records": 83
+   "records": 100
   },
   "pmei": {
    "count": 6,
@@ -194,9 +194,9 @@
    "bytes": 2710
   },
   "ja": {
-   "file": "ja-69ab29271a5add234263878e89c4888a4af58e8fd0a031be262f10c9ea3eb52e.json",
-   "version": "69ab29271a5add234263878e89c4888a4af58e8fd0a031be262f10c9ea3eb52e",
-   "bytes": 351369
+   "file": "ja-d14835a25bcee9a6ebdbed5e67f92fe21dcfb54ca9d0380f5fb4a54a231839fd.json",
+   "version": "d14835a25bcee9a6ebdbed5e67f92fe21dcfb54ca9d0380f5fb4a54a231839fd",
+   "bytes": 351387
   },
   "de": {
    "file": "de-be5fb5f6ccdd3f979913646f47d00a83b7981d12fd083ccb5d1090c1458700bc.json",
@@ -209,9 +209,9 @@
    "bytes": 288205
   },
   "es": {
-   "file": "es-7c821a84afde922875b6d5ad0e916caa029354c7d54f755c615a3d6baebdcde2.json",
-   "version": "7c821a84afde922875b6d5ad0e916caa029354c7d54f755c615a3d6baebdcde2",
-   "bytes": 257298
+   "file": "es-f9e5e921cbb0255df16e2100de51d14e036ac830f9f6db2a329272b3af0945e9.json",
+   "version": "f9e5e921cbb0255df16e2100de51d14e036ac830f9f6db2a329272b3af0945e9",
+   "bytes": 257305
   },
   "it": {
    "file": "it-58a8f51c8475ebf4712bb94c07371af034a92314141cd9ca24cb9811f812f696.json",
