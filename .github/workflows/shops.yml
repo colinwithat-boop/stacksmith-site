@@ -58,6 +58,9 @@ jobs:
           git config user.email "stackscanapp@gmail.com"
           git add -A shops
           git commit -m "Game stores: refresh from OpenStreetMap and the curated list ($(date -u +%Y-%m-%d))"
+          # Another workflow (sealed.yml, set-names.yml) may have pushed since
+          # the checkout: take its commits first, or the push is refused.
+          git pull --rebase origin main
           git push
           # A push made with the workflow's own token starts no workflow, so
           # the site is published by hand here (prices.yml deploys it).
