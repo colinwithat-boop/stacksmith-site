@@ -1,0 +1,110 @@
+{
+ "id": "yellowsubmarine-omiya",
+ "asked": [
+  {
+   "q": "埼玉県さいたま市北区宮原町3-561",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%8C%97%E5%8C%BA%E5%AE%AE%E5%8E%9F%E7%94%BA3-561&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:58.926Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県さいたま市北区宮原町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%8C%97%E5%8C%BA%E5%AE%AE%E5%8E%9F%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:00.756Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266267414,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1354229517,
+     "lat": "35.9477380",
+     "lon": "139.6238288",
+     "category": "leisure",
+     "type": "park",
+     "place_rank": 24,
+     "importance": 0.08006889372091246,
+     "addresstype": "park",
+     "name": "今羽町団地中央公園",
+     "display_name": "今羽町団地中央公園, 北区, さいたま市, 埼玉県, 日本",
+     "address": {
+      "park": "今羽町団地中央公園",
+      "suburb": "北区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9474941",
+      "35.9479950",
+      "139.6236830",
+      "139.6239702"
+     ]
+    },
+    {
+     "place_id": 266214827,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 833604809,
+     "lat": "35.9470794",
+     "lon": "139.6257750",
+     "category": "leisure",
+     "type": "park",
+     "place_rank": 24,
+     "importance": 0.08006889372091246,
+     "addresstype": "park",
+     "name": "本郷町北公園",
+     "display_name": "本郷町北公園, 北区, さいたま市, 埼玉県, 日本",
+     "address": {
+      "park": "本郷町北公園",
+      "suburb": "北区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9469722",
+      "35.9471719",
+      "139.6256510",
+      "139.6258981"
+     ]
+    },
+    {
+     "place_id": 266328783,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1175767216,
+     "lat": "35.9472931",
+     "lon": "139.5979485",
+     "category": "leisure",
+     "type": "park",
+     "place_rank": 24,
+     "importance": 0.08006889372091246,
+     "addresstype": "park",
+     "name": "奈良町南公園",
+     "display_name": "奈良町南公園, 北区, さいたま市, 埼玉県, 日本",
+     "address": {
+      "park": "奈良町南公園",
+      "suburb": "北区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9472663",
+      "35.9473703",
+      "139.5978861",
+      "139.5981342"
+     ]
+    }
+   ]
+  }
+ ]
+}

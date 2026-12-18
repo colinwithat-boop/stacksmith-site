@@ -1,0 +1,121 @@
+{
+ "id": "hareruya-niigata",
+ "asked": [
+  {
+   "q": "新潟県新潟市中央区笹口1-10",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E7%AC%B9%E5%8F%A31-10&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:47.925Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "新潟県新潟市中央区笹口",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E7%AC%B9%E5%8F%A3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:50.041Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263003890,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1374911279,
+     "lat": "37.9126975",
+     "lon": "139.0641746",
+     "category": "highway",
+     "type": "cycleway",
+     "place_rank": 27,
+     "importance": 0.04006729762722209,
+     "addresstype": "road",
+     "name": "都市計画道路新潟駅東線",
+     "display_name": "都市計画道路新潟駅東線, 笹口一丁目, 笹口, 中央区, 新潟市, 新潟県, 950-0086, 日本",
+     "address": {
+      "road": "都市計画道路新潟駅東線",
+      "neighbourhood": "笹口一丁目",
+      "quarter": "笹口",
+      "suburb": "中央区",
+      "city": "新潟市",
+      "province": "新潟県",
+      "ISO3166-2-lvl4": "JP-15",
+      "postcode": "950-0086",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.9121085",
+      "37.9132515",
+      "139.0638886",
+      "139.0642979"
+     ]
+    },
+    {
+     "place_id": 262762158,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1374911280,
+     "lat": "37.9124484",
+     "lon": "139.0641558",
+     "category": "highway",
+     "type": "proposed",
+     "place_rank": 30,
+     "importance": 0.00006729762722204956,
+     "addresstype": "highway",
+     "name": "都市計画道路新潟駅東線",
+     "display_name": "都市計画道路新潟駅東線, 笹口一丁目, 笹口, 中央区, 新潟市, 新潟県, 950-0086, 日本",
+     "address": {
+      "highway": "都市計画道路新潟駅東線",
+      "road": "都市計画道路新潟駅東線",
+      "neighbourhood": "笹口一丁目",
+      "quarter": "笹口",
+      "suburb": "中央区",
+      "city": "新潟市",
+      "province": "新潟県",
+      "ISO3166-2-lvl4": "JP-15",
+      "postcode": "950-0086",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.9106637",
+      "37.9140966",
+      "139.0633687",
+      "139.0644111"
+     ]
+    },
+    {
+     "place_id": 262404231,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1371961241,
+     "lat": "37.9010278",
+     "lon": "139.0582721",
+     "category": "building",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00006729762722204956,
+     "addresstype": "building",
+     "name": "丸新照明(新潟県電設資材卸業協同組合事務局)",
+     "display_name": "丸新照明(新潟県電設資材卸業協同組合事務局), 都市計画道路新潟駅東線, 笹口一丁目, 笹口, 中央区, 新潟市, 新潟県, 950-0086, 日本",
+     "address": {
+      "building": "丸新照明(新潟県電設資材卸業協同組合事務局)",
+      "road": "都市計画道路新潟駅東線",
+      "neighbourhood": "笹口一丁目",
+      "quarter": "笹口",
+      "suburb": "中央区",
+      "city": "新潟市",
+      "province": "新潟県",
+      "ISO3166-2-lvl4": "JP-15",
+      "postcode": "950-0086",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.9008877",
+      "37.9011665",
+      "139.0580035",
+      "139.0585407"
+     ]
+    }
+   ]
+  }
+ ]
+}

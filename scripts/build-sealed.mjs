@@ -12,7 +12,15 @@
 // commits them when they changed, and the prices workflow publishes them
 // with the site. By hand:
 //
-//   node scripts/build-sealed.mjs [--out sealed]
+//   node scripts/build-sealed.mjs [--out sealed] [--precons <dir> | --no-precons]
+//
+// Then, beside sealed/ (or in --precons), precons/: every paper
+// preconstructed deck with its boards and commanders, for the app's
+// Precons browser (index.json and sets/set-<CODE>.json; the pure part and
+// format in scripts/precon-data.mjs), from the same SetList.json and
+// identifiers and csv/cards.csv's color identity (~32 MB gzipped, read only
+// for this). It is built after sealed/ is written and is optional: a
+// failure warns and leaves the precon files as they were.
 import { createGunzip } from 'node:zlib';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,6 +46,10 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
 const i = args.indexOf('--out');
 const OUT = path.resolve(ROOT, i >= 0 ? args[i + 1] : 'sealed');
+// The precon files go beside the sealed ones (precons/ next to sealed/), so a
+// run into a scratch --out never writes into the repository's precons/.
+const j = args.indexOf('--precons');
+const PRECONS = args.includes('--no-precons') ? null : j >= 0 ? path.resolve(ROOT, args[j + 1]) : path.join(path.dirname(OUT), 'precons');
 const UA = 'Stacksmith sealed (https://stacksmith-app.pages.dev/)';
 const API = 'https://mtgjson.com/api/v5/';
 
@@ -46,7 +58,13 @@ async function open(name) {
     try {
       const res = await fetch(API + name, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(300_000) });
       if (!res.ok || !res.body) throw new Error(`${res.status} for ${name}`);
-      return Readable.fromWeb(res.body).pipe(createGunzip());
+      // pipe() does not pass the download's error on: a connection that
+      // drops part way would end the process with an uncaught 'error' event
+      // instead of rejecting where the stream is read (and caught).
+      const source = Readable.fromWeb(res.body);
+      const gunzip = createGunzip();
+      source.on('error', (e) => gunzip.destroy(e));
+      return source.pipe(gunzip);
     } catch (e) {
       if (attempt >= 3) throw e;
       console.warn(`${name}: ${e instanceof Error ? e.message : e}, trying again`);
@@ -184,6 +202,9 @@ const sortedKeys = (map) => Object.fromEntries([...map.entries()].sort((a, b) =>
 fs.mkdirSync(path.join(OUT, 'sets'), { recursive: true });
 const index = [];
 const written = new Set();
+// Every product id the set files carry (their products and refs), so a
+// precon names only sealed products the app can find (writePrecons).
+const sealedIds = new Set();
 let listedProducts = 0;
 let bytes = 0;
 for (const set of setList) {
@@ -214,6 +235,8 @@ for (const set of setList) {
     boosters: sortedKeys(new Map([...need.boosters].map((k) => [k, boosters.get(k)]))),
     decks: sortedKeys(new Map([...need.decks].map((k) => [k, decks.get(k)]))),
   };
+  for (const p of listed) sealedIds.add(p.id);
+  for (const uuid of refs.keys()) sealedIds.add(uuid);
   const h = contentHash(file);
   const body = JSON.stringify({ ...file, h }) + '\n';
   // set-CON.json, not CON.json: CON (Conflux), like PRN, AUX or NUL, is a
@@ -253,3 +276,98 @@ if (index.length < 100 || listedProducts < 1000) throw new Error(`only ${index.l
 const indexBody = `{"v":${SEALED_FORMAT},"sets":[\n${index.map((s) => JSON.stringify(s)).join(',\n')}\n]}\n`;
 fs.writeFileSync(path.join(OUT, 'index.json'), indexBody);
 console.log(`${index.length} sets, ${listedProducts} products, ${Math.round(bytes / 1024)} KB of set files, index ${Math.round(indexBody.length / 1024)} KB`);
+
+/**
+ * uuid -> WUBRG color identity from csv/cards.csv, for the uuids wanted (its
+ * text fields run over several lines). The file (~32 MB) is read from the
+ * start again when the download breaks off part way, up to three reads in
+ * all; a file that will not parse is not read again.
+ */
+async function readIdentities(wanted, { csvRecordJoiner, identityReader }) {
+  for (let attempt = 1; ; attempt++) {
+    const joiner = csvRecordJoiner();
+    const reader = identityReader(wanted);
+    const take = (line) => {
+      try {
+        reader.take(joiner.push(line));
+      } catch (e) {
+        throw Object.assign(e instanceof Error ? e : new Error(String(e)), { parse: true });
+      }
+    };
+    try {
+      const stream = await open('csv/cards.csv.gz');
+      stream.setEncoding('utf8');
+      let rest = '';
+      for await (const chunk of stream) {
+        const lines = (rest + chunk).split('\n');
+        rest = lines.pop();
+        for (const line of lines) take(line);
+      }
+      take(rest);
+      try {
+        reader.take(joiner.end());
+      } catch (e) {
+        throw Object.assign(e, { parse: true });
+      }
+      return reader.out;
+    } catch (e) {
+      if (e?.parse || attempt >= 3) throw e;
+      console.warn(`csv/cards.csv.gz: ${e instanceof Error ? e.message : e}, reading it again`);
+      await new Promise((r) => setTimeout(r, 10_000 * attempt));
+    }
+  }
+}
+
+/**
+ * precons/ (scripts/precon-data.mjs): written to a staging folder and
+ * swapped in whole, so a failure leaves the files as they were. A file whose
+ * content did not change keeps its `updated` and is written byte for byte
+ * as before. `p` is scripts/precon-data.mjs, imported only here, so even a
+ * module that will not load cannot stop the sealed build.
+ */
+async function writePrecons(p) {
+  const { buildPrecons, identityUuids, renderPrecons } = p;
+  const date = meta.meta?.date ?? meta.data?.date;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(date))) throw new Error(`MTGJSON's Meta.json has no date (${date})`);
+  const wanted = identityUuids(setList);
+  const identities = await readIdentities(wanted, p);
+  console.log(`precons: ${identities.size} of ${wanted.size} commander and main deck cards with a color identity`);
+  const { rows, sets, counts, skipped } = buildPrecons(setList, idOf, (u) => identities.get(u), { sealedIds });
+  const types = Object.entries(counts.byType).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ');
+  console.log(`precons: ${counts.kept} paper decks in ${sets.size} sets (${types}); left out: ${counts.online} online, ${counts.empty} with no card but tokens (${skipped.empty.join('; ')}), ${counts.unresolved} with a card that does not resolve${counts.unresolved ? ` (${skipped.unresolved.join('; ')})` : ''}, ${counts.duplicate} doubled; ${counts.dropped} tokens or display cards dropped; ${counts.noIdentity} decks with no color identity; ${counts.unlisted} sealed products not named, as the sealed files leave them out`);
+  if (counts.kept < 1500 || sets.size < 100) throw new Error(`only ${counts.kept} decks in ${sets.size} sets: not writing a short catalogue`);
+
+  const previous = (file) => {
+    const at = path.join(PRECONS, file);
+    return fs.existsSync(at) ? fs.readFileSync(at, 'utf8') : null;
+  };
+  const files = renderPrecons({ rows, sets }, previous, date);
+  const LIMIT = 24 * 1024 * 1024; // Cloudflare Pages serves files up to 25 MiB.
+  let setBytes = 0;
+  let largest = ['', 0];
+  for (const [file, body] of files) {
+    const size = Buffer.byteLength(body);
+    if (size > LIMIT) throw new Error(`${file} is ${size} bytes, over the per-file limit`);
+    if (file === 'index.json') continue;
+    setBytes += size;
+    if (size > largest[1]) largest = [file, size];
+  }
+  const changed = [...files].filter(([file, body]) => previous(file) !== body).length;
+  const stage = `${PRECONS}.new`;
+  fs.rmSync(stage, { recursive: true, force: true });
+  fs.mkdirSync(path.join(stage, 'sets'), { recursive: true });
+  for (const [file, body] of files) fs.writeFileSync(path.join(stage, file), body);
+  // Swapped in whole: a set with no paper deck left loses its file.
+  fs.rmSync(PRECONS, { recursive: true, force: true });
+  fs.renameSync(stage, PRECONS);
+  console.log(`precons: index ${Math.round(Buffer.byteLength(files.get('index.json')) / 1024)} KB, ${sets.size} set files ${Math.round(setBytes / 1024)} KB (largest ${largest[0]}, ${Math.round(largest[1] / 1024)} KB), ${changed} of ${files.size} files new or changed, in ${PRECONS}`);
+}
+
+if (PRECONS) {
+  try {
+    await writePrecons(await import('./precon-data.mjs'));
+  } catch (e) {
+    fs.rmSync(`${PRECONS}.new`, { recursive: true, force: true });
+    console.log(`::warning::The precon build failed; the precon files were left as they were. ${e instanceof Error ? e.stack : e}`);
+  }
+}

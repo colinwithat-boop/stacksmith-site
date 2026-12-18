@@ -1,0 +1,50 @@
+{
+ "id": "hareruya-kichijoji",
+ "asked": [
+  {
+   "q": "東京都武蔵野市吉祥寺本町2丁目27-2",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E7%94%BA2%E4%B8%81%E7%9B%AE27-2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:33.471Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都武蔵野市吉祥寺本町2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E7%94%BA2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:35.158Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 425372391,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 21201853,
+     "lat": "35.7057807",
+     "lon": "139.5766713",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "吉祥寺本町二丁目",
+     "display_name": "吉祥寺本町二丁目, 吉祥寺本町, 武蔵野市, 東京, 180-0000, 日本",
+     "address": {
+      "neighbourhood": "吉祥寺本町二丁目",
+      "quarter": "吉祥寺本町",
+      "city": "武蔵野市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "180-0000",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7031009",
+      "35.7085804",
+      "139.5732832",
+      "139.5794336"
+     ]
+    }
+   ]
+  }
+ ]
+}

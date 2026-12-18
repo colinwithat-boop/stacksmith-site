@@ -1,0 +1,230 @@
+{
+ "note": "A few elements of the Overpass answer of 2026-12-18 (overpassQuery), tags trimmed, plus one made-up element at 0,0. OpenStreetMap data, ODbL 1.0, (c) OpenStreetMap contributors.",
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.4 2390de5a",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-18T01:54:30Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 9176783072,
+   "lat": 4.9107313,
+   "lon": -52.2744986,
+   "tags": {
+    "club": "card_games",
+    "name": "Club de bridge"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13929401009,
+   "lat": 41.4676731,
+   "lon": -87.0588534,
+   "tags": {
+    "addr:city": "Valparaiso",
+    "addr:housenumber": "118",
+    "addr:postcode": "46383",
+    "addr:state": "IN",
+    "addr:street": "East Lincolnway",
+    "games": "card",
+    "name": "The Sports Card Shop",
+    "phone": "+1-219-615-9206",
+    "shop": "yes",
+    "website": "https://thesportscardshop.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2637017596,
+   "lat": 50.0435191,
+   "lon": 10.2327057,
+   "tags": {
+    "collector": "trading_cards",
+    "games": "tcg",
+    "name": "KartenKumpel",
+    "opening_hours": "Tu-Fr 12:00-20:00; Sa 10:00-20:00; Su-Mo off",
+    "shop": "collector; games",
+    "website": "https://kartenkumpel.de/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10891459032,
+   "lat": 26.3173696,
+   "lon": 127.7545535,
+   "tags": {
+    "contact:instagram": "saikorodoseaside",
+    "contact:twitter": "saikorodo_SS",
+    "name": "サイコロ堂SEASIDE",
+    "name:en": "SAIKORODO SEA SIDE",
+    "name:ja": "サイコロ堂SEASIDE",
+    "opening_hours": "Mo-Su 10:00-01:00",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11518296340,
+   "lat": 35.1469727,
+   "lon": 126.9150869,
+   "tags": {
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10766098229,
+   "lat": 35.1755997,
+   "lon": 126.9129748,
+   "tags": {
+    "addr:housenumber": "5",
+    "addr:postcode": "61189",
+    "addr:street": "우치로90번길",
+    "branch": "전남대점",
+    "name": "레드버튼",
+    "name:en": "Red Button",
+    "name:ko": "레드버튼",
+    "opening_hours": "Mo-Su 00:00-01:00,12:00-24:00",
+    "phone": "+82 62 265 3799",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11904125871,
+   "lat": 33.5816621,
+   "lon": 130.3501871,
+   "tags": {
+    "name": "カードキングダム",
+    "opening_hours": "Mo-Fr 14:00-21:00; Sa 10:00-21:00; Su,PH 12:00-21:00",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13018959173,
+   "lat": 33.5889088,
+   "lon": 130.3959936,
+   "tags": {
+    "branch": "福岡店",
+    "name": "晴れる屋",
+    "opening_hours": "Mo-Fr 15:00-23:30, Sa-Su 10:00-23:00",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13084290211,
+   "lat": 33.588686,
+   "lon": 130.3948071,
+   "tags": {
+    "name": "麻雀ZOO",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5449746068,
+   "lat": 33.2363713,
+   "lon": 131.6104603,
+   "tags": {
+    "addr:block_number": "5",
+    "addr:city": "大分市",
+    "addr:flats": "盛文堂ビル",
+    "addr:floor": "4",
+    "addr:housenumber": "40",
+    "addr:neighbourhood": "2丁目",
+    "addr:postcode": "870-0021",
+    "addr:province": "大分県",
+    "addr:quarter": "府内町",
+    "branch": "大分店",
+    "name": "カードプレイス",
+    "shop": "games"
+   }
+  },
+  {
+   "type": "way",
+   "id": 341923039,
+   "center": {
+    "lat": 37.512613,
+    "lon": -122.2932747
+   },
+   "tags": {
+    "addr:city": "Belmont",
+    "addr:housenumber": "1940",
+    "addr:postcode": "94002",
+    "addr:state": "CA",
+    "addr:street": "Ralston Avenue",
+    "brand:wikidata": "Q965845",
+    "description": "Tabletop and RPG games",
+    "name": "Session Zero",
+    "opening_hours": "12:00-21:00",
+    "shop": "games",
+    "website": "https://www.session0belmont.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5206461805,
+   "lat": 33.5892548,
+   "lon": 130.3994222,
+   "tags": {
+    "name": "西鉄福岡（天神）",
+    "name:en": "Fukuoka (Tenjin)",
+    "name:ja": "西鉄福岡 (天神)",
+    "operator": "西日本鉄道",
+    "railway": "station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7712171230,
+   "lat": 33.5912646,
+   "lon": 130.3986278,
+   "tags": {
+    "name": "天神",
+    "name:en": "Tenjin",
+    "name:ja": "天神",
+    "railway": "station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6063546666,
+   "lat": 33.2326262,
+   "lon": 131.6060258,
+   "tags": {
+    "name": "大分",
+    "name:en": "Ōita",
+    "name:ja": "大分",
+    "operator": "九州旅客鉄道",
+    "railway": "station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 265839380,
+   "lat": 33.3129896,
+   "lon": 131.4994062,
+   "tags": {
+    "name": "別府大学",
+    "name:en": "Beppu Daigaku",
+    "name:ja": "別府大学",
+    "operator": "九州旅客鉄道",
+    "railway": "station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1,
+   "lat": 0,
+   "lon": 0,
+   "tags": {
+    "shop": "games",
+    "name": "Null Island Games (made up: no time zone)"
+   }
+  }
+ ]
+}

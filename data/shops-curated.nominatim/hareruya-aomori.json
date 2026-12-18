@@ -1,0 +1,51 @@
+{
+ "id": "hareruya-aomori",
+ "asked": [
+  {
+   "q": "青森市はまなす二丁目5番5号",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E6%A3%AE%E5%B8%82%E3%81%AF%E3%81%BE%E3%81%AA%E3%81%99%E4%BA%8C%E4%B8%81%E7%9B%AE5%E7%95%AA5%E5%8F%B7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:02.249Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "青森市はまなす2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E6%A3%AE%E5%B8%82%E3%81%AF%E3%81%BE%E3%81%AA%E3%81%992%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:04.166Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268974406,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8451506596,
+     "lat": "40.8246298",
+     "lon": "140.7979089",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006311818112456,
+     "addresstype": "neighbourhood",
+     "name": "はまなす二丁目",
+     "display_name": "はまなす二丁目, 小柳, 青森市, 青森県, 030-0919, 日本",
+     "address": {
+      "neighbourhood": "はまなす二丁目",
+      "quarter": "小柳",
+      "city": "青森市",
+      "province": "青森県",
+      "ISO3166-2-lvl4": "JP-02",
+      "postcode": "030-0919",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "40.8146298",
+      "40.8346298",
+      "140.7879089",
+      "140.8079089"
+     ]
+    }
+   ]
+  }
+ ]
+}

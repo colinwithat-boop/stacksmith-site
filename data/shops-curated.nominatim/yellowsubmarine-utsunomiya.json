@@ -1,0 +1,50 @@
+{
+ "id": "yellowsubmarine-utsunomiya",
+ "asked": [
+  {
+   "q": "栃木県宇都宮市曲師町2-8",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%E6%9B%B2%E5%B8%AB%E7%94%BA2-8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:08.162Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "栃木県宇都宮市曲師町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%E6%9B%B2%E5%B8%AB%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:10.186Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261056665,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8043538895,
+     "lat": "36.5601182",
+     "lon": "139.8848042",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.1333962485694667,
+     "addresstype": "quarter",
+     "name": "曲師町",
+     "display_name": "曲師町, 宇都宮市, 栃木県, 320-0803, 日本",
+     "address": {
+      "quarter": "曲師町",
+      "city": "宇都宮市",
+      "province": "栃木県",
+      "ISO3166-2-lvl4": "JP-09",
+      "postcode": "320-0803",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.5501182",
+      "36.5701182",
+      "139.8748042",
+      "139.8948042"
+     ]
+    }
+   ]
+  }
+ ]
+}

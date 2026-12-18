@@ -1,0 +1,66 @@
+# Refreshes shops/latest.json, the game stores the Stacksmith app's Play
+# tab lists (scripts/build-shops.mjs): OpenStreetMap's game and trading card
+# shops, one Overpass query a run, merged with the hand-checked list in
+# data/shops-curated.json, every store's hours normalized in its own time
+# zone. Weekly, and whenever the list or the build changes. The file carries
+# no build time and its `updated` moves only when a store changed, so it is
+# committed only then (as sealed/ is), and the site is published by
+# prices.yml, which copies shops/ into the site on every deploy. Run it by
+# hand from the Actions tab (Run workflow).
+name: Update game stores
+
+on:
+  schedule:
+    # Mondays, before MTGJSON's sealed run (07:41) and the morning price run (10:20).
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/shops.yml
+      - data/shops-curated.json
+      - scripts/build-shops.mjs
+      - scripts/shops-data.mjs
+      - scripts/shops-data-check.mjs
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: shops
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the build's pure part
+        run: node scripts/shops-data-check.mjs
+      # One Overpass query (overpass.private.coffee, else maps.vk.com: never
+      # overpass-api.de, whose policy rules out commercial apps), the time
+      # zone polygons (~52 MB) and zone.tab. A failure, or a curated row the
+      # check refuses, writes nothing: the committed file stays live.
+      - name: Read OpenStreetMap and the curated list
+        run: node scripts/build-shops.mjs --out shops/latest.json
+      - name: Commit the file if a store changed
+        run: |
+          if [ -z "$(git status --porcelain -- shops)" ]; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "Stacksmith"
+          git config user.email "stackscanapp@gmail.com"
+          git add -A shops
+          git commit -m "Game stores: refresh from OpenStreetMap and the curated list ($(date -u +%Y-%m-%d))"
+          git push
+          # A push made with the workflow's own token starts no workflow, so
+          # the site is published by hand here (prices.yml deploys it).
+          gh workflow run prices.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

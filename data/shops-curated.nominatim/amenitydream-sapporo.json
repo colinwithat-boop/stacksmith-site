@@ -1,0 +1,48 @@
+{
+ "id": "amenitydream-sapporo",
+ "asked": [
+  {
+   "q": "北海道札幌市中央区南三条西3-11",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E4%B8%89%E6%9D%A1%E8%A5%BF3-11&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:02.674Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 271334735,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2180716849,
+     "lat": "43.0572579",
+     "lon": "141.3542122",
+     "category": "amenity",
+     "type": "restaurant",
+     "place_rank": 30,
+     "importance": 0.00007353398947122939,
+     "addresstype": "amenity",
+     "name": "びっくりドンキー",
+     "display_name": "びっくりドンキー, 南3条西3, 狸小路, 中央区, 札幌市, 石狩振興局, 北海道, 北海道地方, 060-0063, 日本",
+     "address": {
+      "amenity": "びっくりドンキー",
+      "administrative": "南3条西3",
+      "hamlet": "狸小路",
+      "suburb": "中央区",
+      "city": "札幌市",
+      "subprovince": "石狩振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "060-0063",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "43.0572079",
+      "43.0573079",
+      "141.3541622",
+      "141.3542622"
+     ]
+    }
+   ]
+  }
+ ]
+}

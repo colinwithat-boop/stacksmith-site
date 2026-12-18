@@ -1,0 +1,86 @@
+{
+ "id": "hareruya-nagano",
+ "asked": [
+  {
+   "q": "長野県長野市高田1758番地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E9%AB%98%E7%94%B01758%E7%95%AA%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:55.327Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "長野県長野市高田",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E9%AB%98%E7%94%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:57.313Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 260894304,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 700742584,
+     "lat": "36.5820786",
+     "lon": "138.1462518",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.0000690798809795837,
+     "addresstype": "highway",
+     "name": "高田",
+     "display_name": "高田, 篠ノ井布施高田, 篠ノ井, 長野市, 長野県, 381-2226, 日本",
+     "address": {
+      "highway": "高田",
+      "quarter": "篠ノ井布施高田",
+      "hamlet": "篠ノ井",
+      "city": "長野市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "381-2226",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.5820286",
+      "36.5821286",
+      "138.1462018",
+      "138.1463018"
+     ]
+    },
+    {
+     "place_id": 260902670,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2715046370,
+     "lat": "36.5828916",
+     "lon": "138.1466044",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.0000690798809795837,
+     "addresstype": "highway",
+     "name": "高田",
+     "display_name": "高田, 戸隠篠ノ井線, 合戦場一丁目, 篠ノ井布施高田, 篠ノ井, 長野市, 長野県, 381-2226, 日本",
+     "address": {
+      "highway": "高田",
+      "road": "戸隠篠ノ井線",
+      "neighbourhood": "合戦場一丁目",
+      "quarter": "篠ノ井布施高田",
+      "hamlet": "篠ノ井",
+      "city": "長野市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "381-2226",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.5828416",
+      "36.5829416",
+      "138.1465544",
+      "138.1466544"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -494,6 +494,39 @@ export function cardsBody({ built, scraped, rows, counts, source = 'hareruya' })
   return `{"v":${FORMAT},"source":"${source}","currency":"JPY","built":"${built}","scraped":"${scraped}","counts":${JSON.stringify(counts)},"count":${rows.length},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`;
 }
 
+/**
+ * Every listing of the matched documents, for the shop listings files
+ * (scripts/listings-data.mjs; 2026-12-18): one per printing, product,
+ * language, condition and finish, as {id, lang, cond, finish, price,
+ * stock, product}, where `stock` is 1 in stock or 0 sold out (Hareruya's
+ * `stock` number is not a count of copies anyone can rely on, so only
+ * in or out is published) and `product` opens the card's page. Any
+ * language Hareruya names (LANGUAGES), NM only: the search answers the
+ * single cards the build matches as card_condition "1" (Visions,
+ * 2026-12-18: 335 of 335); a played copy is a consignment lot, which
+ * parseSingleName refuses, and no other code's grade is known. Of two
+ * documents for the same listing, the cheapest in stock, else the
+ * cheapest. Reads the same documents pickPrices does and changes none.
+ */
+export function listingsOf(docs) {
+  const out = new Map();
+  for (const d of docs) {
+    if (!d.id || !d.parsed || d.card_condition !== '1') continue;
+    const lang = LANGUAGES[Number(d.language)] ?? null;
+    if (!lang) continue;
+    const price = Number(d.price);
+    if (!Number.isFinite(price) || price <= 0) continue;
+    const product = Number(d.product);
+    if (!(product > 0)) continue;
+    const stock = Number(d.stock) > 0 ? 1 : 0;
+    const finish = d.parsed.finish;
+    const key = `${d.id}|${product}|${lang}|NM|${finish}`;
+    const have = out.get(key);
+    if (!have || (stock && !have.stock) || (stock === have.stock && price < have.price)) out.set(key, { id: d.id, lang, cond: 'NM', finish, price, stock, product });
+  }
+  return [...out.values()];
+}
+
 // ---- Sealed products
 
 const SEALED_LANG_TAGS = { JP: 'ja', EN: 'en', FR: 'fr', IT: 'it', DE: 'de', SC: 'zhs', CT: 'zht', TC: 'zht', SP: 'es', PO: 'pt', KR: 'ko', RU: 'ru' };

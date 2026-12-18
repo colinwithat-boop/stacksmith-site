@@ -1,0 +1,114 @@
+{
+ "id": "nukenin-takadanobaba",
+ "asked": [
+  {
+   "q": "東京都新宿区高田馬場4-12-7",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B44-12-7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:36.498Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都新宿区高田馬場4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B44%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:38.383Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266362849,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 17081791,
+     "lat": "35.7107681",
+     "lon": "139.6998391",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "高田馬場四丁目",
+     "display_name": "高田馬場四丁目, 高田馬場, 新宿区, 東京, 169-0075, 日本",
+     "address": {
+      "neighbourhood": "高田馬場四丁目",
+      "quarter": "高田馬場",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "169-0075",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7086599",
+      "35.7137896",
+      "139.6941709",
+      "139.7039038"
+     ]
+    },
+    {
+     "place_id": 265718287,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 6362314945,
+     "lat": "35.7115095",
+     "lon": "139.6968942",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "高田馬場四丁目",
+     "display_name": "高田馬場四丁目, 早稲田通り, 高田馬場三丁目, 高田馬場, 新宿区, 東京, 169-0075, 日本",
+     "address": {
+      "highway": "高田馬場四丁目",
+      "road": "早稲田通り",
+      "neighbourhood": "高田馬場三丁目",
+      "quarter": "高田馬場",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "169-0075",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7114595",
+      "35.7115595",
+      "139.6968442",
+      "139.6969442"
+     ]
+    },
+    {
+     "place_id": 266233574,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 6467331184,
+     "lat": "35.7088275",
+     "lon": "139.6986895",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "高田馬場4丁目",
+     "display_name": "高田馬場4丁目, 補助第74号線, 高田馬場四丁目, 高田馬場, 新宿区, 東京, 169-0075, 日本",
+     "address": {
+      "highway": "高田馬場4丁目",
+      "road": "補助第74号線",
+      "neighbourhood": "高田馬場四丁目",
+      "quarter": "高田馬場",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "169-0075",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7087775",
+      "35.7088775",
+      "139.6986395",
+      "139.6987395"
+     ]
+    }
+   ]
+  }
+ ]
+}

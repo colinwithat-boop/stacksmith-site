@@ -1,0 +1,49 @@
+{
+ "id": "tokyomtg-akihabara",
+ "asked": [
+  {
+   "q": "東京都千代田区神田岩本町1番",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E5%B2%A9%E6%9C%AC%E7%94%BA1%E7%95%AA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:39.909Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都千代田区神田岩本町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E5%B2%A9%E6%9C%AC%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:41.868Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266215800,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 3548512,
+     "lat": "35.6957381",
+     "lon": "139.7749901",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 20,
+     "importance": 0.18157831638402872,
+     "addresstype": "neighbourhood",
+     "name": "神田岩本町",
+     "display_name": "神田岩本町, 千代田区, 東京, 102-0000, 日本",
+     "address": {
+      "neighbourhood": "神田岩本町",
+      "city": "千代田区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "102-0000",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6941013",
+      "35.6969472",
+      "139.7744678",
+      "139.7754063"
+     ]
+    }
+   ]
+  }
+ ]
+}

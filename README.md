@@ -89,6 +89,32 @@ morning).
   Japanese boosters, Renaissance's German ones) are left out: their cards
   are the set's own in that language, and the app has only English
   prices; a Secret Lair drop in Japanese stays (its own printings).
+- `precons/` (2026-12-18): every paper preconstructed deck, for the app's
+  Precons browser in Decks: Commander, theme, intro, duel, Jumpstart,
+  Secret Lair and the rest of MTGJSON's deck types, but not MTGO's or
+  Arena's decks or the five that hold only tokens. `index.json` (~300 KB,
+  ~60 KB gzipped) lists `sets` as `[code, name, released, decks, h]` and
+  one `decks` row per deck, `[id, set, name, type, date, commanders,
+  identity, count]`: the id is the sealed files' deck key `SET/Deck name`,
+  the type MTGJSON's, the commanders Scryfall ids (two for partners), the
+  identity WUBRG letters (the commanders', else the main deck's), the
+  count the commander and main deck cards. `sets/set-<CODE>.json` (~3 MB
+  in all, Secret Lair's the largest at ~290 KB) holds each deck's boards,
+  `commander`, `mainBoard`, `sideBoard`, `planes`, `schemes`,
+  `displayCommander` and `tokens`, as `[scryfall id, count, finish]`
+  (0 nonfoil, 1 foil, 2 etched), and `sealed`, the ids of the sealed
+  products that hold it, only those the sealed set files carry (a
+  Japanese Duel Deck box the sealed build leaves out is not named). Each
+  file's head carries MTGJSON's notice, `credit`, `credit_url` and
+  `license` (MIT asks for it with every copy). Built by `scripts/build-sealed.mjs` beside
+  sealed/ from the same MTGJSON files (MIT) and csv/cards.csv's color
+  identity; the pure part and format are `scripts/precon-data.mjs`, checked by
+  `scripts/precon-data-check.mjs` on `scripts/fixtures/precons/`.
+  Committed by sealed.yml on sealed/'s rule: each file's `updated` is
+  MTGJSON's date of the build that last changed it and `h` its content
+  hash, so the files change only when MTGJSON's decks do. A failed precon
+  build (csv/cards.csv is read up to three times in all when its
+  download breaks off) only warns and keeps the committed files.
 - `hareruya/`: what cards and sealed products sell for at Hareruya
   (晴れる屋, hareruyamtg.com, Japan's largest Magic retailer), in yen, for
   the app's users in Japan. `cards.json` holds one row per Scryfall
@@ -208,3 +234,52 @@ morning).
   60 days without a commit.
   The site's address is `SITE_URL` in the workflow (the app's
   `lib/site.ts` holds the same).
+- `history/`, `listings/`, `history/jp/` (2026-12-18): the app's card page
+  (30-day trend, chart, shop copies), one small file per set, lowercase
+  Scryfall code. Built in every prices.yml run, never committed; each
+  build reads yesterday back from the live site, and a failed build (or
+  publish-now.yml) publishes the live files again; the listings and the
+  yen history also from the last good copy prices.yml keeps in the
+  Actions cache (`_keep/`), and with neither a folder is left out of that
+  deploy with a warning, never stopping it. `history/` files carry
+  MTGJSON's notice (`credit`, `credit_url`, `license`). `history/sets/<set>.json`:
+  every paper printing's daily retail prices over MTGJSON's last 90 days
+  in cents, `tcg`/`tcg_foil`/`tcg_etched` (TCGplayer, USD), `cm`/`cm_foil`
+  (Cardmarket, EUR), `ck`/`ck_foil` (Card Kingdom, USD), rows `[scryfall
+  id, cell x7]`, a cell `[first date's position, value, change or
+  null...]`; ~95 MB in ~690 files (largest ~3.4 MB, ~0.4 MB brotli). From
+  MTGJSON's AllPrices.json.gz (MIT), rebuilt when its version moves
+  (`scripts/build-history.mjs`). `listings/sets/<set>.json`: every copy
+  Hareruya and Bigweb list, `[shop, lang, cond, finish, price, stock,
+  product, prev]` in yen (stock in/out at Hareruya, a count at Bigweb;
+  `prev` the price at the shop's previous read; Hareruya NM only), from
+  the documents the shop builds already read (`scripts/build-listings.mjs`,
+  no requests of its own); ~25 MB in ~610 files (estimated). `history/jp/<set>.json`:
+  the cheapest in-stock yen per printing and language over 90 days, one
+  point a day from japan/cards.json (`scripts/build-jp-history.mjs`);
+  ~7 MB at a day, ~47 MB at 90 (estimated); it lives only on the site and
+  in the Actions cache (to start it over, delete the `jp-history-` caches
+  too). Each folder has an `index.json`;
+  pure parts `history-data`, `listings-data`, `jp-history-data`, checked
+  by their `*-check.mjs` on `scripts/fixtures/history-listings/`.
+- `shops/` (2026-12-18): game stores, for the app's store pages.
+  `shops/latest.json` (~1.1 MB, ~4,100 stores): name, kind, place,
+  address, nearest station (Japan), links (a curated store's own events
+  page in `events_url`; Hareruya's is its calendar, a link only: its
+  terms forbid republishing its site's content, so its events are never
+  read), hours per weekday in minutes in the store's own time zone, the
+  raw `opening_hours`; rows are arrays in `fields` order. Weekly
+  (`.github/workflows/shops.yml`, Mondays 06:17 UTC), committed when a
+  store changed, as sealed/ is. From one Overpass query of OpenStreetMap
+  (overpass.private.coffee, else maps.vk.com; never overpass-api.de, whose
+  policy excludes commercial apps; ODbL 1.0, credit in the file) and the
+  hand-checked `data/shops-curated.json`, which wins over OSM (its schema:
+  `validateCurated` in `scripts/shops-data.mjs`; a store OSM also has is
+  named by `osm` and placed by OSM; the others' `lat`/`lon` are OSM data
+  found once through Nominatim on 2026-12-18 by
+  `scripts/geocode-curated.mjs`, in no workflow, each with its `pos_src`,
+  `nominatim:<osm type>/<id>:<house|block|neighbourhood>`, not published;
+  never from the Google maps the stores' pages embed); time zones from
+  timezone-boundary-builder (ODbL), countries from IANA's zone.tab (public
+  domain). Pure part `shops-data`, checked by `shops-data-check` on
+  `scripts/fixtures/shops/` and on the curated file itself.

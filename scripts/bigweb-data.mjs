@@ -88,6 +88,15 @@ export function parseBigwebSingle(item) {
   // listing with no condition at all is a supply or a sealed product.
   if (!condition || !(conditionName === 'NM' || /ニアミント/.test(condition))) return null;
   if (/プレイド/.test(condition)) return null;
+  return readSingle(item, price, lang, condition);
+}
+
+/**
+ * The rest of a single's reading, whatever its condition and language
+ * (parseBigwebSingle for the NM price cells, parseBigwebListing for the
+ * listings files): name, number, finish, set, promo family, stock.
+ */
+function readSingle(item, price, lang, condition) {
   const rawName = String(item.name ?? '').trim();
   // A double-sided token is "GOBLIN ARMY(03 | TREASURE(12": one name a
   // side, each with its number; the first side is the card's.
@@ -124,6 +133,52 @@ export function parseBigwebSingle(item) {
   }
   const stock = !item.is_sold_out && !item.is_preorder_item && Number(item.stock_count) > 0;
   return { product: Number(item.id), name, faces, nameJa: String(item.fname ?? ''), number, lang, finish, price, stock, set, variant, rawSet: raw, family, year };
+}
+
+/** Bigweb's language tags (language.slip_en) as the app's (Scryfall's) language codes; another tag is kept lower-cased (seen 2026-12-18: CN, Chinese of no stated script, so not zhs or zht). */
+const LISTING_LANGUAGES = { JP: 'ja', EN: 'en', KR: 'ko' };
+
+/**
+ * A single-card listing in any condition and language, for the shop
+ * listings files (scripts/listings-data.mjs; 2026-12-18): what
+ * parseBigwebSingle reads, with `cond` (Bigweb's own grade,
+ * condition.name: NM, EX, PLD ...) and `count` (stock_count, 0 when sold
+ * out or a preorder: a real count of copies). Null for what is not a
+ * priced single (a sealed product, a supply with no condition, a hidden
+ * price). parseBigwebSingle, and so the NM price cells, are unchanged.
+ */
+export function parseBigwebListing(item) {
+  if (!item || item.is_box) return null;
+  if (item.is_hidden_price) return null;
+  const price = Number(item.price);
+  if (!Number.isFinite(price) || price <= 0) return null;
+  const langTag = String(item.language?.slip_en ?? '').trim().toUpperCase();
+  const lang = LISTING_LANGUAGES[langTag] ?? (/^[A-Z]{2,3}$/.test(langTag) ? langTag.toLowerCase() : null);
+  if (!lang) return null;
+  const condition = String(item.condition?.web ?? '').trim();
+  const cond = String(item.condition?.name ?? '').trim().toUpperCase();
+  if (!condition || !/^[A-Z][A-Z+-]{0,4}$/.test(cond)) return null;
+  const single = readSingle(item, price, lang, condition);
+  if (!single) return null;
+  return { ...single, cond, count: single.stock ? Math.max(0, Math.floor(Number(item.stock_count))) : 0 };
+}
+
+/**
+ * The listings of matched parsed listings (parseBigwebListing, `id` set by
+ * matchBigwebSingle): {id, lang, cond, finish, price, stock (a count),
+ * product}, one per printing, listing, language, condition and finish; of
+ * two, the cheapest in stock, else the cheapest.
+ */
+export function listingsOf(listings) {
+  const out = new Map();
+  for (const l of listings) {
+    if (!l || !l.id) continue;
+    const key = `${l.id}|${l.product}|${l.lang}|${l.cond}|${l.finish}`;
+    const have = out.get(key);
+    const stock = l.count > 0;
+    if (!have || (stock && !(have.stock > 0)) || (stock === (have.stock > 0) && l.price < have.price)) out.set(key, { id: l.id, lang: l.lang, cond: l.cond, finish: l.finish, price: l.price, stock: l.count, product: l.product });
+  }
+  return [...out.values()];
 }
 
 /**

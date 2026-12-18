@@ -1,0 +1,19 @@
+{
+ "id": "hareruya-sendai",
+ "asked": [
+  {
+   "q": "宮城県仙台市青葉区一番町3丁目1-24",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%80%E7%95%AA%E7%94%BA3%E4%B8%81%E7%9B%AE1-24&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:05.604Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "宮城県仙台市青葉区一番町3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%80%E7%95%AA%E7%94%BA3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:06.994Z",
+   "status": 200,
+   "results": []
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "hareruya-akihabara",
+ "asked": [
+  {
+   "q": "東京都千代田区外神田1丁目2-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01%E4%B8%81%E7%9B%AE2-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:07:31.370Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都千代田区外神田1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:07:33.218Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264777529,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16310384,
+     "lat": "35.6984060",
+     "lon": "139.7708850",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "外神田一丁目",
+     "display_name": "外神田一丁目, 外神田, 千代田区, 東京, 101-0021, 日本",
+     "address": {
+      "neighbourhood": "外神田一丁目",
+      "quarter": "外神田",
+      "city": "千代田区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "101-0021",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6969741",
+      "35.6998783",
+      "139.7688547",
+      "139.7730060"
+     ]
+    }
+   ]
+  }
+ ]
+}

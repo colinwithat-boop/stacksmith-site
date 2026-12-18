@@ -1,0 +1,112 @@
+{
+ "id": "yellowsubmarine-kashiwa",
+ "asked": [
+  {
+   "q": "千葉県柏市柏2-3-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9F%8F%E5%B8%82%E6%9F%8F2-3-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:22.719Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265769731,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1441358092,
+     "lat": "35.9082440",
+     "lon": "139.9283525",
+     "category": "landuse",
+     "type": "industrial",
+     "place_rank": 24,
+     "importance": 0.0800613832303349,
+     "addresstype": "industrial",
+     "name": "Landport 柏2",
+     "display_name": "Landport 柏2, 柏市, 千葉県, 日本",
+     "address": {
+      "industrial": "Landport 柏2",
+      "city": "柏市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9070105",
+      "35.9095889",
+      "139.9266422",
+      "139.9296881"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "千葉県柏市柏2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9F%8F%E5%B8%82%E6%9F%8F2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:24.118Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265131242,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8738564446,
+     "lat": "35.8616940",
+     "lon": "139.9740040",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.0800613832303349,
+     "addresstype": "neighbourhood",
+     "name": "柏二丁目",
+     "display_name": "柏二丁目, 柏市, 千葉県, 277-0005, 日本",
+     "address": {
+      "neighbourhood": "柏二丁目",
+      "city": "柏市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "277-0005",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8516940",
+      "35.8716940",
+      "139.9640040",
+      "139.9840040"
+     ]
+    },
+    {
+     "place_id": 265170691,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2332538052,
+     "lat": "35.8625218",
+     "lon": "139.9738885",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00006138323033489003,
+     "addresstype": "highway",
+     "name": "柏二丁目",
+     "display_name": "柏二丁目, 旧水戸街道, 柏三丁目, 柏市, 千葉県, 277-0005, 日本",
+     "address": {
+      "highway": "柏二丁目",
+      "road": "旧水戸街道",
+      "neighbourhood": "柏三丁目",
+      "city": "柏市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "277-0005",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8624718",
+      "35.8625718",
+      "139.9738385",
+      "139.9739385"
+     ]
+    }
+   ]
+  }
+ ]
+}

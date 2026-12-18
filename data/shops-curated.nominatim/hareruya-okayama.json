@@ -1,0 +1,52 @@
+{
+ "id": "hareruya-okayama",
+ "asked": [
+  {
+   "q": "岡山県岡山市北区中井町1丁目1-11",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E4%B8%AD%E4%BA%95%E7%94%BA1%E4%B8%81%E7%9B%AE1-11&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:24.777Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "岡山県岡山市北区中井町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E4%B8%AD%E4%BA%95%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:26.226Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266760633,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8637542130,
+     "lat": "34.6820235",
+     "lon": "133.9294057",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006577935454334,
+     "addresstype": "neighbourhood",
+     "name": "中井町一丁目",
+     "display_name": "中井町一丁目, 広瀬町, 北区, 岡山市, 岡山県, 700-0804, 日本",
+     "address": {
+      "neighbourhood": "中井町一丁目",
+      "quarter": "広瀬町",
+      "suburb": "北区",
+      "city": "岡山市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "700-0804",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6720235",
+      "34.6920235",
+      "133.9194057",
+      "133.9394057"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "yellowsubmarine-yokohama-nishiguchi",
+ "asked": [
+  {
+   "q": "神奈川県横浜市西区南幸2-7-15",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%8D%97%E5%B9%B82-7-15&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:37.751Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県横浜市西区南幸2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%8D%97%E5%B9%B82%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:39.348Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264032661,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7681935055,
+     "lat": "35.4638094",
+     "lon": "139.6171368",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08007481574731057,
+     "addresstype": "neighbourhood",
+     "name": "南幸二丁目",
+     "display_name": "南幸二丁目, 南幸, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "neighbourhood": "南幸二丁目",
+      "quarter": "南幸",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4538094",
+      "35.4738094",
+      "139.6071368",
+      "139.6271368"
+     ]
+    },
+    {
+     "place_id": 265009734,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 4551133764,
+     "lat": "35.4635549",
+     "lon": "139.6159466",
+     "category": "information",
+     "type": "map",
+     "place_rank": 30,
+     "importance": 0.00007481574731055188,
+     "addresstype": "information",
+     "name": "南幸二丁目(岡野交差点)",
+     "display_name": "南幸二丁目(岡野交差点), パルナード通り, 南幸二丁目, 南幸, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "information": "南幸二丁目(岡野交差点)",
+      "road": "パルナード通り",
+      "neighbourhood": "南幸二丁目",
+      "quarter": "南幸",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4635049",
+      "35.4636049",
+      "139.6158966",
+      "139.6159966"
+     ]
+    }
+   ]
+  }
+ ]
+}

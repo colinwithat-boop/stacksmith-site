@@ -1,0 +1,182 @@
+{
+ "id": "cardlabo-hakata-marui",
+ "asked": [
+  {
+   "q": "福岡県福岡市博多区博多駅中央街9-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%979-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:03.141Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268729299,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 683271777,
+     "lat": "33.5888887",
+     "lon": "130.4194425",
+     "category": "shop",
+     "type": "department_store",
+     "place_rank": 30,
+     "importance": 0.3015950553092256,
+     "addresstype": "shop",
+     "name": "Kitte Hakata",
+     "display_name": "Kitte Hakata, 博多区, 福岡市, 福岡県, 812-0012, 日本",
+     "address": {
+      "shop": "Kitte Hakata",
+      "administrative": "博多区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "812-0012",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5886502",
+      "33.5891270",
+      "130.4189211",
+      "130.4199638"
+     ]
+    },
+    {
+     "place_id": 268989601,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 10271426409,
+     "lat": "33.5889409",
+     "lon": "130.4190525",
+     "category": "shop",
+     "type": "electronics",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "shop",
+     "name": "駿河屋",
+     "display_name": "駿河屋, 博多区, 福岡市, 福岡県, 812-0012, 日本",
+     "address": {
+      "shop": "駿河屋",
+      "administrative": "博多区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "812-0012",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5888909",
+      "33.5889909",
+      "130.4190025",
+      "130.4191025"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "福岡県福岡市博多区博多駅中央街",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%97&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:04.734Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268881422,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 788091304,
+     "lat": "33.5976208",
+     "lon": "130.4310093",
+     "category": "highway",
+     "type": "motorway",
+     "place_rank": 26,
+     "importance": 0.05340527885862513,
+     "addresstype": "motorway",
+     "name": "福岡都市高速環状線",
+     "display_name": "福岡都市高速環状線, 豊一丁目, 堅粕, 博多区, 福岡市, 福岡県, 812-0041, 日本",
+     "address": {
+      "road": "福岡都市高速環状線",
+      "neighbourhood": "豊一丁目",
+      "quarter": "堅粕",
+      "suburb": "博多区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "812-0041",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5945427",
+      "33.5976370",
+      "130.4270373",
+      "130.4343273"
+     ]
+    },
+    {
+     "place_id": 268880622,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 741647506,
+     "lat": "33.5965898",
+     "lon": "130.4204019",
+     "category": "highway",
+     "type": "motorway",
+     "place_rank": 26,
+     "importance": 0.05340527885862513,
+     "addresstype": "motorway",
+     "name": "福岡都市高速環状線",
+     "display_name": "福岡都市高速環状線, 堅粕一丁目, 御供所町, 博多区, 福岡市, 福岡県, 812-0037, 日本",
+     "address": {
+      "road": "福岡都市高速環状線",
+      "neighbourhood": "堅粕一丁目",
+      "quarter": "御供所町",
+      "suburb": "博多区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "812-0037",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5957711",
+      "33.5973934",
+      "130.4189075",
+      "130.4218879"
+     ]
+    },
+    {
+     "place_id": 268756676,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 788091303,
+     "lat": "33.5944329",
+     "lon": "130.4249914",
+     "category": "highway",
+     "type": "motorway",
+     "place_rank": 26,
+     "importance": 0.05340527885862513,
+     "addresstype": "motorway",
+     "name": "福岡都市高速環状線",
+     "display_name": "福岡都市高速環状線, 堅粕五丁目, 博多駅中央街, 博多区, 福岡市, 福岡県, 812-0008, 日本",
+     "address": {
+      "road": "福岡都市高速環状線",
+      "neighbourhood": "堅粕五丁目",
+      "quarter": "博多駅中央街",
+      "suburb": "博多区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "812-0008",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5944290",
+      "33.5954632",
+      "130.4228246",
+      "130.4270482"
+     ]
+    }
+   ]
+  }
+ ]
+}

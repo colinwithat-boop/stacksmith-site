@@ -1,0 +1,114 @@
+{
+ "id": "mtgsalon-shinjuku",
+ "asked": [
+  {
+   "q": "東京都新宿区西新宿1丁目15-6",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1%E4%B8%81%E7%9B%AE15-6&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:46.189Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都新宿区西新宿1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:48.138Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266305020,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 17081658,
+     "lat": "35.6903697",
+     "lon": "139.6979240",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "西新宿一丁目",
+     "display_name": "西新宿一丁目, 西新宿, 新宿区, 東京, 160-0023, 日本",
+     "address": {
+      "neighbourhood": "西新宿一丁目",
+      "quarter": "西新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6871553",
+      "35.6937285",
+      "139.6943781",
+      "139.7001396"
+     ]
+    },
+    {
+     "place_id": 266212366,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 304610049,
+     "lat": "35.6886520",
+     "lon": "139.6989409",
+     "category": "junction",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "junction",
+     "name": "西新宿一丁目",
+     "display_name": "西新宿一丁目, 甲州街道, 西新宿一丁目, 西新宿, 新宿区, 東京, 160-0023, 日本",
+     "address": {
+      "junction": "西新宿一丁目",
+      "road": "甲州街道",
+      "neighbourhood": "西新宿一丁目",
+      "quarter": "西新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6886020",
+      "35.6887020",
+      "139.6988909",
+      "139.6989909"
+     ]
+    },
+    {
+     "place_id": 266303909,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 304611116,
+     "lat": "35.6885407",
+     "lon": "139.6989878",
+     "category": "junction",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "junction",
+     "name": "西新宿一丁目",
+     "display_name": "西新宿一丁目, 四谷角筈線, 西新宿一丁目, 西新宿, 新宿区, 東京, 160-0023, 日本",
+     "address": {
+      "junction": "西新宿一丁目",
+      "road": "四谷角筈線",
+      "neighbourhood": "西新宿一丁目",
+      "quarter": "西新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6884907",
+      "35.6885907",
+      "139.6989378",
+      "139.6990378"
+     ]
+    }
+   ]
+  }
+ ]
+}

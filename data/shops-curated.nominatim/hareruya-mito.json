@@ -1,0 +1,51 @@
+{
+ "id": "hareruya-mito",
+ "asked": [
+  {
+   "q": "茨城県水戸市宮町1丁目3-38",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E6%B0%B4%E6%88%B8%E5%B8%82%E5%AE%AE%E7%94%BA1%E4%B8%81%E7%9B%AE3-38&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:15.263Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "茨城県水戸市宮町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E6%B0%B4%E6%88%B8%E5%B8%82%E5%AE%AE%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:17.224Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263838149,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8043533834,
+     "lat": "36.3706138",
+     "lon": "140.4756640",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006269398031583,
+     "addresstype": "neighbourhood",
+     "name": "宮町一丁目",
+     "display_name": "宮町一丁目, 北見町, 水戸市, 茨城県, 310-0015, 日本",
+     "address": {
+      "neighbourhood": "宮町一丁目",
+      "quarter": "北見町",
+      "city": "水戸市",
+      "province": "茨城県",
+      "ISO3166-2-lvl4": "JP-08",
+      "postcode": "310-0015",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.3606138",
+      "36.3806138",
+      "140.4656640",
+      "140.4856640"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "hareruya-koriyama",
+ "asked": [
+  {
+   "q": "福島県郡山市駅前1-16-7",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E9%83%A1%E5%B1%B1%E5%B8%82%E9%A7%85%E5%89%8D1-16-7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:08.941Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264344609,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 158971972,
+     "lat": "37.3969251",
+     "lon": "140.3874894",
+     "category": "building",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.13618373728802152,
+     "addresstype": "building",
+     "name": "アティ郡山",
+     "display_name": "アティ郡山, 7, 郡山市, 福島県, 963-8002, 日本",
+     "address": {
+      "building": "アティ郡山",
+      "house_number": "7",
+      "administrative": "郡山市",
+      "province": "福島県",
+      "ISO3166-2-lvl4": "JP-07",
+      "postcode": "963-8002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.3965947",
+      "37.3972358",
+      "140.3871331",
+      "140.3877928"
+     ]
+    },
+    {
+     "place_id": 264440012,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5875759257,
+     "lat": "37.3969172",
+     "lon": "140.3873402",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00006135118638890696,
+     "addresstype": "shop",
+     "name": "らしんばん",
+     "display_name": "らしんばん, 7, 郡山市, 福島県, 963-8002, 日本",
+     "address": {
+      "shop": "らしんばん",
+      "house_number": "7",
+      "administrative": "郡山市",
+      "province": "福島県",
+      "ISO3166-2-lvl4": "JP-07",
+      "postcode": "963-8002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.3968672",
+      "37.3969672",
+      "140.3872902",
+      "140.3873902"
+     ]
+    },
+    {
+     "place_id": 263742456,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5875759256,
+     "lat": "37.3968000",
+     "lon": "140.3872973",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00006135118638890696,
+     "addresstype": "shop",
+     "name": "アニメイト",
+     "display_name": "アニメイト, 7, 郡山市, 福島県, 963-8002, 日本",
+     "address": {
+      "shop": "アニメイト",
+      "house_number": "7",
+      "administrative": "郡山市",
+      "province": "福島県",
+      "ISO3166-2-lvl4": "JP-07",
+      "postcode": "963-8002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.3967500",
+      "37.3968500",
+      "140.3872473",
+      "140.3873473"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "福島県郡山市駅前1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E9%83%A1%E5%B1%B1%E5%B8%82%E9%A7%85%E5%89%8D1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:10.392Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263233712,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8858714537,
+     "lat": "37.3960610",
+     "lon": "140.3861560",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006135118638892,
+     "addresstype": "neighbourhood",
+     "name": "駅前一丁目",
+     "display_name": "駅前一丁目, 字燧田, 郡山市, 福島県, 963-8004, 日本",
+     "address": {
+      "neighbourhood": "駅前一丁目",
+      "quarter": "字燧田",
+      "city": "郡山市",
+      "province": "福島県",
+      "ISO3166-2-lvl4": "JP-07",
+      "postcode": "963-8004",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.3860610",
+      "37.4060610",
+      "140.3761560",
+      "140.3961560"
+     ]
+    }
+   ]
+  }
+ ]
+}

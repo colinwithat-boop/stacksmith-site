@@ -1,0 +1,26 @@
+{"v":1,"updated":"2026-12-17","credit":"Deck lists from MTGJSON (https://mtgjson.com). Copyright © 2018 – Present, Zach Halpern. MIT License.","credit_url":"https://mtgjson.com/license/","license":"MIT","sets":[
+["DSC","Duskmourn: House of Horror Commander","2024-09-27",1,"68cb1ab6d99e"],
+["WHO","Doctor Who","2023-10-13",1,"c213e4338e0e"],
+["40K","Warhammer 40,000 Commander","2022-10-07",1,"65dd72f8315f"],
+["SLD","Secret Lair Drop","2019-12-02",1,"af8b69f10b60"],
+["AFR","Adventures in the Forgotten Realms","2021-07-23",1,"8da5d1134cf3"],
+["TBTH","Battle the Horde","2014-03-01",1,"2fa3f41b2cb6"],
+["PC2","Planechase 2012","2012-06-01",1,"0f5805727c22"],
+["CON","Conflux","2009-02-06",1,"533423eee91b"],
+["10E","Tenth Edition","2007-07-13",1,"cbcc25f24158"],
+["ZZZ","Fixture Set (made up)","2001-01-01",4,"d5aaf4c5a54d"]
+],"decks":[
+["DSC/Death Toll","DSC","Death Toll","Commander Deck","2024-09-27",["94dc35e4-a492-4019-afcd-cbef6f59a512"],"BG",5],
+["WHO/Blast from the Past","WHO","Blast from the Past","Commander Deck","2023-10-13",["c84ea0fd-efc7-4614-9f8f-41a3c71fceaa","1ba76f68-e647-4786-903c-92dbd3cef05d"],"WUG",5],
+["40K/Forces of the Imperium","40K","Forces of the Imperium","Commander Deck","2022-10-07",["1956cebe-bb71-45cc-b4ff-72ee3bb95c81"],"WUB",4],
+["SLD/Crocodile Jackson's Monstrous Menagerie Foil Etched Edition","SLD","Crocodile Jackson's Monstrous Menagerie Foil Etched Edition","Secret Lair Drop","2022-05-06",[],"BG",3],
+["AFR/Rough and Tumble","AFR","Rough and Tumble","Arena Starter Kit","2021-08-06",[],"BG",4],
+["TBTH/Battle the Horde","TBTH","Battle the Horde","Challenge Deck","2014-03-01",[],null,25],
+["PC2/Chaos Reigns","PC2","Chaos Reigns","Planechase Deck","2012-06-01",[],"WUBRG",4],
+["CON/Bant on the March","CON","Bant on the March","Intro Pack","2009-02-06",[],"WG",5],
+["10E/Arcanis's Guile","10E","Arcanis's Guile","Theme Deck","2007-07-13",[],"U",5],
+["ZZZ/Colorless","ZZZ","Colorless","Theme Deck","2001-01-07",[],"",1],
+["ZZZ/Future Paper Kit","ZZZ","Future Paper Kit","Arena Something Kit","2001-01-05",[],"BG",1],
+["ZZZ/Twice","ZZZ","Twice","Theme Deck","2001-01-03",[],"BG",1],
+["ZZZ/Unresolved Token","ZZZ","Unresolved Token","Theme Deck","2001-01-02",[],"BG",2]
+],"h":"37353f723143"}

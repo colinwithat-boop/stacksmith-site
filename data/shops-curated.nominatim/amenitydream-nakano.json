@@ -1,0 +1,113 @@
+{
+ "id": "amenitydream-nakano",
+ "asked": [
+  {
+   "q": "東京都中野区中野5-52-15",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E5-52-15&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:24.101Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都中野区中野5丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E5%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:26.007Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264834613,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18612991,
+     "lat": "35.7079412",
+     "lon": "139.6692565",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "中野五丁目",
+     "display_name": "中野五丁目, 中野, 中野区, 東京, 日本",
+     "address": {
+      "neighbourhood": "中野五丁目",
+      "quarter": "中野",
+      "city": "中野区",
+      "ISO3166-2-lvl4": "JP-13",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7052266",
+      "35.7099934",
+      "139.6649524",
+      "139.6730125"
+     ]
+    },
+    {
+     "place_id": 265155747,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 260559653,
+     "lat": "35.7096327",
+     "lon": "139.6704257",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "中野五丁目",
+     "display_name": "中野五丁目, 薬師柳通り, 中野五丁目, 中野, 中野区, 東京, 164-0002, 日本",
+     "address": {
+      "highway": "中野五丁目",
+      "road": "薬師柳通り",
+      "neighbourhood": "中野五丁目",
+      "quarter": "中野",
+      "city": "中野区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "164-0002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7095827",
+      "35.7096827",
+      "139.6703757",
+      "139.6704757"
+     ]
+    },
+    {
+     "place_id": 264996110,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 6076056950,
+     "lat": "35.7099993",
+     "lon": "139.6703026",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "中野五丁目",
+     "display_name": "中野五丁目, 薬師柳通り, 上高田二丁目, 上高田, 中野区, 東京, 164-0002, 日本",
+     "address": {
+      "highway": "中野五丁目",
+      "road": "薬師柳通り",
+      "neighbourhood": "上高田二丁目",
+      "quarter": "上高田",
+      "city": "中野区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "164-0002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7099493",
+      "35.7100493",
+      "139.6702526",
+      "139.6703526"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "serra-numazu",
+ "asked": [
+  {
+   "q": "静岡県沼津市大手町5-7-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%A4%A7%E6%89%8B%E7%94%BA5-7-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:43.173Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 429772951,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5763042670,
+     "lat": "35.1001285",
+     "lon": "138.8580578",
+     "category": "shop",
+     "type": "craft",
+     "place_rank": 30,
+     "importance": 0.000060435645075105176,
+     "addresstype": "shop",
+     "name": "ハイクリエイト",
+     "display_name": "ハイクリエイト, 沼津市, 静岡県, 410-0801, 日本",
+     "address": {
+      "shop": "ハイクリエイト",
+      "administrative": "沼津市",
+      "province": "静岡県",
+      "ISO3166-2-lvl4": "JP-22",
+      "postcode": "410-0801",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1000785",
+      "35.1001785",
+      "138.8580078",
+      "138.8581078"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "静岡県沼津市大手町5丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%A4%A7%E6%89%8B%E7%94%BA5%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:44.818Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264748827,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8995397188,
+     "lat": "35.1006010",
+     "lon": "138.8581320",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006043564507512,
+     "addresstype": "neighbourhood",
+     "name": "大手町五丁目",
+     "display_name": "大手町五丁目, 添地町, 沼津市, 静岡県, 410-8601, 日本",
+     "address": {
+      "neighbourhood": "大手町五丁目",
+      "quarter": "添地町",
+      "city": "沼津市",
+      "province": "静岡県",
+      "ISO3166-2-lvl4": "JP-22",
+      "postcode": "410-8601",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0906010",
+      "35.1106010",
+      "138.8481320",
+      "138.8681320"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "hareruya-kawasaki",
+ "asked": [
+  {
+   "q": "神奈川県川崎市川崎区小川町15-13",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E5%B0%8F%E5%B7%9D%E7%94%BA15-13&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:40.422Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県川崎市川崎区小川町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E5%B0%8F%E5%B7%9D%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:42.120Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261791893,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 275173274,
+     "lat": "35.5747776",
+     "lon": "139.6571770",
+     "category": "amenity",
+     "type": "police",
+     "place_rank": 30,
+     "importance": 0.26124069590558274,
+     "addresstype": "amenity",
+     "name": "中原警察署",
+     "display_name": "中原警察署, 小杉町三丁目, 小杉町, 中原区, 川崎市, 神奈川県, 211-0063, 日本",
+     "address": {
+      "amenity": "中原警察署",
+      "administrative": "小杉町三丁目",
+      "neighbourhood": "小杉町",
+      "suburb": "中原区",
+      "city": "川崎市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "211-0063",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5746190",
+      "35.5749362",
+      "139.6570462",
+      "139.6573078"
+     ]
+    },
+    {
+     "place_id": 265189999,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 82596770,
+     "lat": "35.5318437",
+     "lon": "139.7687813",
+     "category": "highway",
+     "type": "motorway",
+     "place_rank": 26,
+     "importance": 0.053419268329900016,
+     "addresstype": "motorway",
+     "name": "首都高速神奈川6号川崎線",
+     "display_name": "首都高速神奈川6号川崎線, 浮島町, 殿町, 川崎区, 川崎市, 神奈川県, 210-0821, 日本",
+     "address": {
+      "road": "首都高速神奈川6号川崎線",
+      "neighbourhood": "浮島町",
+      "quarter": "殿町",
+      "suburb": "川崎区",
+      "city": "川崎市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "210-0821",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5209420",
+      "35.5380113",
+      "139.7490389",
+      "139.7871653"
+     ]
+    },
+    {
+     "place_id": 265340347,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 38092945,
+     "lat": "35.5308558",
+     "lon": "139.7703479",
+     "category": "highway",
+     "type": "motorway",
+     "place_rank": 26,
+     "importance": 0.053419268329900016,
+     "addresstype": "motorway",
+     "name": "首都高速神奈川6号川崎線",
+     "display_name": "首都高速神奈川6号川崎線, 浮島町, 川崎区, 川崎市, 神奈川県, 210-0000, 日本",
+     "address": {
+      "road": "首都高速神奈川6号川崎線",
+      "neighbourhood": "浮島町",
+      "suburb": "川崎区",
+      "city": "川崎市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "210-0000",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5206858",
+      "35.5379321",
+      "139.7523410",
+      "139.7874150"
+     ]
+    }
+   ]
+  }
+ ]
+}

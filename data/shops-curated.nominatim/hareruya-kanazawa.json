@@ -1,0 +1,51 @@
+{
+ "id": "hareruya-kanazawa",
+ "asked": [
+  {
+   "q": "石川県金沢市福久2丁目58番地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A6%8F%E4%B9%852%E4%B8%81%E7%9B%AE58%E7%95%AA%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:51.929Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "石川県金沢市福久2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A6%8F%E4%B9%852%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:53.512Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263025889,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3763538660,
+     "lat": "36.6180041",
+     "lon": "136.6824379",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.080050498970016,
+     "addresstype": "neighbourhood",
+     "name": "福久二丁目",
+     "display_name": "福久二丁目, 荒屋町, 金沢市, 石川県, 920-3115, 日本",
+     "address": {
+      "neighbourhood": "福久二丁目",
+      "quarter": "荒屋町",
+      "city": "金沢市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "920-3115",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6080041",
+      "36.6280041",
+      "136.6724379",
+      "136.6924379"
+     ]
+    }
+   ]
+  }
+ ]
+}

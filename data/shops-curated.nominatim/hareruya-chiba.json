@@ -1,0 +1,84 @@
+{
+ "id": "hareruya-chiba",
+ "asked": [
+  {
+   "q": "千葉県千葉市中央区富士見2丁目2-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AF%8C%E5%A3%AB%E8%A6%8B2%E4%B8%81%E7%9B%AE2-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:22.670Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "千葉県千葉市中央区富士見2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AF%8C%E5%A3%AB%E8%A6%8B2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:24.656Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263486253,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1539116714,
+     "lat": "35.6080852",
+     "lon": "140.1182456",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006455558098721321,
+     "addresstype": "highway",
+     "name": "中央区富士見二丁目",
+     "display_name": "中央区富士見二丁目, 富士見二丁目, 中央区, 千葉市, 千葉県, 260-0014, 日本",
+     "address": {
+      "highway": "中央区富士見二丁目",
+      "neighbourhood": "富士見二丁目",
+      "suburb": "中央区",
+      "city": "千葉市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "260-0014",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6080352",
+      "35.6081352",
+      "140.1181956",
+      "140.1182956"
+     ]
+    },
+    {
+     "place_id": 263355007,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1539116717,
+     "lat": "35.6081083",
+     "lon": "140.1184406",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006455558098721321,
+     "addresstype": "highway",
+     "name": "中央区富士見二丁目",
+     "display_name": "中央区富士見二丁目, 本千葉町, 中央区, 千葉市, 千葉県, 260-0014, 日本",
+     "address": {
+      "highway": "中央区富士見二丁目",
+      "neighbourhood": "本千葉町",
+      "suburb": "中央区",
+      "city": "千葉市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "260-0014",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6080583",
+      "35.6081583",
+      "140.1183906",
+      "140.1184906"
+     ]
+    }
+   ]
+  }
+ ]
+}

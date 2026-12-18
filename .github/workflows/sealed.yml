@@ -5,6 +5,9 @@
 # build time, so they change only when MTGJSON's data does (a new set's
 # booster odds, a new Secret Lair drop): a change is committed to main and
 # the site published. Run it by hand from the Actions tab (Run workflow).
+# The same build writes precons/ beside sealed/ (every paper precon deck
+# with its boards, for the app's Precons browser), committed by the steps
+# after the sealed ones on the same rule.
 name: Update sealed products
 
 on:
@@ -19,6 +22,9 @@ on:
       - scripts/build-sealed.mjs
       - scripts/sealed-data.mjs
       - scripts/sealed-data-check.mjs
+      - scripts/precon-data.mjs
+      - scripts/precon-data-check.mjs
+      - scripts/fixtures/precons/**
 
 permissions:
   contents: write
@@ -53,6 +59,36 @@ jobs:
           git push
           # A push made with the workflow's own token starts no workflow, so
           # the site is published by hand here (prices.yml deploys it).
+          gh workflow run prices.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # The precon catalogue (precons/index.json and sets/set-<CODE>.json:
+      # every paper preconstructed deck, its boards and commanders), which
+      # the build above writes beside sealed/ (scripts/build-sealed.mjs, the
+      # pure part scripts/precon-data.mjs). Like sealed/ it holds no build
+      # time, so it changes only when MTGJSON's decks do. A failed precon
+      # build only warns and leaves precons/ as committed, so the sealed
+      # files above go out all the same; a failing check of its pure part
+      # stops the run here, before anything of it is committed.
+      - name: Check the precon build's pure part
+        run: node scripts/precon-data-check.mjs
+      - name: Keep the last precon files if the build failed
+        run: |
+          if [ ! -f precons/index.json ]; then
+            git checkout -- precons 2>/dev/null || true
+            echo "::warning::No precon files were built; the committed ones stay."
+          fi
+      - name: Commit the precon files if they changed
+        run: |
+          if [ -z "$(git status --porcelain -- precons)" ]; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "Stacksmith"
+          git config user.email "stackscanapp@gmail.com"
+          git add -A precons
+          git commit -m "Precons: refresh from MTGJSON ($(date -u +%Y-%m-%d))"
+          git push
           gh workflow run prices.yml --ref main
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,119 @@
+{
+ "id": "amenitydream-kyoto",
+ "asked": [
+  {
+   "q": "京都市中京区蛸薬師通り河原町西入る裏寺町591番地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E8%9B%B8%E8%96%AC%E5%B8%AB%E9%80%9A%E3%82%8A%E6%B2%B3%E5%8E%9F%E7%94%BA%E8%A5%BF%E5%85%A5%E3%82%8B%E8%A3%8F%E5%AF%BA%E7%94%BA591%E7%95%AA%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:07:35.051Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "京都市中京区裏寺町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E8%A3%8F%E5%AF%BA%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:07:36.973Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266561923,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 339086207,
+     "lat": "35.0108131",
+     "lon": "135.7683425",
+     "category": "railway",
+     "type": "stop",
+     "place_rank": 30,
+     "importance": 0.35892997054582615,
+     "addresstype": "railway",
+     "name": "京都市役所前",
+     "display_name": "京都市役所前, 御池通, 梅屋町, 中京区, 京都市, 京都府, 604-0955, 日本",
+     "address": {
+      "railway": "京都市役所前",
+      "road": "御池通",
+      "neighbourhood": "梅屋町",
+      "suburb": "中京区",
+      "city": "京都市",
+      "province": "京都府",
+      "ISO3166-2-lvl4": "JP-26",
+      "postcode": "604-0955",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0107631",
+      "35.0108631",
+      "135.7682925",
+      "135.7683925"
+     ]
+    },
+    {
+     "place_id": 266334112,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7783352311,
+     "lat": "35.0108986",
+     "lon": "135.7688702",
+     "category": "railway",
+     "type": "station",
+     "place_rank": 30,
+     "importance": 0.35892997054582615,
+     "addresstype": "railway",
+     "name": "京都市役所前",
+     "display_name": "京都市役所前, 御池通, 梅屋町, 中京区, 京都市, 京都府, 604-0955, 日本",
+     "address": {
+      "railway": "京都市役所前",
+      "road": "御池通",
+      "neighbourhood": "梅屋町",
+      "suburb": "中京区",
+      "city": "京都市",
+      "province": "京都府",
+      "ISO3166-2-lvl4": "JP-26",
+      "postcode": "604-0955",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0058986",
+      "35.0158986",
+      "135.7638702",
+      "135.7738702"
+     ]
+    },
+    {
+     "place_id": 266328524,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5336371997,
+     "lat": "35.0106650",
+     "lon": "135.7658691",
+     "category": "railway",
+     "type": "subway_entrance",
+     "place_rank": 30,
+     "importance": 0.00007531471732657385,
+     "addresstype": "railway",
+     "name": "地下鉄京都市役所前駅入口",
+     "display_name": "地下鉄京都市役所前駅入口, 御池通, 梅屋町, 中京区, 京都市, 京都府, 604-0955, 日本",
+     "address": {
+      "railway": "地下鉄京都市役所前駅入口",
+      "road": "御池通",
+      "neighbourhood": "梅屋町",
+      "suburb": "中京区",
+      "city": "京都市",
+      "province": "京都府",
+      "ISO3166-2-lvl4": "JP-26",
+      "postcode": "604-0955",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0106150",
+      "35.0107150",
+      "135.7658191",
+      "135.7659191"
+     ]
+    }
+   ]
+  }
+ ]
+}

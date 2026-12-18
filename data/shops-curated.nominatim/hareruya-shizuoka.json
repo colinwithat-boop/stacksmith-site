@@ -1,0 +1,54 @@
+{
+ "id": "hareruya-shizuoka",
+ "asked": [
+  {
+   "q": "静岡県静岡市葵区御幸町6-10",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E9%9D%99%E5%B2%A1%E5%B8%82%E8%91%B5%E5%8C%BA%E5%BE%A1%E5%B9%B8%E7%94%BA6-10&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:02.481Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "静岡県静岡市葵区御幸町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E9%9D%99%E5%B2%A1%E5%B8%82%E8%91%B5%E5%8C%BA%E5%BE%A1%E5%B9%B8%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:04.469Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264192376,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2206677955,
+     "lat": "34.9756151",
+     "lon": "138.3832385",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.0000672503242541698,
+     "addresstype": "highway",
+     "name": "県庁・静岡市役所葵区役所前",
+     "display_name": "県庁・静岡市役所葵区役所前, 御幸通り, 呉服町一丁目, 追手町, 葵区, 静岡市, 静岡県, 420-8602, 日本",
+     "address": {
+      "highway": "県庁・静岡市役所葵区役所前",
+      "road": "御幸通り",
+      "neighbourhood": "呉服町一丁目",
+      "quarter": "追手町",
+      "suburb": "葵区",
+      "city": "静岡市",
+      "province": "静岡県",
+      "ISO3166-2-lvl4": "JP-22",
+      "postcode": "420-8602",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.9755651",
+      "34.9756651",
+      "138.3831885",
+      "138.3832885"
+     ]
+    }
+   ]
+  }
+ ]
+}

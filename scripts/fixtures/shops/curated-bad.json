@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "updated": "2026-12-18",
+  "note": "Rows scripts/shops-data-check.mjs expects validateCurated to refuse, one problem each (made up).",
+  "shops": [
+    { "id": "Bad_Id", "name": "Bad id", "country": "JP", "checked": "2026-12-18" },
+    { "id": "osm-n1", "name": "Taken prefix", "country": "JP", "checked": "2026-12-18" },
+    { "id": "dup", "name": "One", "country": "JP", "checked": "2026-12-18" },
+    { "id": "dup", "name": "Two", "country": "JP", "checked": "2026-12-18" },
+    { "id": "plain-http", "name": "Plain http", "country": "JP", "website": "http://example.com/", "checked": "2026-12-18" },
+    { "id": "bad-hours", "name": "Bad hours", "country": "JP", "opening_hours": "Mo-Fr 10:00-18:00; Dec 25 off", "checked": "2026-12-18" },
+    { "id": "bad-wpn", "name": "Bad wpn", "country": "JP", "wpn": "https://example.com/store", "checked": "2026-12-18" },
+    { "id": "us-no-zone", "name": "Which zone", "country": "US", "checked": "2026-12-18" },
+    { "id": "wrong-country", "name": "In Korea", "country": "JP", "lat": 35.17, "lon": 126.91, "pos_src": "nominatim:node/3:block", "checked": "2026-12-18" },
+    { "id": "no-checked", "name": "Never checked", "country": "JP" },
+    { "id": "bad-format", "name": "Bad format", "country": "JP", "formats": ["standard", "hearthstone"], "checked": "2026-12-18" },
+    { "id": "lat-alone", "name": "Lat alone", "country": "JP", "lat": 35, "checked": "2026-12-18" },
+    { "id": "extra-field", "name": "Extra", "country": "JP", "rating": 4.7, "checked": "2026-12-18" },
+    { "id": "hareruya-narita", "name": "Closed store", "country": "JP", "events_url": "https://www.hareruyamtg.com/ja/events/?shop=2", "checked": "2026-12-18" },
+    { "id": "hareruya-sapporo", "name": "Another store's calendar", "country": "JP", "events_url": "https://www.hareruyamtg.com/ja/events/?shop=8", "checked": "2026-12-18" },
+    { "id": "not-hareruya", "name": "Borrowed calendar", "country": "JP", "events_url": "https://www.hareruyamtg.com/ja/events/?shop=4", "checked": "2026-12-18" },
+    { "id": "bad-pos-src", "name": "Map pin from elsewhere", "country": "JP", "lat": 35.69, "lon": 139.77, "pos_src": "google:123", "checked": "2026-12-18" },
+    { "id": "pos-src-alone", "name": "Source, no position", "country": "JP", "pos_src": "nominatim:node/1:house", "checked": "2026-12-18" },
+    { "id": "position-no-src", "name": "Typed-in position", "country": "JP", "lat": 38.26, "lon": 140.87, "checked": "2026-12-18" },
+    { "id": "hareruya-kofu", "name": "No calendar", "country": "JP", "checked": "2026-12-18" }
+  ]
+}

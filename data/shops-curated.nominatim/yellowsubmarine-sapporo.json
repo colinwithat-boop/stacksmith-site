@@ -1,0 +1,53 @@
+{
+ "id": "yellowsubmarine-sapporo",
+ "asked": [
+  {
+   "q": "北海道札幌市中央区南三条西4丁目12番1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E4%B8%89%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE12%E7%95%AA1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:19.263Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "北海道札幌市中央区南3条西4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:21.138Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 277575850,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 5884841,
+     "lat": "43.0565681",
+     "lon": "141.3522812",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10674020065613792,
+     "addresstype": "neighbourhood",
+     "name": "南3条西4",
+     "display_name": "南3条西4, 狸小路, 中央区, 札幌市, 石狩振興局, 北海道, 北海道地方, 日本",
+     "address": {
+      "neighbourhood": "南3条西4",
+      "hamlet": "狸小路",
+      "suburb": "中央区",
+      "city": "札幌市",
+      "subprovince": "石狩振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "43.0559178",
+      "43.0572661",
+      "141.3513816",
+      "141.3532141"
+     ]
+    }
+   ]
+  }
+ ]
+}

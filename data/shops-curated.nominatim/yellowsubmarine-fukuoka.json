@@ -1,0 +1,122 @@
+{
+ "id": "yellowsubmarine-fukuoka",
+ "asked": [
+  {
+   "q": "福岡市中央区天神2丁目7番地14号",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E2%E4%B8%81%E7%9B%AE7%E7%95%AA%E5%9C%B014%E5%8F%B7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:41.212Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "福岡市中央区天神2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:43.171Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 270306962,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1423758072,
+     "lat": "33.5914020",
+     "lon": "130.3969490",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "office",
+     "name": "大分県福岡事務所",
+     "display_name": "大分県福岡事務所, 昭和通り, 天神三丁目, 天神, 中央区, 福岡市, 福岡県, 810-0001, 日本",
+     "address": {
+      "office": "大分県福岡事務所",
+      "road": "昭和通り",
+      "neighbourhood": "天神三丁目",
+      "quarter": "天神",
+      "suburb": "中央区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "810-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5913520",
+      "33.5914520",
+      "130.3968990",
+      "130.3969990"
+     ]
+    },
+    {
+     "place_id": 270113492,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1423761111,
+     "lat": "33.5928460",
+     "lon": "130.3990600",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "office",
+     "name": "日本郵政公社監査室福岡監査室",
+     "display_name": "日本郵政公社監査室福岡監査室, 昭和通り, 天神四丁目, 天神, 中央区, 福岡市, 福岡県, 810-0001, 日本",
+     "address": {
+      "office": "日本郵政公社監査室福岡監査室",
+      "road": "昭和通り",
+      "neighbourhood": "天神四丁目",
+      "quarter": "天神",
+      "suburb": "中央区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "810-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5927960",
+      "33.5928960",
+      "130.3990100",
+      "130.3991100"
+     ]
+    },
+    {
+     "place_id": 270203452,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1423780654,
+     "lat": "33.5896520",
+     "lon": "130.4017260",
+     "category": "amenity",
+     "type": "post_office",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "amenity",
+     "name": "福岡市役所内郵便局",
+     "display_name": "福岡市役所内郵便局, エル通り, 天神一丁目, 天神, 中央区, 福岡市, 福岡県, 810-8620, 日本",
+     "address": {
+      "amenity": "福岡市役所内郵便局",
+      "road": "エル通り",
+      "neighbourhood": "天神一丁目",
+      "quarter": "天神",
+      "suburb": "中央区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "810-8620",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5896020",
+      "33.5897020",
+      "130.4016760",
+      "130.4017760"
+     ]
+    }
+   ]
+  }
+ ]
+}

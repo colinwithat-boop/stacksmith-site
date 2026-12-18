@@ -1,0 +1,51 @@
+{
+ "id": "hareruya-kofu",
+ "asked": [
+  {
+   "q": "山梨県甲府市丸の内2丁目29-6",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%94%B2%E5%BA%9C%E5%B8%82%E4%B8%B8%E3%81%AE%E5%86%852%E4%B8%81%E7%9B%AE29-6&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:58.918Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "山梨県甲府市丸の内2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%94%B2%E5%BA%9C%E5%B8%82%E4%B8%B8%E3%81%AE%E5%86%852%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:00.512Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265416248,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7564318806,
+     "lat": "35.6645954",
+     "lon": "138.5660321",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.0800620637827115,
+     "addresstype": "neighbourhood",
+     "name": "丸の内二丁目",
+     "display_name": "丸の内二丁目, 寿町, 甲府市, 山梨県, 400-8790, 日本",
+     "address": {
+      "neighbourhood": "丸の内二丁目",
+      "quarter": "寿町",
+      "city": "甲府市",
+      "province": "山梨県",
+      "ISO3166-2-lvl4": "JP-19",
+      "postcode": "400-8790",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6545954",
+      "35.6745954",
+      "138.5560321",
+      "138.5760321"
+     ]
+    }
+   ]
+  }
+ ]
+}

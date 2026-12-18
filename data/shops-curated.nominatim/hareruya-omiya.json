@@ -1,0 +1,51 @@
+{
+ "id": "hareruya-omiya",
+ "asked": [
+  {
+   "q": "埼玉県さいたま市大宮区大門町2丁目11",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E5%A4%A7%E9%96%80%E7%94%BA2%E4%B8%81%E7%9B%AE11&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:26.093Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県さいたま市大宮区大門町2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E5%A4%A7%E9%96%80%E7%94%BA2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:28.070Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265462422,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2817159259,
+     "lat": "35.9071670",
+     "lon": "139.6270631",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006889372091246,
+     "addresstype": "neighbourhood",
+     "name": "大門町二丁目",
+     "display_name": "大門町二丁目, 大宮区, さいたま市, 埼玉県, 330-0846, 日本",
+     "address": {
+      "neighbourhood": "大門町二丁目",
+      "suburb": "大宮区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "330-0846",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8971670",
+      "35.9171670",
+      "139.6170631",
+      "139.6370631"
+     ]
+    }
+   ]
+  }
+ ]
+}

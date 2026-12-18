@@ -1,0 +1,122 @@
+{
+ "id": "amenitydream-yokohama",
+ "asked": [
+  {
+   "q": "神奈川県横浜市西区南幸1-5-39",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%8D%97%E5%B9%B81-5-39&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:18.657Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県横浜市西区南幸1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%8D%97%E5%B9%B81%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:28.041Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265232192,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 124537390,
+     "lat": "35.4661925",
+     "lon": "139.6214101",
+     "category": "amenity",
+     "type": "police",
+     "place_rank": 30,
+     "importance": 0.00007481574731055188,
+     "addresstype": "amenity",
+     "name": "横浜駅西口警備派出所",
+     "display_name": "横浜駅西口警備派出所, 2, 相鉄ジョイナス地下街, 南幸, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "amenity": "横浜駅西口警備派出所",
+      "house_number": "2",
+      "retail": "相鉄ジョイナス地下街",
+      "quarter": "南幸",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4661607",
+      "35.4662241",
+      "139.6213540",
+      "139.6214641"
+     ]
+    },
+    {
+     "place_id": 265694024,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1420822631,
+     "lat": "35.4646536",
+     "lon": "139.6202193",
+     "category": "amenity",
+     "type": "police",
+     "place_rank": 30,
+     "importance": 0.00007481574731055188,
+     "addresstype": "amenity",
+     "name": "横浜駅相鉄口交番",
+     "display_name": "横浜駅相鉄口交番, 1, 南幸一丁目, 南幸, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "amenity": "横浜駅相鉄口交番",
+      "house_number": "1",
+      "neighbourhood": "南幸一丁目",
+      "quarter": "南幸",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4646036",
+      "35.4647036",
+      "139.6201693",
+      "139.6202693"
+     ]
+    },
+    {
+     "place_id": 265172825,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 11937095033,
+     "lat": "35.4649186",
+     "lon": "139.6224956",
+     "category": "amenity",
+     "type": "police",
+     "place_rank": 30,
+     "importance": 0.00007481574731055188,
+     "addresstype": "amenity",
+     "name": "神奈川県警察鉄道警察隊",
+     "display_name": "神奈川県警察鉄道警察隊, B階段, 高島二丁目, 高島, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "amenity": "神奈川県警察鉄道警察隊",
+      "road": "B階段",
+      "neighbourhood": "高島二丁目",
+      "quarter": "高島",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4648686",
+      "35.4649686",
+      "139.6224456",
+      "139.6225456"
+     ]
+    }
+   ]
+  }
+ ]
+}

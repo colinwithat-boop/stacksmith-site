@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "updated": "2026-12-18",
+  "note": "Test rows for scripts/shops-data-check.mjs. Made up: not checked against the stores.",
+  "shops": [
+    {
+      "id": "hareruya-fukuoka",
+      "name": "晴れる屋 福岡店",
+      "name_en": "Hareruya Fukuoka",
+      "country": "JP",
+      "region": "福岡県",
+      "city": "福岡市中央区",
+      "lat": 33.58895,
+      "lon": 130.39605,
+      "pos_src": "nominatim:node/1:house",
+      "opening_hours": "Mo-Fr 15:00-23:30; Sa,Su,PH 10:00-23:00",
+      "website": "https://www.hareruyamtg.com/ja/",
+      "events_url": "https://www.hareruyamtg.com/ja/events/?shop=3",
+      "formats": ["standard", "modern", "commander", "draft"],
+      "wpn": "https://locator.wizards.com/store/0000",
+      "entrance": { "en": "6th floor", "ja": "6階" },
+      "seats": 120,
+      "checked": "2026-12-18",
+      "checked_by": "fixture"
+    },
+    {
+      "id": "example-akihabara",
+      "name": "例のカード店 秋葉原",
+      "name_en": "Example Cards Akihabara",
+      "country": "JP",
+      "address": "〒101-0021 東京都千代田区外神田1-1-1",
+      "station": ["秋葉原", "Akihabara"],
+      "opening_hours": "Mo-Fr 12:00-22:00; Sa,Su 10:00-22:00; PH off",
+      "x": "https://x.com/example",
+      "osm": "none",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "example-kartenkumpel",
+      "name": "KartenKumpel",
+      "country": "DE",
+      "osm": "node/2637017596",
+      "phone": "+49 9721 000000",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "example-oita-no-match",
+      "name": "Different Name Games",
+      "country": "JP",
+      "lat": 33.23637,
+      "lon": 131.61046,
+      "pos_src": "nominatim:relation/2:block",
+      "checked": "2026-12-18"
+    }
+  ]
+}

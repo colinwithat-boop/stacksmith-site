@@ -1,0 +1,155 @@
+{
+ "source": "japan/cards.json rows of Wilds of Eldraine (woe) from the live site, 2026-12-17, and the yen history file a first run made of them (scripts/build-jp-history.mjs)",
+ "japan": {
+  "scraped": "2026-12-17T17:11:32.864Z",
+  "rows": [
+   [
+    "0001e77a-7fff-49d2-a55c-42f6fdf6db08",
+    30,
+    30,
+    null,
+    30,
+    30,
+    null,
+    137830,
+    "hareruya",
+    27,
+    "0.19",
+    "0.22",
+    null,
+    "0.04",
+    "0.08"
+   ],
+   [
+    "019b51b0-e5c6-4208-922b-7736686dddcd",
+    9000,
+    9000,
+    null,
+    8000,
+    8000,
+    null,
+    138009,
+    "hareruya",
+    11,
+    "39.13",
+    "46.01",
+    null,
+    "32.23",
+    "47.05"
+   ],
+   [
+    "08e06198-b96a-4b52-ba86-3df8278c0785",
+    1000,
+    1200,
+    null,
+    2000,
+    2500,
+    null,
+    138463,
+    "hareruya",
+    0,
+    "19.20",
+    "23.93",
+    null,
+    "14.92",
+    "19.37"
+   ],
+   [
+    "1024d5f1-69f4-4a09-ba83-6fcc249217fa",
+    100,
+    200,
+    null,
+    200,
+    500,
+    null,
+    138500,
+    "hareruya",
+    2,
+    "4.20",
+    "5.42",
+    null,
+    "2.33",
+    "3.06"
+   ]
+  ]
+ },
+ "sets": {
+  "0001e77a-7fff-49d2-a55c-42f6fdf6db08": "woe",
+  "019b51b0-e5c6-4208-922b-7736686dddcd": "woe",
+  "08e06198-b96a-4b52-ba86-3df8278c0785": "woe",
+  "1024d5f1-69f4-4a09-ba83-6fcc249217fa": "woe"
+ },
+ "live": {
+  "v": 1,
+  "set": "woe",
+  "updated": "2026-12-17",
+  "source": "japan",
+  "currency": "JPY",
+  "scraped": "2026-12-17T17:11:32.864Z",
+  "series": [
+   "ja",
+   "ja_foil",
+   "ja_etched",
+   "en",
+   "en_foil",
+   "en_etched"
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "count": 3,
+  "rows": [
+   [
+    "0001e77a-7fff-49d2-a55c-42f6fdf6db08",
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     30
+    ],
+    null,
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     30
+    ],
+    null
+   ],
+   [
+    "019b51b0-e5c6-4208-922b-7736686dddcd",
+    [
+     0,
+     9000
+    ],
+    [
+     0,
+     9000
+    ],
+    null,
+    [
+     0,
+     8000
+    ],
+    null,
+    null
+   ],
+   [
+    "1024d5f1-69f4-4a09-ba83-6fcc249217fa",
+    null,
+    [
+     0,
+     200
+    ],
+    null,
+    null,
+    null,
+    null
+   ]
+  ]
+ }
+}

@@ -30,10 +30,14 @@
 //
 //   node scripts/build-bigweb.mjs [--dir _site/bigweb] [--bulk <default-cards.jsonl.gz>]
 //                                 [--raw-dir <dir>] [--no-live] [--max-sets N]
+//                                 [--listings-out <file>|--no-listings]
 //
 // --bulk reads a saved Scryfall bulk file instead of downloading it;
 // --raw-dir keeps every Bigweb answer on disk and reads it back on the
 // next run (for tuning the parser without asking Bigweb again).
+// --listings-out names the shop listings' work file (default
+// _work/listings/bigweb.json, outside _site: never published), which a
+// run that reads Bigweb writes last for scripts/build-listings.mjs.
 import { createGunzip } from 'node:zlib';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -42,7 +46,8 @@ import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
 
 import { cardRows, cardsBody, scryfallCardSummary, sealedBody } from './hareruya-data.mjs';
-import { bigwebSetIsRead, buildScryfallIndex, matchBigwebSealed, matchBigwebSingle, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
+import { bigwebSetIsRead, buildScryfallIndex, listingsOf, matchBigwebSealed, matchBigwebSingle, parseBigwebListing, parseBigwebSealed, parseBigwebSingle, pickBigwebPrices } from './bigweb-data.mjs';
+import { workBody, workRows } from './listings-data.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
@@ -56,6 +61,8 @@ const BULK = arg('--bulk', null);
 const RAW_DIR = arg('--raw-dir', null);
 const MAX_SETS = Number(arg('--max-sets', process.env.BIGWEB_MAX_SETS || '0')) || 0;
 const LIVE = args.includes('--no-live') ? null : `${SITE_URL.replace(/\/?$/, '/')}bigweb/`;
+/** The shop listings' work file (scripts/build-listings.mjs), outside the published site; --no-listings writes none. */
+const LISTINGS = args.includes('--no-listings') ? null : path.resolve(ROOT, arg('--listings-out', '_work/listings/bigweb.json'));
 const FORCE = process.env.BIGWEB_FORCE === 'true';
 const MAX_AGE_H = Number(process.env.BIGWEB_MAX_AGE_H || '20');
 const UA = 'Stacksmith prices (https://stacksmith-app.pages.dev/; stackscanapp@gmail.com)';
@@ -330,3 +337,34 @@ write(
   ),
 );
 console.log(`Done in ${((Date.now() - started.getTime()) / 1000).toFixed(0)} s: ${rows.length} printings, ${Object.keys(ja).length + Object.keys(en).length} sealed prices, ${requests} requests`);
+
+// The shop listings' work file (2026-12-18; scripts/build-listings.mjs):
+// every single listed, in any condition and language (parseBigwebListing),
+// matched as above, from the listings read above, no request more. Its
+// own pass, so the counts and the report above stay the NM price cells'.
+// Written last, with the cards file's read time, so the listings build
+// takes it only beside the cards file it belongs to; a failure here is a
+// warning and never touches the files above.
+if (LISTINGS) {
+  try {
+    const listed = [];
+    const listedSeen = new Set();
+    for (const it of singles) {
+      if (listedSeen.has(it.id)) continue;
+      listedSeen.add(it.id);
+      const l = parseBigwebListing(it);
+      if (!l) continue;
+      l.id = matchBigwebSingle(l, index).id;
+      if (l.id) listed.push(l);
+    }
+    const setOf = new Map();
+    for (const list of index.byName.values()) for (const c of list) setOf.set(c.id, c.set);
+    for (const c of index.byNumber.values()) setOf.set(c.id, c.set);
+    const listingRows = workRows(listingsOf(listed), setOf);
+    fs.mkdirSync(path.dirname(LISTINGS), { recursive: true });
+    fs.writeFileSync(LISTINGS, workBody({ shop: 'bigweb', scraped, built, rows: listingRows }));
+    console.log(`${listingRows.length} listings (${listed.length} matched in any condition and language) -> ${LISTINGS}`);
+  } catch (e) {
+    console.warn(`::warning::the Bigweb listings could not be written: ${e instanceof Error ? e.message : e}`);
+  }
+}

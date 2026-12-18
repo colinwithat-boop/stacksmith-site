@@ -1,0 +1,883 @@
+{
+ "meta": {
+  "date": "2026-12-17",
+  "version": "5.3.0+20261217"
+ },
+ "data": [
+  {
+   "code": "DSC",
+   "name": "Duskmourn: House of Horror Commander",
+   "releaseDate": "2024-09-27",
+   "type": "commander",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "DSC",
+     "commander": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "b0e040ca-1925-5132-a287-3c833146352f"
+      }
+     ],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      },
+      {
+       "count": 1,
+       "uuid": "8bb3d20c-a09e-5ad8-9f13-181623d3eb49"
+      },
+      {
+       "count": 1,
+       "uuid": "7be3b6c6-3122-550a-aa7e-b318b899695d"
+      },
+      {
+       "count": 1,
+       "uuid": "aa5c2d89-61f4-5f54-9932-e6e7da9cca15"
+      }
+     ],
+     "name": "Death Toll",
+     "planes": [],
+     "releaseDate": "2024-09-27",
+     "schemes": [
+      {
+       "count": 1,
+       "uuid": "2cda69ac-b57a-52f2-9bcb-86c1d82e0755"
+      },
+      {
+       "count": 1,
+       "uuid": "e7ac00bd-b3e0-568b-9127-7d0518a30738"
+      }
+     ],
+     "sealedProductUuids": [
+      "192907e7-f00d-5b8f-b025-bab1ed12b4a8"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "DSC",
+      "DSK"
+     ],
+     "tokens": [
+      {
+       "count": 1,
+       "uuid": "d0174949-c2b2-537a-8e5e-51298d3f97bc"
+      },
+      {
+       "count": 1,
+       "uuid": "d0174949-c2b2-537a-8e5e-51298d3f97bc"
+      }
+     ],
+     "type": "Commander Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "192907e7-f00d-5b8f-b025-bab1ed12b4a8",
+     "name": "Duskmourn: House of Horror Commander Deck Death Toll",
+     "category": "deck",
+     "subtype": "commander"
+    }
+   ]
+  },
+  {
+   "code": "WHO",
+   "name": "Doctor Who",
+   "releaseDate": "2023-10-13",
+   "type": "commander",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "WHO",
+     "commander": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "91f13aee-1fea-522f-ba42-20c14b400f82"
+      },
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "71bb3a62-bf3e-5f3b-b334-7e68d27b72de"
+      }
+     ],
+     "displayCommander": [
+      {
+       "count": 1,
+       "isEtched": true,
+       "isFoil": true,
+       "uuid": "aa00fb56-4d2d-512a-8693-bafddc9b5ab2"
+      }
+     ],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "31687180-43c2-5eda-98d8-313686d0e576"
+      },
+      {
+       "count": 1,
+       "uuid": "971a4715-46c2-59b3-9703-59edca1a09a5"
+      },
+      {
+       "count": 1,
+       "uuid": "7ba8c775-f6dc-5195-8f9e-a9aefed6ea12"
+      }
+     ],
+     "name": "Blast from the Past",
+     "planes": [
+      {
+       "count": 1,
+       "uuid": "4857443f-7980-5838-9163-a1c6449cfb77"
+      },
+      {
+       "count": 1,
+       "uuid": "38be451d-cfa3-52e5-81e8-1e20077ec531"
+      }
+     ],
+     "releaseDate": "2023-10-13",
+     "schemes": [],
+     "sealedProductUuids": [
+      "a94ae528-6d89-5cf9-b9fa-c9a370ece1e6"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "WHO"
+     ],
+     "tokens": [],
+     "type": "Commander Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "a94ae528-6d89-5cf9-b9fa-c9a370ece1e6",
+     "name": "Doctor Who Commander Deck Blast From the Past",
+     "category": "deck",
+     "subtype": "commander"
+    }
+   ]
+  },
+  {
+   "code": "40K",
+   "name": "Warhammer 40,000 Commander",
+   "releaseDate": "2022-10-07",
+   "type": "commander",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "40K",
+     "commander": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "46b84a72-a3ba-5e7e-a2d2-865d74ee36b7"
+      }
+     ],
+     "displayCommander": [
+      {
+       "count": 1,
+       "isEtched": true,
+       "isFoil": true,
+       "uuid": "88f7656d-d895-585e-a193-33854a47909e"
+      }
+     ],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "913d927a-f8b5-57aa-b766-6c225739e179"
+      },
+      {
+       "count": 1,
+       "uuid": "086770ea-5866-5871-b2d0-fa9c0cefc317"
+      },
+      {
+       "count": 1,
+       "uuid": "df117c5d-4d7b-595b-b93f-2b806899451b"
+      }
+     ],
+     "name": "Forces of the Imperium",
+     "planes": [],
+     "releaseDate": "2022-10-07",
+     "schemes": [],
+     "sealedProductUuids": [
+      "94158efc-0ea1-5cf7-91f2-22f84caaef3c"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "40K"
+     ],
+     "tokens": [],
+     "type": "Commander Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "94158efc-0ea1-5cf7-91f2-22f84caaef3c",
+     "name": "Warhammer 40,000 Commander Deck Forces of the Imperium",
+     "category": "deck",
+     "subtype": "commander"
+    }
+   ]
+  },
+  {
+   "code": "PC2",
+   "name": "Planechase 2012",
+   "releaseDate": "2012-06-01",
+   "type": "planechase",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "PC2",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 2,
+       "uuid": "850a134a-c19c-52c8-b6f0-94e5d6e16ca4"
+      },
+      {
+       "count": 1,
+       "uuid": "bb41dbb9-d632-5ef3-9e1e-af943dbf57fc"
+      },
+      {
+       "count": 1,
+       "uuid": "2e452cdf-8f71-512f-8a9f-24244ee1b157"
+      }
+     ],
+     "name": "Chaos Reigns",
+     "planes": [
+      {
+       "count": 1,
+       "uuid": "ad4bd5a4-6ea3-5166-9bd7-027310a909f0"
+      },
+      {
+       "count": 1,
+       "uuid": "cf3f31f7-5c87-5cf6-8e7a-eef764888202"
+      }
+     ],
+     "releaseDate": "2012-06-01",
+     "schemes": [],
+     "sealedProductUuids": [
+      "4f793e23-170d-5a3c-8698-f91ace23191f"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "OPC2",
+      "PC2"
+     ],
+     "tokens": [],
+     "type": "Planechase Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "4f793e23-170d-5a3c-8698-f91ace23191f",
+     "name": "Planechase 2012 Deck Chaos Reigns",
+     "category": "deck",
+     "subtype": "planechase"
+    }
+   ]
+  },
+  {
+   "code": "CON",
+   "name": "Conflux",
+   "releaseDate": "2009-02-06",
+   "type": "expansion",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "CON",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "6b754dda-9a6c-5762-ae67-8069101eb4d4"
+      },
+      {
+       "count": 2,
+       "uuid": "8b0abea3-3bc5-5182-87a0-9ceae30db938"
+      },
+      {
+       "count": 2,
+       "uuid": "17788d8c-8dad-5892-ab3c-76861475443e"
+      }
+     ],
+     "name": "Bant on the March",
+     "planes": [],
+     "releaseDate": "2009-02-06",
+     "schemes": [],
+     "sealedProductUuids": [
+      "9164ff6d-93f7-5069-b67d-06eb82ceca98"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "10E",
+      "ALA",
+      "CON"
+     ],
+     "tokens": [],
+     "type": "Intro Pack"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "9164ff6d-93f7-5069-b67d-06eb82ceca98",
+     "name": "Conflux Intro Pack Bant on the March",
+     "category": "deck",
+     "subtype": "intro"
+    }
+   ]
+  },
+  {
+   "code": "AFR",
+   "name": "Adventures in the Forgotten Realms",
+   "releaseDate": "2021-07-23",
+   "type": "expansion",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "AFR",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "ca8b9a11-3bdd-5680-9088-365a4ffce125"
+      },
+      {
+       "count": 1,
+       "uuid": "70e61f81-2036-51f4-805a-71dc9265da98"
+      },
+      {
+       "count": 2,
+       "uuid": "ed8922d9-88e9-5e0a-8b8a-82e6382c1676"
+      }
+     ],
+     "name": "Rough and Tumble",
+     "planes": [],
+     "releaseDate": "2021-08-06",
+     "schemes": [],
+     "sealedProductUuids": [
+      "b2aae330-2ab4-5c63-821f-50bb3c310282"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "AFR",
+      "KHM",
+      "STX",
+      "ZNR"
+     ],
+     "tokens": [],
+     "type": "Arena Starter Kit"
+    },
+    {
+     "code": "AFR",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 2,
+       "uuid": "d57817ff-61f3-52df-b3dd-f7209909467c"
+      },
+      {
+       "count": 1,
+       "uuid": "4d175cbb-33c1-5e06-a9a5-bfd90cac55ee"
+      },
+      {
+       "count": 3,
+       "uuid": "de599aa8-838e-5e2a-b9b3-b46ba844d7fe"
+      }
+     ],
+     "name": "Armed and Dangerous",
+     "planes": [],
+     "releaseDate": "2021-09-24",
+     "schemes": [],
+     "sealedProductUuids": null,
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "AFR",
+      "KHM",
+      "STX",
+      "ZNR"
+     ],
+     "tokens": [],
+     "type": "Arena Starter Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "b2aae330-2ab4-5c63-821f-50bb3c310282",
+     "name": "2021 Arena Starter Kit",
+     "category": "multiple_decks",
+     "subtype": "two_player_starter"
+    }
+   ]
+  },
+  {
+   "code": "10E",
+   "name": "Tenth Edition",
+   "releaseDate": "2007-07-13",
+   "type": "core",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "10E",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "38513fa0-ea83-5642-8ecd-4f0b3daa6768"
+      },
+      {
+       "count": 1,
+       "isFoil": true,
+       "uuid": "b8a68840-4044-52c0-a14e-0a1c630ba42c"
+      }
+     ],
+     "name": "Tenth Edition Foil Redemption",
+     "planes": [],
+     "releaseDate": "2007-08-12",
+     "schemes": [],
+     "sealedProductUuids": [
+      "c5cd29de-5ec9-5e13-b8eb-40e3a9f79f9a"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "10E"
+     ],
+     "tokens": [],
+     "type": "MTGO Redemption"
+    },
+    {
+     "code": "10E",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 2,
+       "uuid": "cdf65c48-2ac8-522a-bbcf-2f8165187a18"
+      },
+      {
+       "count": 2,
+       "uuid": "596a7bd4-895b-5e7c-8124-373fd709444d"
+      },
+      {
+       "count": 1,
+       "uuid": "8d5006e3-45cb-5d9f-896d-83a22d86d53d"
+      }
+     ],
+     "name": "Arcanis's Guile",
+     "planes": [],
+     "releaseDate": "2007-07-13",
+     "schemes": [],
+     "sealedProductUuids": [
+      "2d0113b9-1322-5eef-94a1-aeb930b5275d"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "10E"
+     ],
+     "tokens": [],
+     "type": "Theme Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "c5cd29de-5ec9-5e13-b8eb-40e3a9f79f9a",
+     "name": "Tenth Edition MTGO Redemption Foil",
+     "category": "box_set",
+     "subtype": "mtgo_redemption"
+    },
+    {
+     "uuid": "2d0113b9-1322-5eef-94a1-aeb930b5275d",
+     "name": "Tenth Edition Theme Deck Arcanis's Guile",
+     "category": "deck",
+     "subtype": "theme"
+    }
+   ]
+  },
+  {
+   "code": "SLD",
+   "name": "Secret Lair Drop",
+   "releaseDate": "2019-12-02",
+   "type": "box",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "SLD",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [],
+     "name": "Oishii! Tokens オイシイ！ トークン",
+     "planes": [],
+     "releaseDate": "2025-03-27",
+     "schemes": [],
+     "sealedProductUuids": [
+      "62a4c0e4-e6a0-5b71-9287-0df9fb5e0947"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "SLD"
+     ],
+     "tokens": [
+      {
+       "count": 1,
+       "uuid": "21a429cb-eaa5-5cfc-af12-e58da7730173"
+      },
+      {
+       "count": 1,
+       "uuid": "c384cf05-e0c9-550b-8f10-deb4cf34b8d2"
+      }
+     ],
+     "type": "Secret Lair Drop"
+    },
+    {
+     "code": "SLD",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "isEtched": true,
+       "isFoil": true,
+       "uuid": "c3f7a479-17ad-5572-a37a-9d83b3982217"
+      },
+      {
+       "count": 1,
+       "isEtched": true,
+       "isFoil": true,
+       "uuid": "a0fab005-b156-59aa-bcf7-160224984bda"
+      },
+      {
+       "count": 1,
+       "isEtched": true,
+       "isFoil": true,
+       "uuid": "10bf674b-15af-5caf-a0d9-21210306cd69"
+      }
+     ],
+     "name": "Crocodile Jackson's Monstrous Menagerie Foil Etched Edition",
+     "planes": [],
+     "releaseDate": "2022-05-06",
+     "schemes": [],
+     "sealedProductUuids": [
+      "cc6eb0e6-6a16-58b7-a975-d161bafd483e"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "SLD"
+     ],
+     "tokens": [],
+     "type": "Secret Lair Drop"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "62a4c0e4-e6a0-5b71-9287-0df9fb5e0947",
+     "name": "Secret Lair Drop Oishii Tokens",
+     "category": "box_set",
+     "subtype": "secret_lair"
+    },
+    {
+     "uuid": "cc6eb0e6-6a16-58b7-a975-d161bafd483e",
+     "name": "Secret Lair Drop Crocodile Jackson's Monstrous Menagerie Etched",
+     "category": "box_set",
+     "subtype": "secret_lair"
+    }
+   ]
+  },
+  {
+   "code": "TBTH",
+   "name": "Battle the Horde",
+   "releaseDate": "2014-03-01",
+   "type": "memorabilia",
+   "isOnlineOnly": false,
+   "decks": [
+    {
+     "code": "TBTH",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 10,
+       "uuid": "351b0402-fe12-5372-8e58-7af4315b3976"
+      },
+      {
+       "count": 15,
+       "uuid": "185e1483-432b-5222-b28d-5a75119a250a"
+      }
+     ],
+     "name": "Battle the Horde",
+     "planes": [],
+     "releaseDate": "2014-03-01",
+     "schemes": [],
+     "sealedProductUuids": [
+      "c3139bdb-125e-5758-8554-9b1bca0fcbd4"
+     ],
+     "sideBoard": [],
+     "sourceSetCodes": [
+      "TBTH"
+     ],
+     "tokens": [],
+     "type": "Challenge Deck"
+    }
+   ],
+   "sealedProduct": [
+    {
+     "uuid": "c3139bdb-125e-5758-8554-9b1bca0fcbd4",
+     "name": "Battle the Horde Challenge Deck",
+     "category": "deck",
+     "subtype": "challenge"
+    }
+   ]
+  },
+  {
+   "code": "ANB",
+   "name": "Arena Beginner Set",
+   "releaseDate": "2020-08-13",
+   "type": "starter",
+   "isOnlineOnly": true,
+   "decks": [
+    {
+     "code": "ANB",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 2,
+       "uuid": "8249ce5c-7e8a-595d-ad62-976a517ba1bb"
+      },
+      {
+       "count": 2,
+       "uuid": "768cd238-f7f2-591c-8404-8f233437dfa9"
+      },
+      {
+       "count": 3,
+       "uuid": "9d9a9760-503d-5882-8815-569f8911c32b"
+      }
+     ],
+     "name": "Aerial Domination",
+     "planes": [],
+     "releaseDate": "2020-08-13",
+     "schemes": [],
+     "sealedProductUuids": null,
+     "sideBoard": [
+      {
+       "count": 2,
+       "uuid": "dd80be47-06cd-5fe8-8172-0add21d815fa"
+      },
+      {
+       "count": 4,
+       "uuid": "3ee9a045-cf21-5768-b105-7bc7896162fb"
+      }
+     ],
+     "sourceSetCodes": [
+      "ANB"
+     ],
+     "tokens": [],
+     "type": "Arena Starter Deck"
+    }
+   ],
+   "sealedProduct": []
+  },
+  {
+   "code": "ZZZ",
+   "name": "Fixture Set (made up)",
+   "releaseDate": "2001-01-01",
+   "type": "box",
+   "isOnlineOnly": false,
+   "sealedProduct": [
+    {
+     "uuid": "ffffffff-0000-4000-8000-000000000901",
+     "name": "Fixture Two Player Starter",
+     "category": "multiple_decks",
+     "subtype": "two_player_starter"
+    },
+    {
+     "uuid": "ffffffff-0000-4000-8000-000000000902",
+     "name": "Fixture MTGO Redemption",
+     "category": "box_set",
+     "subtype": "mtgo_redemption"
+    }
+   ],
+   "decks": [
+    {
+     "code": "ZZZ",
+     "name": "Unresolved Card",
+     "type": "Theme Deck",
+     "releaseDate": "2001-01-01",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      },
+      {
+       "count": 1,
+       "uuid": "ffffffff-0000-4000-8000-000000000001"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": []
+    },
+    {
+     "code": "ZZZ",
+     "name": "Unresolved Token",
+     "type": "Theme Deck",
+     "releaseDate": "2001-01-02",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 2,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [
+      {
+       "count": 1,
+       "uuid": "ffffffff-0000-4000-8000-000000000002"
+      }
+     ],
+     "sealedProductUuids": []
+    },
+    {
+     "code": "ZZZ",
+     "name": "Twice",
+     "type": "Theme Deck",
+     "releaseDate": "2001-01-03",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": []
+    },
+    {
+     "code": "ZZZ",
+     "name": "Twice",
+     "type": "Theme Deck",
+     "releaseDate": "2001-01-03",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 9,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": []
+    },
+    {
+     "code": "ZZZ",
+     "name": "Future Online",
+     "type": "MTGO Something Deck",
+     "releaseDate": "2001-01-04",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": []
+    },
+    {
+     "code": "ZZZ",
+     "name": "Future Paper Kit",
+     "type": "Arena Something Kit",
+     "releaseDate": "2001-01-05",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": [
+      "ffffffff-0000-4000-8000-000000000901"
+     ]
+    },
+    {
+     "code": "ZZZ",
+     "name": "Future Redemption",
+     "type": "Arena Redemption Thing",
+     "releaseDate": "2001-01-06",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49"
+      }
+     ],
+     "sideBoard": [],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": [
+      "ffffffff-0000-4000-8000-000000000902"
+     ]
+    },
+    {
+     "code": "ZZZ",
+     "name": "Colorless",
+     "type": "Theme Deck",
+     "releaseDate": "2001-01-07",
+     "commander": [],
+     "displayCommander": [],
+     "mainBoard": [
+      {
+       "count": 1,
+       "uuid": "fe19ba78-b922-5ce5-8ad9-276a3cfabf57"
+      }
+     ],
+     "sideBoard": [
+      {
+       "count": 1,
+       "uuid": "4fdf3a33-ee47-5821-8e95-bac96dd1ee49",
+       "isFoil": true
+      }
+     ],
+     "planes": [],
+     "schemes": [],
+     "tokens": [],
+     "sealedProductUuids": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "hareruya-yokohama",
+ "asked": [
+  {
+   "q": "神奈川県横浜市神奈川区鶴屋町1-2-4",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8C%BA%E9%B6%B4%E5%B1%8B%E7%94%BA1-2-4&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:43.834Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県横浜市神奈川区鶴屋町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8C%BA%E9%B6%B4%E5%B1%8B%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:45.669Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264960965,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8754386874,
+     "lat": "35.4688440",
+     "lon": "139.6240250",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08007481574731057,
+     "addresstype": "neighbourhood",
+     "name": "鶴屋町一丁目",
+     "display_name": "鶴屋町一丁目, 上反町, 神奈川区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "neighbourhood": "鶴屋町一丁目",
+      "quarter": "上反町",
+      "suburb": "神奈川区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4588440",
+      "35.4788440",
+      "139.6140250",
+      "139.6340250"
+     ]
+    },
+    {
+     "place_id": 263051583,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 402344069,
+     "lat": "35.4694627",
+     "lon": "139.6233229",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00007481574731055188,
+     "addresstype": "highway",
+     "name": "鶴屋町1丁目",
+     "display_name": "鶴屋町1丁目, 鶴屋町一丁目, 上反町, 神奈川区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "highway": "鶴屋町1丁目",
+      "neighbourhood": "鶴屋町一丁目",
+      "quarter": "上反町",
+      "suburb": "神奈川区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4694127",
+      "35.4695127",
+      "139.6232729",
+      "139.6233729"
+     ]
+    }
+   ]
+  }
+ ]
+}

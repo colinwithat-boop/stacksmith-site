@@ -1,0 +1,49 @@
+{
+ "id": "yellowsubmarine-machida",
+ "asked": [
+  {
+   "q": "東京都町田市原町田6-18-13",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E5%8E%9F%E7%94%BA%E7%94%B06-18-13&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:29.950Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都町田市原町田6丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E5%8E%9F%E7%94%BA%E7%94%B06%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:31.545Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261738986,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16860455,
+     "lat": "35.5440250",
+     "lon": "139.4474434",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "原町田六丁目",
+     "display_name": "原町田六丁目, 原町田, 町田市, 東京, 日本",
+     "address": {
+      "neighbourhood": "原町田六丁目",
+      "hamlet": "原町田",
+      "city": "町田市",
+      "ISO3166-2-lvl4": "JP-13",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5416057",
+      "35.5466290",
+      "139.4442877",
+      "139.4499854"
+     ]
+    }
+   ]
+  }
+ ]
+}

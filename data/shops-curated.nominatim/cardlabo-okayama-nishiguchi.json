@@ -1,0 +1,149 @@
+{
+ "id": "cardlabo-okayama-nishiguchi",
+ "asked": [
+  {
+   "q": "岡山県岡山市北区駅元町30-12",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E9%A7%85%E5%85%83%E7%94%BA30-12&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:56.156Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 269543821,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 620927333,
+     "lat": "34.6679129",
+     "lon": "133.9169930",
+     "category": "building",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00006577935454332826,
+     "addresstype": "building",
+     "name": "飛鳥ビル",
+     "display_name": "飛鳥ビル, 北区, 岡山市, 岡山県, 700-8621, 日本",
+     "address": {
+      "building": "飛鳥ビル",
+      "administrative": "北区",
+      "city": "岡山市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "700-8621",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6677906",
+      "34.6680073",
+      "133.9168878",
+      "133.9170983"
+     ]
+    },
+    {
+     "place_id": 263982927,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5866050635,
+     "lat": "34.6678699",
+     "lon": "133.9169836",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00006577935454332826,
+     "addresstype": "shop",
+     "name": "カードラボ",
+     "display_name": "カードラボ, 北区, 岡山市, 岡山県, 700-8621, 日本",
+     "address": {
+      "shop": "カードラボ",
+      "administrative": "北区",
+      "city": "岡山市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "700-8621",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6678199",
+      "34.6679199",
+      "133.9169336",
+      "133.9170336"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "岡山県岡山市北区駅元町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E9%A7%85%E5%85%83%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:58.193Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266894304,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8637542221,
+     "lat": "34.6654196",
+     "lon": "133.9165988",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006577935454334,
+     "addresstype": "neighbourhood",
+     "name": "駅元町",
+     "display_name": "駅元町, 寿町, 北区, 岡山市, 岡山県, 700-0024, 日本",
+     "address": {
+      "neighbourhood": "駅元町",
+      "quarter": "寿町",
+      "suburb": "北区",
+      "city": "岡山市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "700-0024",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6554196",
+      "34.6754196",
+      "133.9065988",
+      "133.9265988"
+     ]
+    },
+    {
+     "place_id": 276731351,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 4000036457,
+     "lat": "34.6648655",
+     "lon": "133.9158581",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00006577935454332826,
+     "addresstype": "highway",
+     "name": "駅元町",
+     "display_name": "駅元町, 岡山駅前商店街, 駅前町一丁目, 岩田町, 北区, 岡山市, 岡山県, 700-0023, 日本",
+     "address": {
+      "highway": "駅元町",
+      "road": "岡山駅前商店街",
+      "neighbourhood": "駅前町一丁目",
+      "quarter": "岩田町",
+      "suburb": "北区",
+      "city": "岡山市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "700-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6648155",
+      "34.6649155",
+      "133.9158081",
+      "133.9159081"
+     ]
+    }
+   ]
+  }
+ ]
+}

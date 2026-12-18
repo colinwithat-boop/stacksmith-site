@@ -1,0 +1,118 @@
+{
+ "id": "cardlabo-nagoya-ekimae",
+ "asked": [
+  {
+   "q": "愛知県名古屋市中村区椿町15番21号",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E6%9D%91%E5%8C%BA%E6%A4%BF%E7%94%BA15%E7%95%AA21%E5%8F%B7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:54.612Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県名古屋市中村区椿町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E6%9D%91%E5%8C%BA%E6%A4%BF%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:08.025Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266011134,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2154318385,
+     "lat": "35.1690566",
+     "lon": "136.8801894",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13340785915922787,
+     "addresstype": "quarter",
+     "name": "椿町",
+     "display_name": "椿町, 中村区, 名古屋市, 愛知県, 453-0015, 日本",
+     "address": {
+      "quarter": "椿町",
+      "suburb": "中村区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "453-0015",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1590566",
+      "35.1790566",
+      "136.8701894",
+      "136.8901894"
+     ]
+    },
+    {
+     "place_id": 435469062,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1827544767,
+     "lat": "35.1692501",
+     "lon": "136.8805199",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00007452582589451465,
+     "addresstype": "highway",
+     "name": "椿町",
+     "display_name": "椿町, 名駅一丁目, 椿町, 中村区, 名古屋市, 愛知県, 453-0015, 日本",
+     "address": {
+      "highway": "椿町",
+      "neighbourhood": "名駅一丁目",
+      "quarter": "椿町",
+      "suburb": "中村区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "453-0015",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1692001",
+      "35.1693001",
+      "136.8804699",
+      "136.8805699"
+     ]
+    },
+    {
+     "place_id": 435469051,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 332160609,
+     "lat": "35.1692646",
+     "lon": "136.8806677",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00007452582589451465,
+     "addresstype": "highway",
+     "name": "椿町",
+     "display_name": "椿町, 椿町線, 太閤一丁目, 椿町, 中村区, 名古屋市, 愛知県, 453-0015, 日本",
+     "address": {
+      "highway": "椿町",
+      "road": "椿町線",
+      "neighbourhood": "太閤一丁目",
+      "quarter": "椿町",
+      "suburb": "中村区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "453-0015",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1692146",
+      "35.1693146",
+      "136.8806177",
+      "136.8807177"
+     ]
+    }
+   ]
+  }
+ ]
+}

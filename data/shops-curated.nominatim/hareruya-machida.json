@@ -1,0 +1,84 @@
+{
+ "id": "hareruya-machida",
+ "asked": [
+  {
+   "q": "東京都町田市中町1丁目1-4",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E4%B8%AD%E7%94%BA1%E4%B8%81%E7%9B%AE1-4&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:37.018Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都町田市中町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E4%B8%AD%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:38.502Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264776776,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 310794914,
+     "lat": "35.5484501",
+     "lon": "139.4485723",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "office",
+     "name": "東京都町田合同庁舎",
+     "display_name": "東京都町田合同庁舎, 町田街道, 中町一丁目, 中町, 町田市, 東京, 194-8567, 日本",
+     "address": {
+      "office": "東京都町田合同庁舎",
+      "road": "町田街道",
+      "neighbourhood": "中町一丁目",
+      "quarter": "中町",
+      "city": "町田市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "194-8567",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5482518",
+      "35.5486482",
+      "139.4483238",
+      "139.4488208"
+     ]
+    },
+    {
+     "place_id": 263107567,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1420785357,
+     "lat": "35.5485478",
+     "lon": "139.4486077",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "office",
+     "name": "東京都南多摩東部建設事務所",
+     "display_name": "東京都南多摩東部建設事務所, 町田街道, 中町一丁目, 中町, 町田市, 東京, 194-8567, 日本",
+     "address": {
+      "office": "東京都南多摩東部建設事務所",
+      "road": "町田街道",
+      "neighbourhood": "中町一丁目",
+      "quarter": "中町",
+      "city": "町田市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "194-8567",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5484978",
+      "35.5485978",
+      "139.4485577",
+      "139.4486577"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -43,6 +43,8 @@ jobs:
           mkdir -p _site
           cp index.html privacy.html support.html feedback.html updates.html 404.html _site/
           cp -r packs sets delta sealed get _site/
+          if [ -d precons ]; then cp -r precons _site/; fi
+          if [ -d shops ]; then cp -r shops _site/; fi
       - name: Check the price file layout
         run: node scripts/price-changes-check.mjs
       # Only the morning run (or one started by hand with new_version) makes
@@ -160,6 +162,65 @@ jobs:
               curl -fsSL "${SITE_URL}japan/$f" -o "_site/japan/$f" || rm -f "_site/japan/$f"
             done
             echo "::warning::The Japan merge failed; the live files were republished."
+          fi
+      # The card page's files (2026-12-18; prices.yml builds them): the
+      # price history, the shop listings and the yen price history, published
+      # again as they are. The listings and the yen history are read back
+      # from the live site, else from the copy prices.yml keeps in the
+      # Actions cache (restored here, never saved); with neither, a folder
+      # is left out of this publish with a warning, and prices.yml's next
+      # run starts it from the cache.
+      - name: Keep the last price history files if the build failed
+        run: |
+          if [ ! -f _site/history/index.json ]; then
+            rm -rf _site/history/sets
+            if node scripts/live-sets.mjs --site _site --index history/index.json --dir history/sets; then
+              echo "::warning::The price history build failed; the live files were republished."
+            else
+              rm -rf _site/history/sets _site/history/index.json
+            fi
+          fi
+      - name: Restore the last shop listings files from the Actions cache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: _keep/listings
+          key: listings-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: listings-
+      - name: Keep the last shop listings files if the build failed
+        run: |
+          if [ ! -f _site/listings/index.json ]; then
+            rm -rf _site/listings
+            set +e
+            node scripts/live-sets.mjs --site _site --index listings/index.json --dir listings/sets --kept _keep/listings
+            rc=$?
+            set -e
+            if [ "$rc" -eq 0 ]; then echo "::warning::The shop listings build failed; the last files were republished."; fi
+            if [ "$rc" -eq 1 ]; then
+              rm -rf _site/listings
+              echo "::warning::The shop listings build failed, and the live files could not be read back nor restored from the Actions cache: none are published this run."
+            fi
+          fi
+      - name: Restore the last yen price history files from the Actions cache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: _keep/jp
+          key: jp-history-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: jp-history-
+      - name: Keep the last yen price history files if the build failed
+        run: |
+          if [ ! -f _site/history/jp/index.json ]; then
+            rm -rf _site/history/jp
+            set +e
+            node scripts/live-sets.mjs --site _site --index history/jp/index.json --dir history/jp --kept _keep/jp
+            rc=$?
+            set -e
+            if [ "$rc" -eq 0 ]; then echo "::warning::The yen price history build failed; the last files were republished."; fi
+            if [ "$rc" -eq 1 ]; then
+              rm -rf _site/history/jp
+              echo "::warning::The live yen price history could not be read back and the Actions cache has no copy: it is left out of this publish (prices.yml's next run starts from the cache, or over)."
+            fi
           fi
       # The files on Cloudflare Pages (https://stacksmith-app.pages.dev/),
       # where the app reads them (static requests free and unmetered).

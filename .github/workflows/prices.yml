@@ -18,6 +18,14 @@
 #  - sealed/: what is inside sealed products (committed, refreshed from
 #    MTGJSON by sealed.yml) and sealed/prices.json, their TCGplayer Market
 #    prices from tcgcsv (scripts/build-sealed-prices.mjs), for the Packs tab.
+#  - history/, listings/ and history/jp/ (2026-12-18), for the app's card
+#    page: every printing's daily prices over MTGJSON's last ~90 days
+#    (scripts/build-history.mjs), every copy the Japanese shops list with
+#    its price at the shop's previous read (scripts/build-listings.mjs), and
+#    a rolling 90-day history of the cheapest in-stock yen
+#    (scripts/build-jp-history.mjs). Stateless: each reads what it needs
+#    from yesterday back from the live site (the listings and the yen
+#    history also from the copy kept in the Actions cache).
 # Runs every morning, on any push to main (so the privacy page, the packs
 # and sets/names.json go live too; the set-names workflow dispatches it
 # after its own commit), and by hand from the Actions tab. The site is
@@ -85,6 +93,8 @@ jobs:
           mkdir -p _site
           cp index.html privacy.html support.html feedback.html updates.html 404.html _site/
           cp -r packs sets delta sealed get _site/
+          if [ -d precons ]; then cp -r precons _site/; fi
+          if [ -d shops ]; then cp -r shops _site/; fi
       - name: Check the price file layout
         run: node scripts/price-changes-check.mjs
       # Only the morning run (or one started by hand with new_version) makes
@@ -225,6 +235,137 @@ jobs:
             done
             echo "::warning::The Japan merge failed; the live files were republished."
           fi
+      # The card page's files (2026-12-18). First Scryfall's printings, once,
+      # for the two history builds that file each printing under its set
+      # (scripts/scryfall-bulk.mjs; a build without the file downloads its
+      # own).
+      - name: Download Scryfall's printings for the history files
+        continue-on-error: true
+        timeout-minutes: 10
+        run: node scripts/scryfall-bulk.mjs --download "$RUNNER_TEMP/default-cards.jsonl.gz"
+      # Every paper printing's daily prices over MTGJSON's last ~90 days:
+      # TCGplayer, Cardmarket and Card Kingdom retail, per set
+      # (scripts/build-history.mjs, from MTGJSON's AllPrices, MIT, ~150 MB
+      # read as a stream). Built only when MTGJSON's version moved (it
+      # rebuilds nightly, ~06:15 UTC); any other run publishes the live
+      # files again. Optional: the app leaves the trend out without them.
+      - name: Build the price history files
+        continue-on-error: true
+        timeout-minutes: 30
+        run: node scripts/history-data-check.mjs && node scripts/build-history.mjs --dir _site/history --bulk "$RUNNER_TEMP/default-cards.jsonl.gz"
+      - name: Keep the last price history files if the build failed
+        run: |
+          if [ ! -f _site/history/index.json ]; then
+            rm -rf _site/history/sets
+            if node scripts/live-sets.mjs --site _site --index history/index.json --dir history/sets; then
+              echo "::warning::The price history build failed; the live files were republished."
+            else
+              rm -rf _site/history/sets _site/history/index.json
+            fi
+          fi
+      # The listings and the yen history below are built on yesterday's
+      # files, read back from the live site. The last good files are also
+      # kept in the Actions cache (_keep/, outside the site; one cache per
+      # folder, a new entry each run, the newest restored by its prefix), so
+      # a live site that cannot be read back (after one more try a minute
+      # later) costs neither the deploy nor the files: the builds and keep
+      # steps take the kept copy (--kept, scripts/live-sets.mjs). Only with
+      # neither is a folder left out of that deploy, with a warning; the
+      # next run then starts from the kept copy, or over.
+      #
+      # Every copy the Japanese shops list per printing, with the price at
+      # the shop's previous read (scripts/build-listings.mjs). No request to
+      # the shops: the Hareruya and Bigweb builds above leave a work file of
+      # what they read (_work/listings, never published) when they read the
+      # shop, and this merges it with the live listings files; a shop not
+      # read this run keeps its live listings.
+      - name: Restore the last shop listings files from the Actions cache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: _keep/listings
+          key: listings-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: listings-
+      - name: Build the shop listings files
+        continue-on-error: true
+        timeout-minutes: 20
+        run: node scripts/listings-data-check.mjs && node scripts/build-listings.mjs --site _site --work _work/listings --kept _keep/listings
+      - name: Keep the last shop listings files if the build failed
+        run: |
+          if [ ! -f _site/listings/index.json ]; then
+            rm -rf _site/listings
+            set +e
+            node scripts/live-sets.mjs --site _site --index listings/index.json --dir listings/sets --kept _keep/listings
+            rc=$?
+            set -e
+            if [ "$rc" -eq 0 ]; then echo "::warning::The shop listings build failed; the last files were republished."; fi
+            if [ "$rc" -eq 1 ]; then
+              rm -rf _site/listings
+              echo "::warning::The shop listings build failed, and the live files could not be read back nor restored from the Actions cache: none are published this run."
+            fi
+          fi
+      - name: Copy the shop listings files for the Actions cache
+        id: listings-kept
+        run: |
+          if [ -f _site/listings/index.json ]; then
+            rm -rf _keep/listings
+            mkdir -p _keep/listings
+            cp -r _site/listings _keep/listings/
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the shop listings files to the Actions cache
+        if: steps.listings-kept.outputs.ready == 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: _keep/listings
+          key: listings-${{ github.run_id }}-${{ github.run_attempt }}
+      # A rolling 90-day history of the cheapest in-stock yen per printing,
+      # language and finish (scripts/build-jp-history.mjs): the live files
+      # read back and the day's Japan prices added; no request to the
+      # shops. It lives only on the site and in the Actions cache (above):
+      # to start it over, delete the jp-history- caches too.
+      - name: Restore the last yen price history files from the Actions cache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: _keep/jp
+          key: jp-history-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: jp-history-
+      - name: Build the yen price history files
+        continue-on-error: true
+        timeout-minutes: 20
+        run: node scripts/jp-history-data-check.mjs && node scripts/build-jp-history.mjs --site _site --kept _keep/jp --bulk "$RUNNER_TEMP/default-cards.jsonl.gz"
+      - name: Keep the last yen price history files if the build failed
+        run: |
+          if [ ! -f _site/history/jp/index.json ]; then
+            rm -rf _site/history/jp
+            set +e
+            node scripts/live-sets.mjs --site _site --index history/jp/index.json --dir history/jp --kept _keep/jp
+            rc=$?
+            set -e
+            if [ "$rc" -eq 0 ]; then echo "::warning::The yen price history build failed; the last files were republished."; fi
+            if [ "$rc" -eq 1 ]; then
+              rm -rf _site/history/jp
+              echo "::warning::The live yen price history could not be read back and the Actions cache has no copy: it is left out of this deploy (the next run starts from the cache, or over)."
+            fi
+          fi
+      - name: Copy the yen price history files for the Actions cache
+        id: jp-history-kept
+        run: |
+          if [ -f _site/history/jp/index.json ]; then
+            rm -rf _keep/jp
+            mkdir -p _keep/jp/history
+            cp -r _site/history/jp _keep/jp/history/
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the yen price history files to the Actions cache
+        if: steps.jp-history-kept.outputs.ready == 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: _keep/jp
+          key: jp-history-${{ github.run_id }}-${{ github.run_attempt }}
       # The files on Cloudflare Pages (https://stacksmith-app.pages.dev/),
       # where the app reads them (static requests free and unmetered).
       # Needs two repository secrets: CLOUDFLARE_API_TOKEN (an account API

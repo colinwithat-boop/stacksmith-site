@@ -1,0 +1,659 @@
+{
+ "source": "Hareruya product search and Bigweb product API, Visions (VIS), 2026-12-18; trimmed to the fields the build reads",
+ "hareruya": [
+  {
+   "product": "53667",
+   "product_name": "《墓所のネズミ/Crypt Rats》[VIS] 黒C",
+   "card_name": "Crypt Rats",
+   "language": "2",
+   "foil_flg": "0",
+   "card_condition": "1",
+   "price": "250",
+   "stock": "231",
+   "product_class": "350318"
+  },
+  {
+   "product": "53667",
+   "product_name": "《墓所のネズミ/Crypt Rats》[VIS] 黒C",
+   "card_name": "Crypt Rats",
+   "language": "1",
+   "foil_flg": "0",
+   "card_condition": "1",
+   "price": "300",
+   "stock": "105",
+   "product_class": "350322"
+  },
+  {
+   "product": "57598",
+   "product_name": "《アクーのジン/Aku Djinn》[VIS] 黒R",
+   "card_name": "Aku Djinn",
+   "language": "2",
+   "foil_flg": "0",
+   "card_condition": "1",
+   "price": "300",
+   "stock": "205",
+   "product_class": "380047"
+  },
+  {
+   "product": "57598",
+   "product_name": "《アクーのジン/Aku Djinn》[VIS] 黒R",
+   "card_name": "Aku Djinn",
+   "language": "1",
+   "foil_flg": "0",
+   "card_condition": "1",
+   "price": "300",
+   "stock": "195",
+   "product_class": "380055"
+  }
+ ],
+ "bigweb": [
+  {
+   "id": 458214,
+   "name": "日本語版 Visions Booster Pack",
+   "fname": "ビジョンズブースターパック",
+   "price": 5000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": true,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "\r\n",
+    "name": ""
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 423210,
+   "name": "日本語版 Visions Booster BOX",
+   "fname": "ビジョンズブースターボックス",
+   "price": 180000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": true,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "\r\n",
+    "name": ""
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "36パック入り",
+   "sale_words": ""
+  },
+  {
+   "id": 126,
+   "name": "英語版 Visions Booster Pack",
+   "fname": "ビジョンズブースターパック",
+   "price": 7000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": true,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "\r\n",
+    "name": ""
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 125,
+   "name": "英語版 Visions Booster BOX",
+   "fname": "ビジョンズブースターボックス",
+   "price": 252000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": true,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "\r\n",
+    "name": ""
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "36パック入り",
+   "sale_words": ""
+  },
+  {
+   "id": 11785,
+   "name": "Juju Bubble",
+   "fname": "泡のお守り",
+   "price": 50,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11786,
+   "name": "Juju Bubble",
+   "fname": "泡のお守り",
+   "price": 30,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11787,
+   "name": "Juju Bubble",
+   "fname": "泡のお守り",
+   "price": 50,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11789,
+   "name": "Juju Bubble",
+   "fname": "泡のお守り",
+   "price": 10,
+   "stock_count": 2,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "CN"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11965,
+   "name": "Natural Order",
+   "fname": "自然の秩序",
+   "price": 6000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11966,
+   "name": "Natural Order",
+   "fname": "自然の秩序",
+   "price": 5500,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 11968,
+   "name": "Natural Order",
+   "fname": "自然の秩序",
+   "price": 6000,
+   "stock_count": 1,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 11969,
+   "name": "Natural Order",
+   "fname": "自然の秩序",
+   "price": 5500,
+   "stock_count": 3,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 12057,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 4500,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 12058,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 3500,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 12059,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 4500,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 12060,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 3500,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 12212,
+   "name": "Desertion",
+   "fname": "奪取",
+   "price": 300,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 12213,
+   "name": "Desertion",
+   "fname": "奪取",
+   "price": 150,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "ニアミント",
+    "name": "NM"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 75142,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 7500,
+   "stock_count": 1,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "KR"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "NM- #11893",
+   "sale_words": "NM-"
+  },
+  {
+   "id": 94908,
+   "name": "Undiscovered Paradise",
+   "fname": "知られざる楽園",
+   "price": 2500,
+   "stock_count": 3,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ヘビー",
+    "name": "HPLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 94920,
+   "name": "Desertion",
+   "fname": "奪取",
+   "price": 200,
+   "stock_count": 4,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  },
+  {
+   "id": 206060,
+   "name": "Desertion",
+   "fname": "奪取",
+   "price": 80,
+   "stock_count": 2,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "EN"
+   },
+   "condition": {
+    "web": "ヘビー",
+    "name": "HPLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 231736,
+   "name": "Desertion",
+   "fname": "奪取",
+   "price": 100,
+   "stock_count": 3,
+   "is_sold_out": false,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "JP"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": null
+  },
+  {
+   "id": 269412,
+   "name": "Natural Order",
+   "fname": "自然の秩序",
+   "price": 5000,
+   "stock_count": 0,
+   "is_sold_out": true,
+   "is_preorder_item": false,
+   "is_hidden_price": false,
+   "is_box": false,
+   "language": {
+    "slip_en": "KR"
+   },
+   "condition": {
+    "web": "プレイド",
+    "name": "PLD"
+   },
+   "cardset": {
+    "slip": "VIS"
+   },
+   "comment": "",
+   "sale_words": ""
+  }
+ ],
+ "printings": [
+  {
+   "id": "736455f6-c1b3-4a5a-a91f-a0cd3986ed53",
+   "set": "vis",
+   "collector_number": "55",
+   "name": "Crypt Rats",
+   "faces": [],
+   "special": false,
+   "retro": true
+  },
+  {
+   "id": "369a5df5-fc36-476c-84f4-ec4bdeb4f9d2",
+   "set": "vis",
+   "collector_number": "51",
+   "name": "Aku Djinn",
+   "faces": [],
+   "special": false,
+   "retro": true
+  },
+  {
+   "id": "5f6e8830-5e62-4945-8b73-60f0628d38e7",
+   "set": "vis",
+   "collector_number": "167",
+   "name": "Undiscovered Paradise",
+   "faces": [],
+   "special": false,
+   "retro": true
+  },
+  {
+   "id": "0845f0b0-9413-4ddd-861d-9607636bebc6",
+   "set": "vis",
+   "collector_number": "114",
+   "name": "Natural Order",
+   "faces": [],
+   "special": false,
+   "retro": true
+  },
+  {
+   "id": "a5fa8208-7d65-4f8f-b07e-f5c3a66e1143",
+   "set": "vis",
+   "collector_number": "147",
+   "name": "Juju Bubble",
+   "faces": [],
+   "special": false,
+   "retro": true
+  },
+  {
+   "id": "9a2a1779-af08-4a9a-aba4-e6892ce2332c",
+   "set": "vis",
+   "collector_number": "30",
+   "name": "Desertion",
+   "faces": [],
+   "special": false,
+   "retro": true
+  }
+ ]
+}

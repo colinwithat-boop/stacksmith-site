@@ -1,0 +1,50 @@
+{
+ "id": "hareruya-yokkaichi",
+ "asked": [
+  {
+   "q": "三重県四日市市安島1丁目2-18",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%89%E5%B3%B61%E4%B8%81%E7%9B%AE2-18&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:13.146Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "三重県四日市市安島1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%89%E5%B3%B61%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:15.014Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262132410,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5874611817,
+     "lat": "34.9676319",
+     "lon": "136.6167283",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006053025101088,
+     "addresstype": "neighbourhood",
+     "name": "安島一丁目",
+     "display_name": "安島一丁目, 四日市市, 三重県, 510-0075, 日本",
+     "address": {
+      "neighbourhood": "安島一丁目",
+      "city": "四日市市",
+      "province": "三重県",
+      "ISO3166-2-lvl4": "JP-24",
+      "postcode": "510-0075",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.9576319",
+      "34.9776319",
+      "136.6067283",
+      "136.6267283"
+     ]
+    }
+   ]
+  }
+ ]
+}

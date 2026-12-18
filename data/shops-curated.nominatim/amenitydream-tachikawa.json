@@ -1,0 +1,113 @@
+{
+ "id": "amenitydream-tachikawa",
+ "asked": [
+  {
+   "q": "東京都立川市柴崎町3-8-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%B7%9D%E5%B8%82%E6%9F%B4%E5%B4%8E%E7%94%BA3-8-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:31.963Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都立川市柴崎町3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%B7%9D%E5%B8%82%E6%9F%B4%E5%B4%8E%E7%94%BA3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:35.727Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 416692984,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 20613174,
+     "lat": "35.6945656",
+     "lon": "139.4122738",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "柴崎町三丁目",
+     "display_name": "柴崎町三丁目, 柴崎町, 立川市, 東京, 日本",
+     "address": {
+      "neighbourhood": "柴崎町三丁目",
+      "quarter": "柴崎町",
+      "city": "立川市",
+      "ISO3166-2-lvl4": "JP-13",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6915472",
+      "35.6981492",
+      "139.4090919",
+      "139.4155583"
+     ]
+    },
+    {
+     "place_id": 263010342,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2254734817,
+     "lat": "35.6922070",
+     "lon": "139.4106230",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "柴崎町三丁目",
+     "display_name": "柴崎町三丁目, 奥多摩街道, 錦町五丁目, 柴崎町, 立川市, 東京, 190-0023, 日本",
+     "address": {
+      "highway": "柴崎町三丁目",
+      "road": "奥多摩街道",
+      "neighbourhood": "錦町五丁目",
+      "quarter": "柴崎町",
+      "city": "立川市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "190-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6921570",
+      "35.6922570",
+      "139.4105730",
+      "139.4106730"
+     ]
+    },
+    {
+     "place_id": 266584008,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3730246725,
+     "lat": "35.6921910",
+     "lon": "139.4102130",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "柴崎町三丁目",
+     "display_name": "柴崎町三丁目, 奥多摩街道, 柴崎町一丁目, 柴崎町, 立川市, 東京, 190-0023, 日本",
+     "address": {
+      "highway": "柴崎町三丁目",
+      "road": "奥多摩街道",
+      "neighbourhood": "柴崎町一丁目",
+      "quarter": "柴崎町",
+      "city": "立川市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "190-0023",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6921410",
+      "35.6922410",
+      "139.4101630",
+      "139.4102630"
+     ]
+    }
+   ]
+  }
+ ]
+}

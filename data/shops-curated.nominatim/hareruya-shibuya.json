@@ -1,0 +1,114 @@
+{
+ "id": "hareruya-shibuya",
+ "asked": [
+  {
+   "q": "東京都渋谷区渋谷3丁目10-14",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B73%E4%B8%81%E7%9B%AE10-14&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:29.586Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都渋谷区渋谷3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B73%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:10:31.540Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265019375,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 17022657,
+     "lat": "35.6559908",
+     "lon": "139.7055294",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "渋谷三丁目",
+     "display_name": "渋谷三丁目, 渋谷, 渋谷区, 東京, 150-0002, 日本",
+     "address": {
+      "neighbourhood": "渋谷三丁目",
+      "quarter": "渋谷",
+      "city": "渋谷区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "150-0002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6534877",
+      "35.6582586",
+      "139.7018048",
+      "139.7083830"
+     ]
+    },
+    {
+     "place_id": 266253390,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2212624712,
+     "lat": "35.6585046",
+     "lon": "139.7075828",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "渋谷三丁目",
+     "display_name": "渋谷三丁目, 六本木通り, 渋谷二丁目, 渋谷, 渋谷区, 東京, 150-0002, 日本",
+     "address": {
+      "highway": "渋谷三丁目",
+      "road": "六本木通り",
+      "neighbourhood": "渋谷二丁目",
+      "quarter": "渋谷",
+      "city": "渋谷区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "150-0002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6584546",
+      "35.6585546",
+      "139.7075328",
+      "139.7076328"
+     ]
+    },
+    {
+     "place_id": 266173903,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2212624668,
+     "lat": "35.6581370",
+     "lon": "139.7074453",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "渋谷三丁目",
+     "display_name": "渋谷三丁目, 六本木通り, 渋谷三丁目, 渋谷, 渋谷区, 東京, 150-0002, 日本",
+     "address": {
+      "highway": "渋谷三丁目",
+      "road": "六本木通り",
+      "neighbourhood": "渋谷三丁目",
+      "quarter": "渋谷",
+      "city": "渋谷区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "150-0002",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6580870",
+      "35.6581870",
+      "139.7073953",
+      "139.7074953"
+     ]
+    }
+   ]
+  }
+ ]
+}

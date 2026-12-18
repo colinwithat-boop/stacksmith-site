@@ -1,0 +1,52 @@
+{
+ "id": "hareruya-osu",
+ "asked": [
+  {
+   "q": "愛知県名古屋市中区大須4-11-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E9%A0%884-11-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:09.981Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県名古屋市中区大須4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E9%A0%884%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:11.528Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266586869,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2154464399,
+     "lat": "35.1593114",
+     "lon": "136.9075316",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08007452582589453,
+     "addresstype": "neighbourhood",
+     "name": "大須四丁目",
+     "display_name": "大須四丁目, 富士見町, 中区, 名古屋市, 愛知県, 460-0015, 日本",
+     "address": {
+      "neighbourhood": "大須四丁目",
+      "quarter": "富士見町",
+      "suburb": "中区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "460-0015",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1493114",
+      "35.1693114",
+      "136.8975316",
+      "136.9175316"
+     ]
+    }
+   ]
+  }
+ ]
+}

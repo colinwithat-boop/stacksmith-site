@@ -1,0 +1,121 @@
+{
+ "id": "hareruya-sapporo",
+ "asked": [
+  {
+   "q": "北海道札幌市中央区南二条西2-11",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E4%BA%8C%E6%9D%A1%E8%A5%BF2-11&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:07:29.462Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 436205889,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 14495877969,
+     "lat": "43.0583955",
+     "lon": "141.3552875",
+     "category": "shop",
+     "type": "hearing_aids",
+     "place_rank": 30,
+     "importance": 0.00007353398947122939,
+     "addresstype": "shop",
+     "name": "時計台補聴器センター",
+     "display_name": "時計台補聴器センター, 1, 南2条西2, 狸小路, 中央区, 札幌市, 石狩振興局, 北海道, 北海道地方, 060-0062, 日本",
+     "address": {
+      "shop": "時計台補聴器センター",
+      "house_number": "1",
+      "administrative": "南2条西2",
+      "hamlet": "狸小路",
+      "suburb": "中央区",
+      "city": "札幌市",
+      "subprovince": "石狩振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "060-0062",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "43.0583455",
+      "43.0584455",
+      "141.3552375",
+      "141.3553375"
+     ]
+    },
+    {
+     "place_id": 436205890,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 14495877970,
+     "lat": "43.0583047",
+     "lon": "141.3553274",
+     "category": "amenity",
+     "type": "restaurant",
+     "place_rank": 30,
+     "importance": 0.00007353398947122939,
+     "addresstype": "amenity",
+     "name": "チロリン村",
+     "display_name": "チロリン村, 1, 南2条西2, 狸小路, 中央区, 札幌市, 石狩振興局, 北海道, 北海道地方, 060-0062, 日本",
+     "address": {
+      "amenity": "チロリン村",
+      "house_number": "1",
+      "administrative": "南2条西2",
+      "hamlet": "狸小路",
+      "suburb": "中央区",
+      "city": "札幌市",
+      "subprovince": "石狩振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "060-0062",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "43.0582547",
+      "43.0583547",
+      "141.3552774",
+      "141.3553774"
+     ]
+    },
+    {
+     "place_id": 436205981,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 197879605,
+     "lat": "43.0583779",
+     "lon": "141.3551901",
+     "category": "building",
+     "type": "office",
+     "place_rank": 30,
+     "importance": 0.00007353398947122939,
+     "addresstype": "building",
+     "name": "札幌NSビル",
+     "display_name": "札幌NSビル, 5, 南2条西2, 狸小路, 中央区, 札幌市, 石狩振興局, 北海道, 北海道地方, 060-0062, 日本",
+     "address": {
+      "building": "札幌NSビル",
+      "house_number": "5",
+      "administrative": "南2条西2",
+      "hamlet": "狸小路",
+      "suburb": "中央区",
+      "city": "札幌市",
+      "subprovince": "石狩振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "060-0062",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "43.0582619",
+      "43.0584912",
+      "141.3551074",
+      "141.3552709"
+     ]
+    }
+   ]
+  }
+ ]
+}
