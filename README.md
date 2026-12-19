@@ -283,3 +283,26 @@ morning).
   timezone-boundary-builder (ODbL), countries from IANA's zone.tab (public
   domain). Pure part `shops-data`, checked by `shops-data-check` on
   `scripts/fixtures/shops/` and on the curated file itself.
+
+### Reviewing suggested game stores
+
+The app sends only the public business fields to `POST /api/store-request`.
+This uses the existing feedback inbox secrets. The inbox must be private.
+An optional Resend notification links to the new issue. The app receives
+a receipt only after GitHub accepts it. Store submissions never go to the
+translation service.
+
+Verify the details and correct the JSON in the issue if needed. A new
+comment containing exactly `/approve-store` from the repository owner
+triggers the private repository's `approve-store.yml`. Close without that
+comment to decline. Approval validates the issue snapshot with
+`scripts/approve-store.mjs` and updates both the curated source and the
+current directory. The push triggers the existing Pages publication and
+the normal weekly rebuild keeps the store. Free-form hours stay readable
+without contributing to Open now. The app checks weekly or on a manual
+refresh. Test locally with `node --test scripts/store-request-check.mjs`
+and `node scripts/shops-data-check.mjs`. The tests use an in-memory inbox.
+
+Both submission and approval validate the country and time zone together.
+Regenerate `scripts/store-zones.mjs` using the app's `scripts/generate-store-zones.mjs`
+with IANA's `zone.tab` as the first argument and the output file as the second.

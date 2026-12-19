@@ -604,7 +604,7 @@ export const POS_SRC = /^nominatim:(node|way|relation)\/(\d+):(house|block|neigh
 
 const CURATED_KEYS = new Set([
   'id', 'name', 'name_en', 'kind', 'tcg', 'country', 'region', 'city', 'address', 'lat', 'lon', 'pos_src', 'tz', 'station',
-  'opening_hours', 'phone', 'website', 'x', 'instagram', 'wpn', 'formats', 'events_url', 'entrance', 'seats',
+  'opening_hours', 'hours_text', 'phone', 'website', 'x', 'instagram', 'wpn', 'formats', 'events_url', 'entrance', 'seats',
   'osm', 'checked', 'checked_by', 'source_url', 'note',
 ]);
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -632,6 +632,7 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
  *              else the zone of the OSM object it names
  *   station    "秋葉原" or ["秋葉原", "Akihabara"]
  *   opening_hours  OSM syntax that parseOpeningHours reads fully
+ *   hours_text     human-readable hours when they cannot be parsed for Open now
  *   phone; website, x, instagram, events_url: https links; a Hareruya
  *              store's events_url is required, its calendar on
  *              hareruyamtg.com, /ja/events/?shop=N with its own
@@ -698,6 +699,7 @@ export function validateCurated(json, ctx) {
     if (c.osm !== undefined && !(c.osm === 'none' || /^(node|way|relation)\/\d+$/.test(c.osm))) err('osm must be "node/123", "way/123", "relation/123" or "none"');
     if (c.tcg !== undefined && c.tcg !== 0 && c.tcg !== 1) err('tcg must be 0 or 1');
     let hours = null;
+    if (c.hours_text !== undefined && (typeof c.hours_text !== 'string' || c.opening_hours !== undefined)) err('hours_text must be text and cannot accompany opening_hours');
     if (typeof c.opening_hours === 'string') {
       hours = parseOpeningHours(c.opening_hours);
       if (!hours) err(`opening_hours "${c.opening_hours}" is not in the forms the build reads (see parseOpeningHours)`);
@@ -748,7 +750,7 @@ export function validateCurated(json, ctx) {
       address: c.address?.trim() || null,
       station,
       hours,
-      opening_hours: c.opening_hours?.trim() || null,
+      opening_hours: c.opening_hours?.trim() || c.hours_text?.trim() || null,
       phone: c.phone?.trim() || null,
       website: c.website ? httpsUrl(c.website) : null,
       x: c.x ? httpsUrl(c.x) : null,
