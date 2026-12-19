@@ -1,5 +1,5 @@
-{"v":1,"updated":"2026-12-17","credit":"Deck lists from MTGJSON (https://mtgjson.com). Copyright © 2018 – Present, Zach Halpern. MIT License.","credit_url":"https://mtgjson.com/license/","license":"MIT","sets":[
-["SLD","Secret Lair Drop","2019-12-02",807,"f55ada7f962d"],
+{"v":1,"updated":"2026-12-18","credit":"Deck lists from MTGJSON (https://mtgjson.com). Copyright © 2018 – Present, Zach Halpern. MIT License.","credit_url":"https://mtgjson.com/license/","license":"MIT","sets":[
+["SLD","Secret Lair Drop","2019-12-02",809,"3b18e99d1096"],
 ["TRC","Star Trek Commander","2026-11-13",8,"7e595fb0ebfa"],
 ["TRK","Star Trek","2026-11-13",5,"bc4c521fc8a8"],
 ["SLC","Secret Lair Countdown","2022-11-01",3,"f2cebc9d9990"],
@@ -298,6 +298,8 @@
 ["SLD/Marvel: Bound by Fate","SLD","Marvel: Bound by Fate","Secret Lair Drop","2026-12-17",[],"WUBR",6],
 ["SLD/Marvel: Bound by Fate Foil Edition","SLD","Marvel: Bound by Fate Foil Edition","Secret Lair Drop","2026-12-17",[],"WUBR",6],
 ["SLD/Marvel: Squirrel Girl","SLD","Marvel: Squirrel Girl","Secret Lair Drop","2026-12-17",[],"G",6],
+["SLD/Marvel: Squirrel Girl Foil Edition","SLD","Marvel: Squirrel Girl Foil Edition","Secret Lair Drop","2026-12-17",[],"G",6],
+["SLD/Marvel: The Will of Doom","SLD","Marvel: The Will of Doom","Secret Lair Drop","2026-12-17",[],"B",5],
 ["SLD/Marvel: The Will of Doom Foil Edition","SLD","Marvel: The Will of Doom Foil Edition","Secret Lair Drop","2026-12-17",[],"B",5],
 ["SLD/Star Trek: Assimilation","SLD","Star Trek: Assimilation","Secret Lair Drop","2026-12-16",[],"WUB",5],
 ["SLD/Star Trek: Assimilation Foil Edition","SLD","Star Trek: Assimilation Foil Edition","Secret Lair Drop","2026-12-16",[],"WUB",5],
@@ -3078,4 +3080,4 @@
 ["PTC/Shawn Hammer Regnier, Quarterfinalist","PTC","Shawn Hammer Regnier, Quarterfinalist","Pro Tour Deck","1996-05-01",[],"WU",60],
 ["CED/Collectors' Edition","CED","Collectors' Edition","Box Set","1993-12-10",[],"WUBRG",363],
 ["CEI/Intl. Collectors' Edition","CEI","Intl. Collectors' Edition","Box Set","1993-12-10",[],"WUBRG",363]
-],"h":"88dc93b674d1"}
+],"h":"56682e363a0e"}
