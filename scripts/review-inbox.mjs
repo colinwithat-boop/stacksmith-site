@@ -1,6 +1,6 @@
 // A review request can only create an issue in the private feedback inbox.
-// The app receives no repository details. No locations, identifiers, images
-// or collection contents are accepted, and no submitted URL is fetched.
+// The app receives no repository details. No visitor location, account,
+// images or collection contents are accepted. Submitted URLs are never fetched.
 function json(value, status) {
   return Response.json(value, {status, headers: {'Cache-Control': 'no-store'}});
 }

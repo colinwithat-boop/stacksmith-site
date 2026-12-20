@@ -847,7 +847,7 @@ export const STORE_CALENDARS = [
   { id: 'osm-w517511105', country: 'US', name: 'Mox Boarding House', address: '1371 North Alma School Road, Chandler, AZ 85224', url: 'https://www.moxboardinghouse.com/pages/chandler-events' },
   { id: 'osm-n13439168711', country: 'US', name: 'Meeples Games', address: '3727 California Avenue Southwest, Seattle, WA', url: 'https://meeplesgames.com/events/' },
   { id: 'osm-n5941203113', country: 'US', name: 'Atomic Empire', address: '3400 Westgate Drive, 14B, Durham, NC 27707', url: 'https://www.atomicempire.com/Store/Events' },
-  { id: 'osm-n6536207584', country: 'CA', name: '401 Games', address: '7700 Keele Street, 6B, Concord', url: 'https://store.401games.ca/collections/vaughan-events' },
+  { id: 'osm-n6536207584', country: 'CA', name: '401 Games', address: '7700 Keele Street, 6B, Concord, L4K 2A1', url: 'https://store.401games.ca/collections/vaughan-events' },
   { id: 'osm-w1222603813', country: 'GB', name: 'Patriot Games', address: '97 Mary Street, Sheffield, S1 4RT', url: 'https://www.patriotgames.uk/99/Event-Calendar/' },
   { id: 'osm-n7972556754', country: 'FR', name: 'Playin Paris BNF', address: '131 Avenue de France, Paris, 75013', url: 'https://www.play-in.com/fr/evenements/1/paris-bnf' },
   { id: 'osm-n10561855437', country: 'FR', name: 'Playin Paris Rivoli', address: '59 Rue de Rivoli, Paris, 75001', url: 'https://www.play-in.com/fr/evenements/3/paris-rivoli' },
