@@ -94,7 +94,8 @@ jobs:
           cp index.html privacy.html support.html feedback.html updates.html 404.html _site/
           cp -r packs sets delta sealed get _site/
           if [ -d precons ]; then cp -r precons _site/; fi
-          if [ -d shops ]; then cp -r shops _site/; fi
+          # Publish only the directory and active events from reviewed records.
+          node scripts/event-feed.mjs
       - name: Check the price file layout
         run: node scripts/price-changes-check.mjs
       # Only the morning run (or one started by hand with new_version) makes

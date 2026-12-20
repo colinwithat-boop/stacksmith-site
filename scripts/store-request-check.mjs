@@ -24,6 +24,22 @@ test('only public, bounded details enter review, even with pasted links and Mark
 test('only a fresh owner approval can release the exact record in the private issue',()=>{
   for(const patch of [{action:'edited'},{sender:{id:11}},{repository:{...event.repository,private:false}},{comment:{user:{id:7},body:'/approve-store'}},{comment:{user:owner,body:'/approve-store hi'}},{issue:{...event.issue,state:'closed'}},{issue:{...event.issue,pull_request:{}}},{issue:{...event.issue,body:'other feedback'}},{issue:{...event.issue,body:event.issue.body+event.issue.body}}]) assert.throws(()=>run({...event,...patch}));
 });
+test('the optional store calendar is reviewed and preserved in both directory sources',()=>{
+  const eventsUrl = 'https://example.com/calendar?area=east';
+  const approval = link => ({...event,issue:{...event.issue,body:reviewBody({...sample,eventsUrl:link})}});
+  const result = run(approval(eventsUrl));
+  const row = result.curated.shops.at(-1);
+  assert.equal(row.events_url,eventsUrl);
+  assert.equal(row.eventsUrl,undefined);
+  assert.equal(result.latest.shops.find(r=>r[COL.id]===row.id)[COL.events_url],eventsUrl);
+  assert.deepEqual(storeFields({...sample,eventsUrl:''}),sample);
+  for (const link of ['javascript:x','https://login:secret@example.com','http://example.com','https://example.com/\\a','https://example.com/'+'a'.repeat(300)]) {
+    assert.equal(storeFields({...sample,eventsUrl:link}),null);
+    assert.throws(()=>run(approval(link)));
+  }
+  // A new listing cannot claim a restricted calendar from a different store.
+  assert.throws(()=>run(approval('https://www.hareruyamtg.com/ja/events/?shop=8')));
+});
 test('approved directory rows survive a weekly rebuild and a replay does not duplicate them',()=>{
   const result=run();
   const row=result.curated.shops.at(-1);

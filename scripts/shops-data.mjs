@@ -1,4 +1,4 @@
-// Game stores for the Stacksmith app's Play tab ("Game stores"): the pure
+// Game stores for the Stacksmith app's Home tab ("Game stores"): the pure
 // part of scripts/build-shops.mjs, checked by scripts/shops-data-check.mjs.
 // Nothing here touches the network or the disk.
 //
@@ -836,6 +836,35 @@ export function mergeShops(osmRows, curatedRows) {
 
 // ------------------------------------------------------------------- file
 
+// Official store calendars checked against the branch addresses on 2026-12-20.
+// Keep the directory's OSM ids so favorites, notes and approved events stay
+// associated with the same place. Publish only the link. The build never
+// downloads a calendar and never imports a store's event listings.
+export const STORE_CALENDARS = [
+  { id: 'osm-n2138389827', country: 'US', name: 'Mox Boarding House', address: '5105 Leary Avenue Northwest, Seattle, 98107', url: 'https://www.moxboardinghouse.com/pages/seattle-events' },
+  { id: 'osm-n5235739217', country: 'US', name: 'Mox Boarding House', address: '13310 Bellevue-Redmond Road, Bellevue, WA 98005', url: 'https://www.moxboardinghouse.com/pages/bellevue-events' },
+  { id: 'osm-n9934647782', country: 'US', name: 'Mox Boarding House', address: '1938 West Burnside Street, Portland, OR 97209', url: 'https://www.moxboardinghouse.com/pages/portland-events' },
+  { id: 'osm-w517511105', country: 'US', name: 'Mox Boarding House', address: '1371 North Alma School Road, Chandler, AZ 85224', url: 'https://www.moxboardinghouse.com/pages/chandler-events' },
+  { id: 'osm-n13439168711', country: 'US', name: 'Meeples Games', address: '3727 California Avenue Southwest, Seattle, WA', url: 'https://meeplesgames.com/events/' },
+  { id: 'osm-n5941203113', country: 'US', name: 'Atomic Empire', address: '3400 Westgate Drive, 14B, Durham, NC 27707', url: 'https://www.atomicempire.com/Store/Events' },
+  { id: 'osm-n6536207584', country: 'CA', name: '401 Games', address: '7700 Keele Street, 6B, Concord', url: 'https://store.401games.ca/collections/vaughan-events' },
+  { id: 'osm-w1222603813', country: 'GB', name: 'Patriot Games', address: '97 Mary Street, Sheffield, S1 4RT', url: 'https://www.patriotgames.uk/99/Event-Calendar/' },
+  { id: 'osm-n7972556754', country: 'FR', name: 'Playin Paris BNF', address: '131 Avenue de France, Paris, 75013', url: 'https://www.play-in.com/fr/evenements/1/paris-bnf' },
+  { id: 'osm-n10561855437', country: 'FR', name: 'Playin Paris Rivoli', address: '59 Rue de Rivoli, Paris, 75001', url: 'https://www.play-in.com/fr/evenements/3/paris-rivoli' },
+  { id: 'osm-n4996785696', country: 'FR', name: 'Playin Annecy', address: '39 Rue Sommeiller, Annecy, 74000', url: 'https://www.play-in.com/fr/evenements/2/annecy' },
+  { id: 'osm-n10673476853', country: 'AU', name: 'Good Games', address: '21 Liege Street, WA 6107', url: 'https://events.goodgames.com.au/venue/good-games-cannington/' },
+  { id: 'osm-n6479663742', country: 'AU', name: 'Good Games', address: '3 Goddard Street, 4a, WA 6168', url: 'https://events.goodgames.com.au/venue/good-games-rockingham/' },
+];
+const calendarByStore = new Map(STORE_CALENDARS.map((entry) => [entry.id, entry]));
+
+/** Fail closed if a branch moves or changes hands. An approved calendar wins. */
+function withStoreCalendar(row) {
+  if (row.source !== 'osm' || row.events_url) return row;
+  const match = calendarByStore.get(row.id);
+  if (!match || match.name !== row.name || match.address !== row.address || match.country !== row.country) return row;
+  return { ...row, events_url: match.url };
+}
+
 /** A row object as the file's array, trailing nulls left off. */
 export function rowArray(row) {
   const a = FIELDS.map((f) => (row[f] === undefined ? null : row[f]));
@@ -858,7 +887,7 @@ export function shopsFile(rows, today, previous = null) {
     tz_credit: TZ_CREDIT,
     fields: FIELDS,
     formats: FORMATS,
-    shops: rows.map(rowArray),
+    shops: rows.map((row) => rowArray(withStoreCalendar(row))),
   };
   if (previous && previous.v === SHOPS_FORMAT && typeof previous.updated === 'string' && sameShops(previous, body)) body.updated = previous.updated;
   return body;

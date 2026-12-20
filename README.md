@@ -306,3 +306,28 @@ and `node scripts/shops-data-check.mjs`. The tests use an in-memory inbox.
 Both submission and approval validate the country and time zone together.
 Regenerate `scripts/store-zones.mjs` using the app's `scripts/generate-store-zones.mjs`
 with IANA's `zone.tab` as the first argument and the output file as the second.
+
+### Reviewing local store events
+
+Store suggestions can include an optional HTTPS `eventsUrl`. Approval keeps
+the link in `events_url` for both the current directory and its weekly rebuild.
+The service never reads the linked page.
+
+`POST /api/event-request` uses the same private inbox and notification settings.
+The app supplies a public `storeId`, `title`, local `date` (YYYY-MM-DD) and
+`time` (HH:mm). The optional fields are `format`, `fee` and an HTTPS `website`.
+The service looks up the venue and time zone in the deployed directory. A
+receipt means the request reached the inbox. Check the event with the venue,
+correct the fenced JSON if needed and comment exactly `/approve-event` as the
+private repository owner to publish it. Close without that comment to decline.
+The private repository needs `approve-event.yml` on its default branch and
+the same `SITE_PUSH_TOKEN` used by the store approval workflow.
+
+The approval job checks the current venue and date again, then writes the
+reviewed public fields to `shops/events.json`. Replaying an approval leaves the
+existing event intact. Both deployment workflows run `node scripts/event-feed.mjs`
+to stage the directory and the calendar, excluding past local days and events
+whose venues have left the directory. Remove a canceled event from the source
+file to withdraw it at the next publication. The initial feed has no listings.
+Run `node --test scripts/event-request-check.mjs scripts/store-request-check.mjs`
+for local checks using mock inboxes.

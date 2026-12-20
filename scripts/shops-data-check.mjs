@@ -29,6 +29,7 @@ import {
   OSM_CREDIT,
   POS_SRC,
   SHOPS_FORMAT,
+  STORE_CALENDARS,
   addressOf,
   countByCountry,
   httpsUrl,
@@ -394,6 +395,23 @@ check('merge: a named OSM object missing this week, or claimed twice, warns', ()
 });
 
 // ------------------------------------------------------------------- file
+check('calendars: use a verified branch only, retain its id and honor a reviewed link', () => {
+  assert.equal(new Set(STORE_CALENDARS.map((row) => row.id)).size, STORE_CALENDARS.length);
+  assert.deepEqual([...new Set(STORE_CALENDARS.map((row) => row.country))].sort(), ['AU', 'CA', 'FR', 'GB', 'US']);
+  for (const { url, ...identity } of STORE_CALENDARS) {
+    assert.equal(httpsUrl(url), url);
+    const row = Object.freeze({ ...identity, source: 'osm', events_url: null });
+    const published = (input) => shopsFile([input], '2026-12-20').shops[0];
+    assert.deepEqual(published(row), rowArray({ ...row, events_url: url }));
+    for (const key of ['id', 'name', 'address', 'country', 'source']) {
+      const changed = { ...row, [key]: 'changed' };
+      assert.deepEqual(published(changed), rowArray(changed), key);
+    }
+    const reviewed = { ...row, events_url: 'https://example.com/approved' };
+    assert.deepEqual(published(reviewed), rowArray(reviewed));
+  }
+});
+
 check('file: the shape, rows as arrays with trailing nulls left off', () => {
   const file = shopsFile(merged.rows, '2026-12-18');
   assert.equal(file.v, SHOPS_FORMAT);

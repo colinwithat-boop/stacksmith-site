@@ -8,11 +8,12 @@ import { FIELDS, COL, validateCurated, parseOpeningHours, rowArray, shopsText } 
 
 const normalize = s => (s ?? '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}]/gu, '');
 export function addReviewedStore(event, curated, latest, today) {
-  const { hours, ...fields } = reviewedStore(event);
+  const { hours, eventsUrl, ...fields } = reviewedStore(event);
   if (curated.v !== 1 || latest.v !== 1 || JSON.stringify(latest.fields) !== JSON.stringify(FIELDS) || !latest.shops.length) throw new Error('Unexpected directory schema');
   const identity = [fields.country, fields.name, fields.city, fields.address].map(normalize);
   const id = 'store-' + createHash('sha256').update(JSON.stringify(identity)).digest('hex').slice(0, 20);
   const entry = {id, ...fields, checked:today};
+  if (eventsUrl) entry.events_url = eventsUrl;
   if (hours) entry[parseOpeningHours(hours) ? 'opening_hours' : 'hours_text'] = hours;
   const result = validateCurated({v:1,shops:[entry]}, { zonesOf:()=>[] });
   if (result.errors.length) throw new Error('The record failed directory validation. Correct the issue and approve again.');
