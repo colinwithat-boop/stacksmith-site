@@ -1,0 +1,7 @@
+{
+  "name": "stacksmith-store-calendars",
+  "private": true,
+  "dependencies": {
+    "ical.js": "2.2.1"
+  }
+}

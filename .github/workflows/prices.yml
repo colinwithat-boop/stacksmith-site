@@ -94,7 +94,7 @@ jobs:
           cp index.html privacy.html support.html feedback.html updates.html 404.html _site/
           cp -r packs sets delta sealed get _site/
           if [ -d precons ]; then cp -r precons _site/; fi
-          # Publish only the directory and active events from reviewed records.
+          # Merge approved community events with verified venue schedules.
           node scripts/event-feed.mjs
       - name: Check the price file layout
         run: node scripts/price-changes-check.mjs

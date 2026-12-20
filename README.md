@@ -328,6 +328,24 @@ reviewed public fields to `shops/events.json`. Replaying an approval leaves the
 existing event intact. Both deployment workflows run `node scripts/event-feed.mjs`
 to stage the directory and the calendar, excluding past local days and events
 whose venues have left the directory. Remove a canceled event from the source
-file to withdraw it at the next publication. The initial feed has no listings.
+file to withdraw it at the next publication.
 Run `node --test scripts/event-request-check.mjs scripts/store-request-check.mjs`
 for local checks using mock inboxes.
+
+### Official store schedules
+
+The calendar workflow reads the public subscriptions linked by BIG MAGIC
+Akihabara, Ikebukuro and Nagoya at 06:37 and 14:37 Japan time. It checks the
+next 60 days for Magic events. A failed subscription keeps its previous
+schedule for up to five days. No submitted website is fetched. Namba has no
+public subscription in the directory, so its dated listings are checked
+manually against the official Magic store listing in `data/verified-events.json`.
+Do not infer a recurring series from individual listings.
+
+Both deploys merge these schedules with approved events. A reviewed record
+wins for the same venue, title, local date and start time. The private inbox
+and the source file for approvals are unchanged. To check the importer, run
+`npm ci --prefix scripts/calendar --ignore-scripts`, then
+`node --test scripts/calendar/import-check.mjs`. To update the subscriptions
+locally run `node scripts/calendar/import.mjs`, followed by
+`node scripts/event-feed.mjs` to preview the published calendar in `_site/shops`.

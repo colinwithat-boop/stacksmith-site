@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "checked": "2026-12-20",
+  "events": [
+    {
+      "storeId": "bigmagic-namba",
+      "title": "BM Holiday Draft",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "format": "Booster Draft",
+      "fee": "¥2,500",
+      "website": "https://www.mtg-jp.com/events/shop/0007399/?endDate=&fmt=&freeword=&p=0&startDate="
+    },
+    {
+      "storeId": "bigmagic-namba",
+      "title": "Casual Planeswalker Series",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "format": "Standard",
+      "fee": "¥500",
+      "website": "https://www.mtg-jp.com/events/shop/0007399/?endDate=&fmt=&freeword=&p=0&startDate="
+    },
+    {
+      "storeId": "bigmagic-namba",
+      "title": "Friday Night Magic Standard",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "format": "Standard",
+      "fee": "¥200",
+      "website": "https://www.mtg-jp.com/events/shop/0007399/?endDate=&fmt=&freeword=&p=0&startDate="
+    },
+    {
+      "storeId": "bigmagic-namba",
+      "title": "Friday Night Magic Pioneer",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "format": "Pioneer",
+      "fee": "¥200",
+      "website": "https://www.mtg-jp.com/events/shop/0007399/?endDate=&fmt=&freeword=&p=0&startDate="
+    },
+    {
+      "storeId": "bigmagic-namba",
+      "title": "BM Holiday Draft",
+      "date": "2026-12-27",
+      "time": "14:00",
+      "format": "Booster Draft",
+      "fee": "¥2,500",
+      "website": "https://www.mtg-jp.com/events/shop/0007399/?endDate=&fmt=&freeword=&p=0&startDate="
+    }
+  ]
+}
