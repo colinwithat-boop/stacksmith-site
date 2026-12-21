@@ -1,5 +1,5 @@
-{"v":1,"updated":"2026-12-18","credit":"Deck lists from MTGJSON (https://mtgjson.com). Copyright © 2018 – Present, Zach Halpern. MIT License.","credit_url":"https://mtgjson.com/license/","license":"MIT","sets":[
-["SLD","Secret Lair Drop","2019-12-02",809,"3b18e99d1096"],
+{"v":1,"updated":"2026-12-21","credit":"Deck lists from MTGJSON (https://mtgjson.com). Copyright © 2018 – Present, Zach Halpern. MIT License.","credit_url":"https://mtgjson.com/license/","license":"MIT","sets":[
+["SLD","Secret Lair Drop","2019-12-02",809,"733ea270586c"],
 ["TRC","Star Trek Commander","2026-11-13",8,"7e595fb0ebfa"],
 ["TRK","Star Trek","2026-11-13",5,"bc4c521fc8a8"],
 ["SLC","Secret Lair Countdown","2022-11-01",3,"f2cebc9d9990"],
@@ -86,7 +86,7 @@
 ["CC1","Commander Collection: Green","2020-12-04",2,"70972cef6db3"],
 ["CMR","Commander Legends","2020-11-20",2,"7750692395f4"],
 ["ZNC","Zendikar Rising Commander","2020-09-25",2,"cf2f7267b83e"],
-["ZNR","Zendikar Rising","2020-09-25",2,"fc6a355a4405"],
+["ZNR","Zendikar Rising","2020-09-25",2,"092d88ffd3c0"],
 ["JMP","Jumpstart","2020-07-17",121,"784a503fb0e6"],
 ["M21","Core Set 2021","2020-07-03",11,"64517629b826"],
 ["SS3","Signature Spellbook: Chandra","2020-06-26",1,"4b6bf8e22802"],
@@ -3080,4 +3080,4 @@
 ["PTC/Shawn Hammer Regnier, Quarterfinalist","PTC","Shawn Hammer Regnier, Quarterfinalist","Pro Tour Deck","1996-05-01",[],"WU",60],
 ["CED/Collectors' Edition","CED","Collectors' Edition","Box Set","1993-12-10",[],"WUBRG",363],
 ["CEI/Intl. Collectors' Edition","CEI","Intl. Collectors' Edition","Box Set","1993-12-10",[],"WUBRG",363]
-],"h":"56682e363a0e"}
+],"h":"a31afafe6c8b"}
