@@ -2,14 +2,6 @@
  "v": 1,
  "db": "cards-v13.db",
  "sets": {
-  "nac": {
-   "count": 4,
-   "bundleCount": 0,
-   "scryfallCount": 4,
-   "cards": "nac.json",
-   "sigs": "nac.bin",
-   "records": 4
-  },
   "nau": {
    "count": 24,
    "bundleCount": 0,
@@ -18,13 +10,13 @@
    "sigs": "nau.bin",
    "records": 24
   },
-  "pf27": {
-   "count": 1,
-   "bundleCount": 1,
-   "scryfallCount": 2,
-   "cards": "pf27.json",
-   "sigs": "pf27.bin",
-   "records": 1
+  "nac": {
+   "count": 4,
+   "bundleCount": 0,
+   "scryfallCount": 4,
+   "cards": "nac.json",
+   "sigs": "nac.bin",
+   "records": 4
   },
   "pw27": {
    "count": 4,
@@ -34,6 +26,14 @@
    "sigs": "pw27.bin",
    "records": 4
   },
+  "pf27": {
+   "count": 1,
+   "bundleCount": 1,
+   "scryfallCount": 2,
+   "cards": "pf27.json",
+   "sigs": "pf27.bin",
+   "records": 1
+  },
   "trc": {
    "count": 515,
    "bundleCount": 41,
@@ -41,6 +41,14 @@
    "cards": "trc.json",
    "sigs": "trc.bin",
    "records": 515
+  },
+  "trk": {
+   "count": 451,
+   "bundleCount": 135,
+   "scryfallCount": 587,
+   "cards": "trk.json",
+   "sigs": "trk.bin",
+   "records": 451
   },
   "ttrc": {
    "count": 14,
@@ -66,14 +74,6 @@
    "sigs": "ttrk.bin",
    "records": 26
   },
-  "trk": {
-   "count": 451,
-   "bundleCount": 135,
-   "scryfallCount": 587,
-   "cards": "trk.json",
-   "sigs": "trk.bin",
-   "records": 451
-  },
   "slz": {
    "count": 17,
    "bundleCount": 363,
@@ -90,20 +90,20 @@
    "sigs": "smsh.bin",
    "records": 1
   },
-  "pf26": {
-   "count": 2,
-   "bundleCount": 17,
-   "scryfallCount": 19,
-   "cards": "pf26.json",
-   "sigs": "pf26.bin",
-   "records": 2
-  },
   "pw26": {
    "count": 2,
    "bundleCount": 23,
    "scryfallCount": 25,
    "cards": "pw26.json",
    "sigs": "pw26.bin",
+   "records": 2
+  },
+  "pf26": {
+   "count": 2,
+   "bundleCount": 17,
+   "scryfallCount": 19,
+   "cards": "pf26.json",
+   "sigs": "pf26.bin",
    "records": 2
   },
   "stla": {
@@ -179,12 +179,12 @@
    "records": 2
   },
   "sld": {
-   "count": 97,
+   "count": 98,
    "bundleCount": 2843,
-   "scryfallCount": 2940,
+   "scryfallCount": 2941,
    "cards": "sld.json",
    "sigs": "sld.bin",
-   "records": 106
+   "records": 107
   },
   "hho": {
    "count": 2,
