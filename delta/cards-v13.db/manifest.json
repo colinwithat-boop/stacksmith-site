@@ -34,6 +34,22 @@
    "sigs": "pf27.bin",
    "records": 1
   },
+  "sds": {
+   "count": 29,
+   "bundleCount": 1,
+   "scryfallCount": 30,
+   "cards": "sds.json",
+   "sigs": "sds.bin",
+   "records": 29
+  },
+  "ttrc": {
+   "count": 14,
+   "bundleCount": 0,
+   "scryfallCount": 14,
+   "cards": "ttrc.json",
+   "sigs": "ttrc.bin",
+   "records": 14
+  },
   "trc": {
    "count": 515,
    "bundleCount": 41,
@@ -49,22 +65,6 @@
    "cards": "trk.json",
    "sigs": "trk.bin",
    "records": 451
-  },
-  "ttrc": {
-   "count": 14,
-   "bundleCount": 0,
-   "scryfallCount": 14,
-   "cards": "ttrc.json",
-   "sigs": "ttrc.bin",
-   "records": 14
-  },
-  "sds": {
-   "count": 29,
-   "bundleCount": 1,
-   "scryfallCount": 30,
-   "cards": "sds.json",
-   "sigs": "sds.bin",
-   "records": 29
   },
   "ttrk": {
    "count": 26,
@@ -90,20 +90,20 @@
    "sigs": "smsh.bin",
    "records": 1
   },
-  "pw26": {
-   "count": 2,
-   "bundleCount": 23,
-   "scryfallCount": 25,
-   "cards": "pw26.json",
-   "sigs": "pw26.bin",
-   "records": 2
-  },
   "pf26": {
    "count": 2,
    "bundleCount": 17,
    "scryfallCount": 19,
    "cards": "pf26.json",
    "sigs": "pf26.bin",
+   "records": 2
+  },
+  "pw26": {
+   "count": 2,
+   "bundleCount": 23,
+   "scryfallCount": 25,
+   "cards": "pw26.json",
+   "sigs": "pw26.bin",
    "records": 2
   },
   "stla": {
