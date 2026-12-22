@@ -19,6 +19,12 @@
 // reversible card's faces carry their own oracle ids: each gets the card's
 // row, as the app's per-card fetch stored them (oracleIdsOf).
 //
+// "tags" beside the rows (2026-12-22): the oracle ids Scryfall tags
+// mass-land-denial (landDenial) and extra-turn (extraTurns), which the app
+// reads for its Commander bracket estimate. Two searches a build. A search
+// that fails or comes back short leaves "tags" out, and the app keeps the
+// lists it has; apps from before never read it.
+//
 // Data by Scryfall (https://scryfall.com), under its terms: the file is a
 // cache for this app's users, credited in the app.
 import { createGunzip } from 'node:zlib';
@@ -79,8 +85,37 @@ if (rest.trim()) take(rest);
 const sorted = [...rows.values()].sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
 if (sorted.length < 20000) throw new Error(`only ${sorted.length} cards: not publishing a short file`);
 
+// One tag's cards by oracle id, every page read; outside `least` to `most` the answer is not believed.
+async function tagged(tag, least, most) {
+  const ids = new Set();
+  let next = `https://api.scryfall.com/cards/search?q=${encodeURIComponent('otag:' + tag)}&unique=cards`;
+  while (next) {
+    await new Promise((done) => setTimeout(done, 500));
+    const page = await fetch(next, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30_000) });
+    if (!page.ok) throw new Error(`${page.status} for otag:${tag}`);
+    const list = await page.json();
+    for (const c of list.data) {
+      const id = c.oracle_id ?? c.card_faces?.[0]?.oracle_id;
+      if (id) ids.add(id);
+    }
+    if (ids.size > most) break;
+    if (list.has_more && !list.next_page) throw new Error(`otag:${tag} has more and no next page`);
+    next = list.has_more ? list.next_page : null;
+  }
+  if (ids.size < least || ids.size > most) throw new Error(`${ids.size} cards for otag:${tag}`);
+  return [...ids].sort();
+}
+let tags = null;
+try {
+  // 117 and 59 cards on 2026-12-18.
+  tags = { landDenial: await tagged('mass-land-denial', 80, 400), extraTurns: await tagged('extra-turn', 40, 300) };
+  console.log(`tags: ${tags.landDenial.length} land denial, ${tags.extraTurns.length} extra turns`);
+} catch (e) {
+  console.log(`::warning::The bracket tags were left out: ${e.message}`);
+}
+
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 const built = new Date().toISOString();
-const body = `{"v":1,"date":"${date}","built":"${built}","formats":${JSON.stringify(FORMATS)},"count":${sorted.length},"rows":[\n${sorted.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`;
+const body = `{"v":1,"date":"${date}","built":"${built}","formats":${JSON.stringify(FORMATS)},"count":${sorted.length},${tags ? `"tags":${JSON.stringify(tags)},` : ''}"rows":[\n${sorted.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`;
 fs.writeFileSync(OUT, body);
 console.log(`${cards} cards read, ${sorted.length} oracle ids, ${(body.length / 1e6).toFixed(2)} MB -> ${OUT}`);
