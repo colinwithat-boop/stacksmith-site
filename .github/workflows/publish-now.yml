@@ -69,6 +69,19 @@ jobs:
             curl -fsSL "${SITE_URL}facts/latest.json" -o _site/facts/latest.json || rm -f _site/facts/latest.json
             echo "::warning::The facts build failed; the live file was republished."
           fi
+      # A copy of the European Central Bank's daily exchange rates, for phones
+      # that cannot reach the ECB itself: its certificate's root is only on
+      # Android 15 and later (the app's lib/prices/fx.ts asks for this file
+      # after the ECB fails). Unchanged, as the ECB publishes it; credited in
+      # the app. A failed download keeps the live copy.
+      - name: Copy the European Central Bank's exchange rates
+        run: |
+          mkdir -p _site/fx
+          f=_site/fx/eurofxref-daily.xml
+          if ! curl -fsSL --retry 3 --max-time 60 https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml -o "$f" || ! grep -q "currency='USD' rate='" "$f"; then
+            curl -fsSL "${SITE_URL}fx/eurofxref-daily.xml" -o "$f" || rm -f "$f"
+            echo "::warning::The exchange rates could not be copied; the live file was republished."
+          fi
       # What the app's Home tab shows under "Coming up": the next sets with
       # their names in the app's languages, and the Secret Lair drops
       # (scripts/build-home.mjs). Optional, as the facts: the app falls back

@@ -47,6 +47,9 @@ morning).
 - `packs/`: the card-language packs (names and rules text per language).
 - `sets/names.json`: localized set names for the app's Home tab, refreshed
   every Monday by `.github/workflows/set-names.yml` from Wizards' product pages.
+- `fx/`: `eurofxref-daily.xml`, the European Central Bank's daily exchange
+  rates, unchanged. The app asks for it only when it cannot reach the ECB
+  itself (its certificate's root is only on Android 15 and later).
 - `home/`: `latest.json`, what the app's Home tab shows under "Coming up":
   the next set releases (with the names above) and the Secret Lair drops
   from a few weeks back to the newest announced, by sale day and drop, each
