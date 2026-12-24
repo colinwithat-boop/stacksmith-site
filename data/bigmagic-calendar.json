@@ -2,7 +2,7 @@
   "v": 1,
   "stores": {
     "bigmagic-akihabara": {
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "events": [
         {
           "storeId": "bigmagic-akihabara",
@@ -293,17 +293,8 @@
       ]
     },
     "bigmagic-nagoya": {
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "events": [
-        {
-          "storeId": "bigmagic-nagoya",
-          "title": "コマンダー対戦会",
-          "date": "2026-12-23",
-          "time": "18:30",
-          "format": "Commander",
-          "fee": "¥0",
-          "website": "https://mtg.bigweb.co.jp/shop/nagoya#bmnagoya-sch"
-        },
         {
           "storeId": "bigmagic-nagoya",
           "title": "スタンダード・ショーダウン",
