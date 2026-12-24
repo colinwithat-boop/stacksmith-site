@@ -1,0 +1,82 @@
+{
+ "id": "wishboard-nishiwaseda",
+ "asked": [
+  {
+   "q": "東京都新宿区西早稲田3-15-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%97%A9%E7%A8%B2%E7%94%B03-15-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:35.720Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都新宿区西早稲田3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%97%A9%E7%A8%B2%E7%94%B03%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:37.368Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265906665,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 17144189,
+     "lat": "35.7120738",
+     "lon": "139.7143672",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "西早稲田三丁目",
+     "display_name": "西早稲田三丁目, 西早稲田, 新宿区, 東京, 169-0051, 日本",
+     "address": {
+      "neighbourhood": "西早稲田三丁目",
+      "quarter": "西早稲田",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "169-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7093794",
+      "35.7148010",
+      "139.7099526",
+      "139.7172916"
+     ]
+    },
+    {
+     "place_id": 265870519,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 11436157167,
+     "lat": "35.7125450",
+     "lon": "139.7133190",
+     "category": "amenity",
+     "type": "bicycle_rental",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "amenity",
+     "name": "西早稲田3丁目",
+     "display_name": "西早稲田3丁目, 新目白通り, 西早稲田三丁目, 西早稲田, 新宿区, 東京, 169-0051, 日本",
+     "address": {
+      "amenity": "西早稲田3丁目",
+      "road": "新目白通り",
+      "neighbourhood": "西早稲田三丁目",
+      "quarter": "西早稲田",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "169-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7124950",
+      "35.7125950",
+      "139.7132690",
+      "139.7133690"
+     ]
+    }
+   ]
+  }
+ ]
+}

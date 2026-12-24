@@ -1,0 +1,84 @@
+{
+ "id": "tom-sakai",
+ "asked": [
+  {
+   "q": "大阪府堺市堺区戎之町東3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A0%BA%E5%B8%82%E5%A0%BA%E5%8C%BA%E6%88%8E%E4%B9%8B%E7%94%BA%E6%9D%B13&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:01.799Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府堺市堺区戎之町東",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A0%BA%E5%B8%82%E5%A0%BA%E5%8C%BA%E6%88%8E%E4%B9%8B%E7%94%BA%E6%9D%B1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:03.969Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267623608,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 343977061,
+     "lat": "34.5777272",
+     "lon": "135.4759341",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006485313191419879,
+     "addresstype": "highway",
+     "name": "市之町東",
+     "display_name": "市之町東, 熊野町東三丁, 堺区, 堺市, 大阪府, 590-0078, 日本",
+     "address": {
+      "highway": "市之町東",
+      "neighbourhood": "熊野町東三丁",
+      "suburb": "堺区",
+      "city": "堺市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "590-0078",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.5776772",
+      "34.5777772",
+      "135.4758841",
+      "135.4759841"
+     ]
+    },
+    {
+     "place_id": 267557057,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 728320484,
+     "lat": "34.5750170",
+     "lon": "135.4734191",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006485313191419879,
+     "addresstype": "highway",
+     "name": "宿院町東",
+     "display_name": "宿院町東, 熊野町東三丁, 堺区, 堺市, 大阪府, 590-0078, 日本",
+     "address": {
+      "highway": "宿院町東",
+      "neighbourhood": "熊野町東三丁",
+      "suburb": "堺区",
+      "city": "堺市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "590-0078",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.5749670",
+      "34.5750670",
+      "135.4733691",
+      "135.4734691"
+     ]
+    }
+   ]
+  }
+ ]
+}

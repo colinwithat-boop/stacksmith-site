@@ -1,0 +1,83 @@
+{
+ "id": "hobbystation-tokorozawa",
+ "asked": [
+  {
+   "q": "埼玉県所沢市日吉町8-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E6%97%A5%E5%90%89%E7%94%BA8-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:14.278Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県所沢市日吉町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E6%97%A5%E5%90%89%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:16.435Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265995306,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3048360217,
+     "lat": "35.7877548",
+     "lon": "139.4708832",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13339413977264056,
+     "addresstype": "quarter",
+     "name": "日吉町",
+     "display_name": "日吉町, 所沢市, 埼玉県, 359-1123, 日本",
+     "address": {
+      "quarter": "日吉町",
+      "city": "所沢市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "359-1123",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7777548",
+      "35.7977548",
+      "139.4608832",
+      "139.4808832"
+     ]
+    },
+    {
+     "place_id": 266030508,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 4285931739,
+     "lat": "35.7892851",
+     "lon": "139.4707759",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.0000608064393071949,
+     "addresstype": "highway",
+     "name": "日吉町",
+     "display_name": "日吉町, 久米所沢線, くすのき台一丁目, 日吉町, 所沢市, 埼玉県, 359-1116, 日本",
+     "address": {
+      "highway": "日吉町",
+      "road": "久米所沢線",
+      "neighbourhood": "くすのき台一丁目",
+      "quarter": "日吉町",
+      "city": "所沢市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "359-1116",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7892351",
+      "35.7893351",
+      "139.4707259",
+      "139.4708259"
+     ]
+    }
+   ]
+  }
+ ]
+}

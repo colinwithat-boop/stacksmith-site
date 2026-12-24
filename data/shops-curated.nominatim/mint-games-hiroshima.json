@@ -1,0 +1,52 @@
+{
+ "id": "mint-games-hiroshima",
+ "asked": [
+  {
+   "q": "広島県広島市中区新天地5-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%96%B0%E5%A4%A9%E5%9C%B05-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:43.075Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "広島県広島市中区新天地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%96%B0%E5%A4%A9%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:45.164Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 276971702,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1003637868,
+     "lat": "34.3942162",
+     "lon": "132.4621961",
+     "category": "highway",
+     "type": "secondary",
+     "place_rank": 26,
+     "importance": 0.05340596856641486,
+     "addresstype": "secondary",
+     "name": "広島海田線",
+     "display_name": "広島海田線, 立町, 中区, 広島市, 広島県, 730-0032, 日本",
+     "address": {
+      "road": "広島海田線",
+      "neighbourhood": "立町",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0032",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3941602",
+      "34.3942736",
+      "132.4619669",
+      "132.4624256"
+     ]
+    }
+   ]
+  }
+ ]
+}

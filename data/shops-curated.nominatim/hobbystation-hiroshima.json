@@ -1,0 +1,119 @@
+{
+ "id": "hobbystation-hiroshima",
+ "asked": [
+  {
+   "q": "広島県広島市中区大手町1-5-16",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA1-5-16&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:30.272Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "広島県広島市中区大手町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:17.735Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268107902,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 1506282,
+     "lat": "34.3954661",
+     "lon": "132.4535245",
+     "category": "historic",
+     "type": "building",
+     "place_rank": 30,
+     "importance": 0.48621254983658774,
+     "addresstype": "historic",
+     "name": "原爆ドーム",
+     "display_name": "原爆ドーム, 10, 大手町一丁目, 中区, 広島市, 広島県, 730-0051, 日本",
+     "address": {
+      "historic": "原爆ドーム",
+      "house_number": "10",
+      "neighbourhood": "大手町一丁目",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3952541",
+      "34.3956886",
+      "132.4533832",
+      "132.4537767"
+     ]
+    },
+    {
+     "place_id": 268164969,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 28185612,
+     "lat": "34.3958653",
+     "lon": "132.4552312",
+     "category": "railway",
+     "type": "tram",
+     "place_rank": 30,
+     "importance": 0.4146534380899186,
+     "addresstype": "railway",
+     "name": "広島電鉄本線",
+     "display_name": "広島電鉄本線, 国道183号, 紙屋町二丁目, 中区, 広島市, 広島県, 730-0031, 日本",
+     "address": {
+      "railway": "広島電鉄本線",
+      "road": "国道183号",
+      "neighbourhood": "紙屋町二丁目",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0031",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3953874",
+      "34.3963510",
+      "132.4531642",
+      "132.4572999"
+     ]
+    },
+    {
+     "place_id": 267113277,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1495602873,
+     "lat": "34.3988456",
+     "lon": "132.4552492",
+     "category": "leisure",
+     "type": "sports_centre",
+     "place_rank": 30,
+     "importance": 0.3984771165675444,
+     "addresstype": "leisure",
+     "name": "広島県立総合体育館",
+     "display_name": "広島県立総合体育館, ピースプロムナード, 大手町一丁目, 中区, 広島市, 広島県, 730-0051, 日本",
+     "address": {
+      "leisure": "広島県立総合体育館",
+      "road": "ピースプロムナード",
+      "neighbourhood": "大手町一丁目",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3975199",
+      "34.4001780",
+      "132.4542388",
+      "132.4565054"
+     ]
+    }
+   ]
+  }
+ ]
+}

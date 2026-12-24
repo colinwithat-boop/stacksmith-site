@@ -1,0 +1,50 @@
+{
+ "id": "cardbox-takatsuki",
+ "asked": [
+  {
+   "q": "大阪府高槻市北園町19-12",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E9%AB%98%E6%A7%BB%E5%B8%82%E5%8C%97%E5%9C%92%E7%94%BA19-12&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:02.387Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府高槻市北園町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E9%AB%98%E6%A7%BB%E5%B8%82%E5%8C%97%E5%9C%92%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:04.444Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266261193,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8118404204,
+     "lat": "34.8514544",
+     "lon": "135.6226641",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006052414740213,
+     "addresstype": "neighbourhood",
+     "name": "北園町",
+     "display_name": "北園町, 高槻市, 大阪府, 569-0802, 日本",
+     "address": {
+      "neighbourhood": "北園町",
+      "city": "高槻市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "569-0802",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.8414544",
+      "34.8614544",
+      "135.6126641",
+      "135.6326641"
+     ]
+    }
+   ]
+  }
+ ]
+}

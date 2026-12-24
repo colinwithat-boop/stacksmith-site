@@ -1,0 +1,118 @@
+{
+ "id": "cardbox-tamashima",
+ "asked": [
+  {
+   "q": "岡山県倉敷市新倉敷駅前4-28",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%80%89%E6%95%B7%E5%B8%82%E6%96%B0%E5%80%89%E6%95%B7%E9%A7%85%E5%89%8D4-28&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:46.189Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "岡山県倉敷市新倉敷駅前",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%80%89%E6%95%B7%E5%B8%82%E6%96%B0%E5%80%89%E6%95%B7%E9%A7%85%E5%89%8D&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:48.388Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266884250,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 592700868,
+     "lat": "34.5640208",
+     "lon": "133.6783949",
+     "category": "building",
+     "type": "commercial",
+     "place_rank": 30,
+     "importance": 0.00006176012817573842,
+     "addresstype": "building",
+     "name": "新倉敷駅前再開発ビル",
+     "display_name": "新倉敷駅前再開発ビル, 新倉敷駅前一丁目, 玉島爪崎, 倉敷市, 岡山県, 710-0253, 日本",
+     "address": {
+      "building": "新倉敷駅前再開発ビル",
+      "neighbourhood": "新倉敷駅前一丁目",
+      "quarter": "玉島爪崎",
+      "city": "倉敷市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "710-0253",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.5638521",
+      "34.5641871",
+      "133.6781826",
+      "133.6785908"
+     ]
+    },
+    {
+     "place_id": 266790340,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 592700872,
+     "lat": "34.5628514",
+     "lon": "133.6792347",
+     "category": "building",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00006176012817573842,
+     "addresstype": "building",
+     "name": "鴎州塾新倉敷駅前校",
+     "display_name": "鴎州塾新倉敷駅前校, 産業通り, 新倉敷駅前五丁目, 玉島八島, 倉敷市, 岡山県, 710-0253, 日本",
+     "address": {
+      "building": "鴎州塾新倉敷駅前校",
+      "road": "産業通り",
+      "neighbourhood": "新倉敷駅前五丁目",
+      "quarter": "玉島八島",
+      "city": "倉敷市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "710-0253",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.5627816",
+      "34.5629212",
+      "133.6791518",
+      "133.6793175"
+     ]
+    },
+    {
+     "place_id": 266790162,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 599190658,
+     "lat": "34.5654076",
+     "lon": "133.6798138",
+     "category": "amenity",
+     "type": "police",
+     "place_rank": 30,
+     "importance": 0.00006176012817573842,
+     "addresstype": "amenity",
+     "name": "玉島警察署新倉敷駅前交番",
+     "display_name": "玉島警察署新倉敷駅前交番, 産業通り, 新倉敷駅前五丁目, 玉島八島, 倉敷市, 岡山県, 710-0253, 日本",
+     "address": {
+      "amenity": "玉島警察署新倉敷駅前交番",
+      "road": "産業通り",
+      "neighbourhood": "新倉敷駅前五丁目",
+      "quarter": "玉島八島",
+      "city": "倉敷市",
+      "province": "岡山県",
+      "ISO3166-2-lvl4": "JP-33",
+      "postcode": "710-0253",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.5653460",
+      "34.5654691",
+      "133.6797370",
+      "133.6798904"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "mint-jac-hiratsuka",
+ "asked": [
+  {
+   "q": "神奈川県平塚市八重咲町19-23",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B9%B3%E5%A1%9A%E5%B8%82%E5%85%AB%E9%87%8D%E5%92%B2%E7%94%BA19-23&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:22.354Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県平塚市八重咲町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B9%B3%E5%A1%9A%E5%B8%82%E5%85%AB%E9%87%8D%E5%92%B2%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:24.220Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264474386,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8670905962,
+     "lat": "35.3261430",
+     "lon": "139.3491320",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08005992599374377,
+     "addresstype": "neighbourhood",
+     "name": "八重咲町",
+     "display_name": "八重咲町, 平塚市, 神奈川県, 254-0811, 日本",
+     "address": {
+      "neighbourhood": "八重咲町",
+      "city": "平塚市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "254-0811",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.3161430",
+      "35.3361430",
+      "139.3391320",
+      "139.3591320"
+     ]
+    },
+    {
+     "place_id": 264594306,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3950972264,
+     "lat": "35.3253662",
+     "lon": "139.3476024",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00005992599374375551,
+     "addresstype": "highway",
+     "name": "八重咲町",
+     "display_name": "八重咲町, 弦斎通り, 八重咲町, 平塚市, 神奈川県, 254-0811, 日本",
+     "address": {
+      "highway": "八重咲町",
+      "road": "弦斎通り",
+      "neighbourhood": "八重咲町",
+      "city": "平塚市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "254-0811",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.3253162",
+      "35.3254162",
+      "139.3475524",
+      "139.3476524"
+     ]
+    }
+   ]
+  }
+ ]
+}

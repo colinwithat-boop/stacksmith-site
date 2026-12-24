@@ -1,0 +1,19 @@
+{
+ "id": "kidoriya-sakaihigashi",
+ "asked": [
+  {
+   "q": "大阪府堺市堺区三国ヶ丘御幸通18-7",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A0%BA%E5%B8%82%E5%A0%BA%E5%8C%BA%E4%B8%89%E5%9B%BD%E3%83%B6%E4%B8%98%E5%BE%A1%E5%B9%B8%E9%80%9A18-7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:05.806Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府堺市堺区三国ヶ丘御幸通",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A0%BA%E5%B8%82%E5%A0%BA%E5%8C%BA%E4%B8%89%E5%9B%BD%E3%83%B6%E4%B8%98%E5%BE%A1%E5%B9%B8%E9%80%9A&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:07.635Z",
+   "status": 200,
+   "results": []
+  }
+ ]
+}

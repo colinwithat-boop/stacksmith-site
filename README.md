@@ -284,7 +284,9 @@ morning).
   `nominatim:<osm type>/<id>:<house|block|neighbourhood>`, not published;
   never from the Google maps the stores' pages embed); time zones from
   timezone-boundary-builder (ODbL), countries from IANA's zone.tab (public
-  domain). Pure part `shops-data`, checked by `shops-data-check` on
+  domain). Japan lists only curated stores, checked by hand for Magic (the
+  owner, 2026-12-24; CHECKED_COUNTRIES); `mtg_stock` says "new" (sealed only)
+  or "all" (singles too) when the store does. Pure part `shops-data`, checked by `shops-data-check` on
   `scripts/fixtures/shops/` and on the curated file itself.
 
 ### Reviewing suggested game stores

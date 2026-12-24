@@ -1,0 +1,50 @@
+{
+ "id": "library-fukushima",
+ "asked": [
+  {
+   "q": "福島県福島市五老内町6-14",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B3%B6%E5%B8%82%E4%BA%94%E8%80%81%E5%86%85%E7%94%BA6-14&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:00.574Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "福島県福島市五老内町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B3%B6%E5%B8%82%E4%BA%94%E8%80%81%E5%86%85%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:02.128Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263778795,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8042230557,
+     "lat": "37.7602614",
+     "lon": "140.4747695",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08005000152590216,
+     "addresstype": "neighbourhood",
+     "name": "五老内町",
+     "display_name": "五老内町, 福島市, 福島県, 960-8131, 日本",
+     "address": {
+      "neighbourhood": "五老内町",
+      "city": "福島市",
+      "province": "福島県",
+      "ISO3166-2-lvl4": "JP-07",
+      "postcode": "960-8131",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "37.7502614",
+      "37.7702614",
+      "140.4647695",
+      "140.4847695"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -24,6 +24,7 @@ import { CACHE_DIR, placedByStreet, precisionOf, refusal } from './geocode-curat
 import {
   COL,
   FIELDS,
+  isListed,
   HARERUYA_CLOSED,
   HARERUYA_SHOPS,
   OSM_CREDIT,
@@ -392,6 +393,14 @@ check('merge: a named OSM object missing this week, or claimed twice, warns', ()
   ]);
   assert.match(r.warnings.join('\n'), /node\/999 is not among/);
   assert.match(r.warnings.join('\n'), /matched by another curated row/);
+});
+
+check('Japan lists only stores checked by hand; what Magic they sell is packs only or everything', () => {
+  assert.deepEqual([{ source: 'osm', country: 'JP' }, { source: 'curated', country: 'JP' }, { source: 'osm', country: 'US' }].map(isListed), [false, true, true]);
+  const one = (mtg_stock) => validateCurated({ v: 1, shops: [{ id: 'a', name: 'A', country: 'JP', tz: 'Asia/Tokyo', checked: '2026-12-24', ...(mtg_stock ? { mtg_stock } : {}) }] }, { tzOf: () => null, countryOf: () => null, zonesOf: () => [], stations: [] });
+  assert.deepEqual(['new', 'all', undefined].map((s) => one(s).rows[0].mtg_stock), ['new', 'all', null]);
+  assert.match(one('some').errors.join(), /mtg_stock/);
+  assert.equal(shopsFile(one('new').rows, '2026-12-24').shops[0][COL.mtg_stock], 'new');
 });
 
 // ------------------------------------------------------------------- file

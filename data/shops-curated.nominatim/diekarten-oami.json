@@ -1,0 +1,115 @@
+{
+ "id": "diekarten-oami",
+ "asked": [
+  {
+   "q": "千葉県大網白里市駒込440-8",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%E5%B8%82%E9%A7%92%E8%BE%BC440-8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:11.787Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "千葉県大網白里市駒込",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8D%83%E8%91%89%E7%9C%8C%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%E5%B8%82%E9%A7%92%E8%BE%BC&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:13.171Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263942324,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8663219652,
+     "lat": "35.5158860",
+     "lon": "140.3128360",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13338643396658273,
+     "addresstype": "quarter",
+     "name": "駒込",
+     "display_name": "駒込, 大網白里市, 千葉県, 299-3236, 日本",
+     "address": {
+      "quarter": "駒込",
+      "city": "大網白里市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "299-3236",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5058860",
+      "35.5258860",
+      "140.3028360",
+      "140.3228360"
+     ]
+    },
+    {
+     "place_id": 261030572,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9892791822,
+     "lat": "35.5201634",
+     "lon": "140.3116375",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.0000531006332493632,
+     "addresstype": "highway",
+     "name": "駒込",
+     "display_name": "駒込, 首都圏中央連絡自動車道;東京湾横断・木更津東金道路, 大竹, 大網白里市, 千葉県, 299-3234, 日本",
+     "address": {
+      "highway": "駒込",
+      "road": "首都圏中央連絡自動車道;東京湾横断・木更津東金道路",
+      "quarter": "大竹",
+      "city": "大網白里市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "299-3234",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5201134",
+      "35.5202134",
+      "140.3115875",
+      "140.3116875"
+     ]
+    },
+    {
+     "place_id": 263925457,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 447822671,
+     "lat": "35.5198946",
+     "lon": "140.3121304",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.0000531006332493632,
+     "addresstype": "highway",
+     "name": "駒込",
+     "display_name": "駒込, 大網街道, みやこ野一丁目, 駒込, 大網白里市, 千葉県, 299-3238, 日本",
+     "address": {
+      "highway": "駒込",
+      "road": "大網街道",
+      "neighbourhood": "みやこ野一丁目",
+      "quarter": "駒込",
+      "city": "大網白里市",
+      "province": "千葉県",
+      "ISO3166-2-lvl4": "JP-12",
+      "postcode": "299-3238",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5198446",
+      "35.5199446",
+      "140.3120804",
+      "140.3121804"
+     ]
+    }
+   ]
+  }
+ ]
+}

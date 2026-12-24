@@ -1,0 +1,85 @@
+{
+ "id": "hokkokushorin-tatsunokuchi",
+ "asked": [
+  {
+   "q": "石川県能美市辰口町辰口520-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E8%83%BD%E7%BE%8E%E5%B8%82%E8%BE%B0%E5%8F%A3%E7%94%BA%E8%BE%B0%E5%8F%A3520-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:47.174Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "石川県能美市辰口町辰口",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E8%83%BD%E7%BE%8E%E5%B8%82%E8%BE%B0%E5%8F%A3%E7%94%BA%E8%BE%B0%E5%8F%A3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:48.759Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262970699,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5279865204,
+     "lat": "36.4431101",
+     "lon": "136.5489925",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.000053184557869795035,
+     "addresstype": "highway",
+     "name": "辰口",
+     "display_name": "辰口, 金沢小松線, 来丸町, 辰口町, 能美市, 石川県, 923-1297, 日本",
+     "address": {
+      "highway": "辰口",
+      "road": "金沢小松線",
+      "neighbourhood": "来丸町",
+      "quarter": "辰口町",
+      "city": "能美市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "923-1297",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.4430601",
+      "36.4431601",
+      "136.5489425",
+      "136.5490425"
+     ]
+    },
+    {
+     "place_id": 262193264,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2118067332,
+     "lat": "36.4431452",
+     "lon": "136.5488565",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.000053184557869795035,
+     "addresstype": "highway",
+     "name": "辰口",
+     "display_name": "辰口, 辰口町, 能美市, 石川県, 923-1245, 日本",
+     "address": {
+      "highway": "辰口",
+      "neighbourhood": "辰口町",
+      "quarter": "辰口町",
+      "city": "能美市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "923-1245",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.4430952",
+      "36.4431952",
+      "136.5488065",
+      "136.5489065"
+     ]
+    }
+   ]
+  }
+ ]
+}

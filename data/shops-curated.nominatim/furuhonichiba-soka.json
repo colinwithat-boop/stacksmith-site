@@ -1,0 +1,51 @@
+{
+ "id": "furuhonichiba-soka",
+ "asked": [
+  {
+   "q": "埼玉県草加市栄町3丁目9-41",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%8D%89%E5%8A%A0%E5%B8%82%E6%A0%84%E7%94%BA3%E4%B8%81%E7%9B%AE9-41&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:32.893Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県草加市栄町3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%8D%89%E5%8A%A0%E5%B8%82%E6%A0%84%E7%94%BA3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:34.531Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265693229,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7928309027,
+     "lat": "35.8462347",
+     "lon": "139.8020607",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.0800640123598077,
+     "addresstype": "neighbourhood",
+     "name": "栄町三丁目",
+     "display_name": "栄町三丁目, 学園町, 草加市, 埼玉県, 340-0011, 日本",
+     "address": {
+      "neighbourhood": "栄町三丁目",
+      "quarter": "学園町",
+      "city": "草加市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "340-0011",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8362347",
+      "35.8562347",
+      "139.7920607",
+      "139.8120607"
+     ]
+    }
+   ]
+  }
+ ]
+}

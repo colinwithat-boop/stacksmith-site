@@ -1,0 +1,106 @@
+{
+ "id": "hobbystation-minamikoshigaya",
+ "asked": [
+  {
+   "q": "埼玉県越谷市南越谷1-15-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%B6%8A%E8%B0%B7%E5%B8%82%E5%8D%97%E8%B6%8A%E8%B0%B71-15-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:28.292Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266163354,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 438348243,
+     "lat": "35.8750183",
+     "lon": "139.7931686",
+     "category": "building",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00005947737849999264,
+     "addresstype": "building",
+     "name": "ラクーン",
+     "display_name": "ラクーン, 1, 越谷市, 埼玉県, 343-0845, 日本",
+     "address": {
+      "building": "ラクーン",
+      "house_number": "1",
+      "administrative": "越谷市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "343-0845",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8745820",
+      "35.8754307",
+      "139.7929117",
+      "139.7934777"
+     ]
+    },
+    {
+     "place_id": 266156972,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5899710153,
+     "lat": "35.8751569",
+     "lon": "139.7931330",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00005947737849999264,
+     "addresstype": "shop",
+     "name": "アニメイト",
+     "display_name": "アニメイト, 1, 越谷市, 埼玉県, 343-0845, 日本",
+     "address": {
+      "shop": "アニメイト",
+      "house_number": "1",
+      "administrative": "越谷市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "343-0845",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8751069",
+      "35.8752069",
+      "139.7930830",
+      "139.7931830"
+     ]
+    },
+    {
+     "place_id": 266195657,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9931862468,
+     "lat": "35.8750559",
+     "lon": "139.7931763",
+     "category": "healthcare",
+     "type": "vaccination_centre",
+     "place_rank": 30,
+     "importance": 0.00005947737849999264,
+     "addresstype": "healthcare",
+     "name": "東部ワクチン接種センター",
+     "display_name": "東部ワクチン接種センター, 1, 越谷市, 埼玉県, 343-0845, 日本",
+     "address": {
+      "healthcare": "東部ワクチン接種センター",
+      "house_number": "1",
+      "administrative": "越谷市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "343-0845",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8750059",
+      "35.8751059",
+      "139.7931263",
+      "139.7932263"
+     ]
+    }
+   ]
+  }
+ ]
+}

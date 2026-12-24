@@ -1,0 +1,116 @@
+{
+ "id": "spookydragon-oita",
+ "asked": [
+  {
+   "q": "大分県大分市碩田町3-1-35",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E5%A4%A7%E5%88%86%E5%B8%82%E7%A2%A9%E7%94%B0%E7%94%BA3-1-35&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:30.148Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大分県大分市碩田町3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E5%A4%A7%E5%88%86%E5%B8%82%E7%A2%A9%E7%94%B0%E7%94%BA3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:31.639Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 270023346,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9130667562,
+     "lat": "33.2474390",
+     "lon": "131.6139310",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006300068665595,
+     "addresstype": "neighbourhood",
+     "name": "碩田町三丁目",
+     "display_name": "碩田町三丁目, 泉町, 大分市, 大分県, 870-8504, 日本",
+     "address": {
+      "neighbourhood": "碩田町三丁目",
+      "quarter": "泉町",
+      "city": "大分市",
+      "province": "大分県",
+      "ISO3166-2-lvl4": "JP-44",
+      "postcode": "870-8504",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.2374390",
+      "33.2574390",
+      "131.6039310",
+      "131.6239310"
+     ]
+    },
+    {
+     "place_id": 267515445,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1393256464,
+     "lat": "33.2462084",
+     "lon": "131.6130320",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006300068665593984,
+     "addresstype": "highway",
+     "name": "碩田町3丁目",
+     "display_name": "碩田町3丁目, 大在大分港線;臨海産業道路, 中島中央三丁目, 泉町, 大分市, 大分県, 870-8504, 日本",
+     "address": {
+      "highway": "碩田町3丁目",
+      "road": "大在大分港線;臨海産業道路",
+      "neighbourhood": "中島中央三丁目",
+      "quarter": "泉町",
+      "city": "大分市",
+      "province": "大分県",
+      "ISO3166-2-lvl4": "JP-44",
+      "postcode": "870-8504",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.2461584",
+      "33.2462584",
+      "131.6129820",
+      "131.6130820"
+     ]
+    },
+    {
+     "place_id": 269152260,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1393256470,
+     "lat": "33.2461173",
+     "lon": "131.6130446",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006300068665593984,
+     "addresstype": "highway",
+     "name": "碩田町3丁目",
+     "display_name": "碩田町3丁目, 中島中央三丁目, 泉町, 大分市, 大分県, 870-8504, 日本",
+     "address": {
+      "highway": "碩田町3丁目",
+      "neighbourhood": "中島中央三丁目",
+      "quarter": "泉町",
+      "city": "大分市",
+      "province": "大分県",
+      "ISO3166-2-lvl4": "JP-44",
+      "postcode": "870-8504",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.2460673",
+      "33.2461673",
+      "131.6129946",
+      "131.6130946"
+     ]
+    }
+   ]
+  }
+ ]
+}

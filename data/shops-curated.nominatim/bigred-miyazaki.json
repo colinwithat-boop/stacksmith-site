@@ -1,0 +1,116 @@
+{
+ "id": "bigred-miyazaki",
+ "asked": [
+  {
+   "q": "宮崎県宮崎市清武町加納甲2669-2",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%B4%8E%E7%9C%8C%E5%AE%AE%E5%B4%8E%E5%B8%82%E6%B8%85%E6%AD%A6%E7%94%BA%E5%8A%A0%E7%B4%8D%E7%94%B22669-2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:33.476Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "宮崎県宮崎市清武町加納甲",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%B4%8E%E7%9C%8C%E5%AE%AE%E5%B4%8E%E5%B8%82%E6%B8%85%E6%AD%A6%E7%94%BA%E5%8A%A0%E7%B4%8D%E7%94%B2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:35.158Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 260871474,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 177484182,
+     "lat": "31.8623899",
+     "lon": "131.3996741",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.05339499122606237,
+     "addresstype": "primary",
+     "name": "宮崎北郷線",
+     "display_name": "宮崎北郷線, 清武町新町一丁目, 清武町加納, 宮崎市, 宮崎県, 880-8505, 日本",
+     "address": {
+      "road": "宮崎北郷線",
+      "neighbourhood": "清武町新町一丁目",
+      "quarter": "清武町加納",
+      "city": "宮崎市",
+      "province": "宮崎県",
+      "ISO3166-2-lvl4": "JP-45",
+      "postcode": "880-8505",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "31.8548983",
+      "31.8674916",
+      "131.3985310",
+      "131.4039204"
+     ]
+    },
+    {
+     "place_id": 261401500,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 179743360,
+     "lat": "31.8715999",
+     "lon": "131.4047436",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.05339499122606237,
+     "addresstype": "primary",
+     "name": "宮崎北郷線",
+     "display_name": "宮崎北郷線, 清武町加納四丁目, 清武町加納, 宮崎市, 宮崎県, 880-8505, 日本",
+     "address": {
+      "road": "宮崎北郷線",
+      "neighbourhood": "清武町加納四丁目",
+      "quarter": "清武町加納",
+      "city": "宮崎市",
+      "province": "宮崎県",
+      "ISO3166-2-lvl4": "JP-45",
+      "postcode": "880-8505",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "31.8679471",
+      "31.8758607",
+      "131.4034930",
+      "131.4056255"
+     ]
+    },
+    {
+     "place_id": 261738877,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 201109807,
+     "lat": "31.8612014",
+     "lon": "131.3958463",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.05339499122606237,
+     "addresstype": "primary",
+     "name": "宮崎北郷線",
+     "display_name": "宮崎北郷線, 清武町新町一丁目, 清武町西新町, 宮崎市, 宮崎県, 880-8505, 日本",
+     "address": {
+      "road": "宮崎北郷線",
+      "neighbourhood": "清武町新町一丁目",
+      "quarter": "清武町西新町",
+      "city": "宮崎市",
+      "province": "宮崎県",
+      "ISO3166-2-lvl4": "JP-45",
+      "postcode": "880-8505",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "31.8602105",
+      "31.8612684",
+      "131.3939956",
+      "131.3982932"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "masters-guild-nayuta-hamamatsu",
+ "asked": [
+  {
+   "q": "静岡県浜松市浜名区貴布祢3000番地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B5%9C%E6%9D%BE%E5%B8%82%E6%B5%9C%E5%90%8D%E5%8C%BA%E8%B2%B4%E5%B8%83%E7%A5%A23000%E7%95%AA%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:53.318Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "静岡県浜松市浜名区貴布祢",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B5%9C%E6%9D%BE%E5%B8%82%E6%B5%9C%E5%90%8D%E5%8C%BA%E8%B2%B4%E5%B8%83%E7%A5%A2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:55.593Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262372343,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 19365861,
+     "lat": "34.7954670",
+     "lon": "137.7828870",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.308429648456196,
+     "addresstype": "neighbourhood",
+     "name": "貴布祢",
+     "display_name": "貴布祢, 浜名区, 浜松市, 静岡県, 434-0038, 日本",
+     "address": {
+      "neighbourhood": "貴布祢",
+      "suburb": "浜名区",
+      "city": "浜松市",
+      "province": "静岡県",
+      "ISO3166-2-lvl4": "JP-22",
+      "postcode": "434-0038",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.7885572",
+      "34.8025827",
+      "137.7748828",
+      "137.7917505"
+     ]
+    }
+   ]
+  }
+ ]
+}

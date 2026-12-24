@@ -1,0 +1,114 @@
+{
+ "id": "shikanotsuno-nara",
+ "asked": [
+  {
+   "q": "奈良県奈良市大宮町6-1-10",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A5%88%E8%89%AF%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%94%BA6-1-10&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:15.673Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "奈良県奈良市大宮町6丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A5%88%E8%89%AF%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%94%BA6%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:17.329Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268427679,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2465469061,
+     "lat": "34.6847592",
+     "lon": "135.8091795",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006631799801629,
+     "addresstype": "neighbourhood",
+     "name": "大宮町六丁目",
+     "display_name": "大宮町六丁目, 奈良市, 奈良県, 630-8144, 日本",
+     "address": {
+      "neighbourhood": "大宮町六丁目",
+      "city": "奈良市",
+      "province": "奈良県",
+      "ISO3166-2-lvl4": "JP-29",
+      "postcode": "630-8144",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6747592",
+      "34.6947592",
+      "135.7991795",
+      "135.8191795"
+     ]
+    },
+    {
+     "place_id": 265127278,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2639447080,
+     "lat": "34.6843189",
+     "lon": "135.8069836",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006631799801628165,
+     "addresstype": "highway",
+     "name": "大宮町6丁目",
+     "display_name": "大宮町6丁目, 中部第１２９１号線, 大宮町七丁目, 奈良市, 奈良県, 630-8126, 日本",
+     "address": {
+      "highway": "大宮町6丁目",
+      "road": "中部第１２９１号線",
+      "neighbourhood": "大宮町七丁目",
+      "city": "奈良市",
+      "province": "奈良県",
+      "ISO3166-2-lvl4": "JP-29",
+      "postcode": "630-8126",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6842689",
+      "34.6843689",
+      "135.8069336",
+      "135.8070336"
+     ]
+    },
+    {
+     "place_id": 268275401,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2627178484,
+     "lat": "34.6854785",
+     "lon": "135.8091230",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00006631799801628165,
+     "addresstype": "highway",
+     "name": "大宮町六丁目",
+     "display_name": "大宮町六丁目, 国道369号, 大宮町六丁目, 奈良市, 奈良県, 630-8144, 日本",
+     "address": {
+      "highway": "大宮町六丁目",
+      "road": "国道369号",
+      "neighbourhood": "大宮町六丁目",
+      "city": "奈良市",
+      "province": "奈良県",
+      "ISO3166-2-lvl4": "JP-29",
+      "postcode": "630-8144",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6854285",
+      "34.6855285",
+      "135.8090730",
+      "135.8091730"
+     ]
+    }
+   ]
+  }
+ ]
+}

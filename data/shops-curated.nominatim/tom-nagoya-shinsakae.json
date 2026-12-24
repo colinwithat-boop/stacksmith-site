@@ -1,0 +1,85 @@
+{
+ "id": "tom-nagoya-shinsakae",
+ "asked": [
+  {
+   "q": "愛知県名古屋市中区新栄1丁目12-30",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%96%B0%E6%A0%841%E4%B8%81%E7%9B%AE12-30&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:31.356Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県名古屋市中区新栄1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%96%B0%E6%A0%841%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:33.256Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 272584302,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2154464431,
+     "lat": "35.1658371",
+     "lon": "136.9176248",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08007452582589453,
+     "addresstype": "neighbourhood",
+     "name": "新栄一丁目",
+     "display_name": "新栄一丁目, 新栄町, 中区, 名古屋市, 愛知県, 460-0007, 日本",
+     "address": {
+      "neighbourhood": "新栄一丁目",
+      "hamlet": "新栄町",
+      "suburb": "中区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "460-0007",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1558371",
+      "35.1758371",
+      "136.9076248",
+      "136.9276248"
+     ]
+    },
+    {
+     "place_id": 266228442,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 660253257,
+     "lat": "35.1612593",
+     "lon": "136.9190581",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00007452582589451465,
+     "addresstype": "highway",
+     "name": "新栄一丁目",
+     "display_name": "新栄一丁目, 新栄二丁目, 新栄町, 中区, 名古屋市, 愛知県, 461-0007, 日本",
+     "address": {
+      "highway": "新栄一丁目",
+      "neighbourhood": "新栄二丁目",
+      "hamlet": "新栄町",
+      "suburb": "中区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "461-0007",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1612093",
+      "35.1613093",
+      "136.9190081",
+      "136.9191081"
+     ]
+    }
+   ]
+  }
+ ]
+}

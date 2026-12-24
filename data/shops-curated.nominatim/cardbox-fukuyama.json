@@ -1,0 +1,81 @@
+{
+ "id": "cardbox-fukuyama",
+ "asked": [
+  {
+   "q": "広島県福山市南本庄1-10-23",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E5%8D%97%E6%9C%AC%E5%BA%841-10-23&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:09.859Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "広島県福山市南本庄1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E5%8D%97%E6%9C%AC%E5%BA%841%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:11.814Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267917098,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9120458286,
+     "lat": "34.4872570",
+     "lon": "133.3521810",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006202105745018,
+     "addresstype": "neighbourhood",
+     "name": "南本庄一丁目",
+     "display_name": "南本庄一丁目, 福山市, 広島県, 720-0077, 日本",
+     "address": {
+      "neighbourhood": "南本庄一丁目",
+      "city": "福山市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "720-0077",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.4772570",
+      "34.4972570",
+      "133.3421810",
+      "133.3621810"
+     ]
+    },
+    {
+     "place_id": 267994717,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 746032418,
+     "lat": "34.4872075",
+     "lon": "133.3501508",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006202105745017193,
+     "addresstype": "highway",
+     "name": "南本庄1丁目",
+     "display_name": "南本庄1丁目, 南本庄一丁目, 福山市, 広島県, 720-0077, 日本",
+     "address": {
+      "highway": "南本庄1丁目",
+      "neighbourhood": "南本庄一丁目",
+      "city": "福山市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "720-0077",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.4871575",
+      "34.4872575",
+      "133.3501008",
+      "133.3502008"
+     ]
+    }
+   ]
+  }
+ ]
+}

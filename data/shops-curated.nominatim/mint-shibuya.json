@@ -1,0 +1,73 @@
+{
+ "id": "mint-shibuya",
+ "asked": [
+  {
+   "q": "東京都渋谷区宇田川町15-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA15-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:52.994Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266236753,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9409106217,
+     "lat": "35.6621937",
+     "lon": "139.6988628",
+     "category": "amenity",
+     "type": "theatre",
+     "place_rank": 30,
+     "importance": 0.4265549189732791,
+     "addresstype": "amenity",
+     "name": "パルコ劇場",
+     "display_name": "パルコ劇場, 宇田川町, 渋谷区, 東京, 150-8377, 日本",
+     "address": {
+      "amenity": "パルコ劇場",
+      "administrative": "宇田川町",
+      "city": "渋谷区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "150-8377",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6621437",
+      "35.6622437",
+      "139.6988128",
+      "139.6989128"
+     ]
+    },
+    {
+     "place_id": 265106134,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7055666850,
+     "lat": "35.6621298",
+     "lon": "139.6987639",
+     "category": "amenity",
+     "type": "pub",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "amenity",
+     "name": "真さか",
+     "display_name": "真さか, 宇田川町, 渋谷区, 東京, 150-0042, 日本",
+     "address": {
+      "amenity": "真さか",
+      "administrative": "宇田川町",
+      "city": "渋谷区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "150-0042",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6620798",
+      "35.6621798",
+      "139.6987139",
+      "139.6988139"
+     ]
+    }
+   ]
+  }
+ ]
+}

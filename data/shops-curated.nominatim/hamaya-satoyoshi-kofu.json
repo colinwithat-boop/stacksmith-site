@@ -1,0 +1,51 @@
+{
+ "id": "hamaya-satoyoshi-kofu",
+ "asked": [
+  {
+   "q": "山梨県甲府市里吉4丁目5-14",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%94%B2%E5%BA%9C%E5%B8%82%E9%87%8C%E5%90%894%E4%B8%81%E7%9B%AE5-14&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:15.189Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "山梨県甲府市里吉4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%94%B2%E5%BA%9C%E5%B8%82%E9%87%8C%E5%90%894%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:17.094Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266051373,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8831230715,
+     "lat": "35.6468290",
+     "lon": "138.5909820",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.0800620637827115,
+     "addresstype": "neighbourhood",
+     "name": "里吉四丁目",
+     "display_name": "里吉四丁目, 里吉町, 甲府市, 山梨県, 400-0822, 日本",
+     "address": {
+      "neighbourhood": "里吉四丁目",
+      "quarter": "里吉町",
+      "city": "甲府市",
+      "province": "山梨県",
+      "ISO3166-2-lvl4": "JP-19",
+      "postcode": "400-0822",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6368290",
+      "35.6568290",
+      "138.5809820",
+      "138.6009820"
+     ]
+    }
+   ]
+  }
+ ]
+}

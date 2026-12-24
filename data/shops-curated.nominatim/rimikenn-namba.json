@@ -1,0 +1,50 @@
+{
+ "id": "rimikenn-namba",
+ "asked": [
+  {
+   "q": "大阪市中央区難波千日前6-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D6-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:56.486Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪市中央区難波千日前",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:58.383Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 269079273,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16630921,
+     "lat": "34.6643444",
+     "lon": "135.5038988",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.35411856752696674,
+     "addresstype": "neighbourhood",
+     "name": "難波千日前",
+     "display_name": "難波千日前, 中央区, 大阪市, 大阪府, 日本",
+     "address": {
+      "neighbourhood": "難波千日前",
+      "suburb": "中央区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6631596",
+      "34.6655115",
+      "135.5017326",
+      "135.5055340"
+     ]
+    }
+   ]
+  }
+ ]
+}

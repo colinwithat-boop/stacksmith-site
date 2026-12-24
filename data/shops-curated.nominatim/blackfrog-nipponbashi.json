@@ -1,0 +1,51 @@
+{
+ "id": "blackfrog-nipponbashi",
+ "asked": [
+  {
+   "q": "大阪府大阪市浪速区日本橋4-9-22",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4-9-22&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:50.247Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府大阪市浪速区日本橋4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B4%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:51.684Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 269295273,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16640320,
+     "lat": "34.6599869",
+     "lon": "135.5061039",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10672395284962231,
+     "addresstype": "neighbourhood",
+     "name": "日本橋四丁目",
+     "display_name": "日本橋四丁目, 浪速区, 大阪市, 大阪府, 556-0005, 日本",
+     "address": {
+      "neighbourhood": "日本橋四丁目",
+      "suburb": "浪速区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "556-0005",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6585425",
+      "34.6614432",
+      "135.5042810",
+      "135.5076037"
+     ]
+    }
+   ]
+  }
+ ]
+}

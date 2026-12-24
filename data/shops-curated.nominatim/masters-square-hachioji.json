@@ -1,0 +1,49 @@
+{
+ "id": "masters-square-hachioji",
+ "asked": [
+  {
+   "q": "東京都八王子市東町12-15",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E6%9D%B1%E7%94%BA12-15&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:24.028Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都八王子市東町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E6%9D%B1%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:25.697Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261614053,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7742660519,
+     "lat": "35.6582506",
+     "lon": "139.3395636",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08008593499656669,
+     "addresstype": "neighbourhood",
+     "name": "東町",
+     "display_name": "東町, 八王子市, 東京, 192-0082, 日本",
+     "address": {
+      "neighbourhood": "東町",
+      "city": "八王子市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "192-0082",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6482506",
+      "35.6682506",
+      "139.3295636",
+      "139.3495636"
+     ]
+    }
+   ]
+  }
+ ]
+}

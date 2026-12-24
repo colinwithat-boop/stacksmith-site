@@ -1,0 +1,81 @@
+{
+ "id": "f-no-shukaijo-fussa",
+ "asked": [
+  {
+   "q": "東京都福生市福生882-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%A6%8F%E7%94%9F%E5%B8%82%E7%A6%8F%E7%94%9F882-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:21.134Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都福生市福生",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%A6%8F%E7%94%9F%E5%B8%82%E7%A6%8F%E7%94%9F&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:22.607Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264700563,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 4351266467,
+     "lat": "35.7423308",
+     "lon": "139.3278791",
+     "category": "railway",
+     "type": "station",
+     "place_rank": 30,
+     "importance": 0.36366628930239936,
+     "addresstype": "railway",
+     "name": "福生",
+     "display_name": "福生, 伊奈福生線旧道, 福生, 本町, 福生市, 東京, 197-0021, 日本",
+     "address": {
+      "railway": "福生",
+      "road": "伊奈福生線旧道",
+      "neighbourhood": "福生",
+      "quarter": "本町",
+      "city": "福生市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "197-0021",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7373308",
+      "35.7473308",
+      "139.3228791",
+      "139.3328791"
+     ]
+    },
+    {
+     "place_id": 264473990,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 19191835,
+     "lat": "35.7410679",
+     "lon": "139.3215219",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 20,
+     "importance": 0.22898814784265079,
+     "addresstype": "neighbourhood",
+     "name": "福生",
+     "display_name": "福生, 福生市, 東京, 197-0011, 日本",
+     "address": {
+      "neighbourhood": "福生",
+      "city": "福生市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "197-0011",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7336653",
+      "35.7503184",
+      "139.3140588",
+      "139.3409321"
+     ]
+    }
+   ]
+  }
+ ]
+}

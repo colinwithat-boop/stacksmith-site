@@ -1,0 +1,45 @@
+{
+ "id": "pao-ome",
+ "asked": [
+  {
+   "q": "東京都青梅市新町5-4-6",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E9%9D%92%E6%A2%85%E5%B8%82%E6%96%B0%E7%94%BA5-4-6&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:35.942Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265544253,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3932246635,
+     "lat": "35.7867706",
+     "lon": "139.3067865",
+     "category": "shop",
+     "type": "video_games",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "shop",
+     "name": "PAO",
+     "display_name": "PAO, 6, 新町五丁目, 新町, 青梅市, 東京, 198-0024, 日本",
+     "address": {
+      "shop": "PAO",
+      "house_number": "6",
+      "administrative": "新町五丁目",
+      "quarter": "新町",
+      "city": "青梅市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "198-0024",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7867206",
+      "35.7868206",
+      "139.3067365",
+      "139.3068365"
+     ]
+    }
+   ]
+  }
+ ]
+}

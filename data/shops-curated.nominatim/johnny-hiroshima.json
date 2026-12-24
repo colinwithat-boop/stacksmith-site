@@ -1,0 +1,86 @@
+{
+ "id": "johnny-hiroshima",
+ "asked": [
+  {
+   "q": "広島市中区土橋町4-18",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%9C%9F%E6%A9%8B%E7%94%BA4-18&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:22.687Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "広島市中区土橋町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%9C%9F%E6%A9%8B%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:24.595Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 427378161,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 14181010154,
+     "lat": "34.3949003",
+     "lon": "132.4465927",
+     "category": "amenity",
+     "type": "atm",
+     "place_rank": 30,
+     "importance": 0.00007263523308151397,
+     "addresstype": "amenity",
+     "name": "広島市信用組合",
+     "display_name": "広島市信用組合, 伴広島線, 十日市町一丁目, 中区, 広島市, 広島県, 730-0805, 日本",
+     "address": {
+      "amenity": "広島市信用組合",
+      "road": "伴広島線",
+      "neighbourhood": "十日市町一丁目",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0805",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3948503",
+      "34.3949503",
+      "132.4465427",
+      "132.4466427"
+     ]
+    },
+    {
+     "place_id": 427378162,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 14181010157,
+     "lat": "34.3948554",
+     "lon": "132.4466128",
+     "category": "amenity",
+     "type": "bank",
+     "place_rank": 30,
+     "importance": 0.00007263523308151397,
+     "addresstype": "amenity",
+     "name": "広島市信用組合",
+     "display_name": "広島市信用組合, 伴広島線, 十日市町一丁目, 中区, 広島市, 広島県, 730-0805, 日本",
+     "address": {
+      "amenity": "広島市信用組合",
+      "road": "伴広島線",
+      "neighbourhood": "十日市町一丁目",
+      "suburb": "中区",
+      "city": "広島市",
+      "province": "広島県",
+      "ISO3166-2-lvl4": "JP-34",
+      "postcode": "730-0805",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.3948054",
+      "34.3949054",
+      "132.4465628",
+      "132.4466628"
+     ]
+    }
+   ]
+  }
+ ]
+}

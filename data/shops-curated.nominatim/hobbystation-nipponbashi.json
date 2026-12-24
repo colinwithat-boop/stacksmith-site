@@ -1,0 +1,83 @@
+{
+ "id": "hobbystation-nipponbashi",
+ "asked": [
+  {
+   "q": "大阪府大阪市浪速区日本橋3-8-12",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3-8-12&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:06.732Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府大阪市浪速区日本橋3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:08.706Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268018212,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16640321,
+     "lat": "34.6619918",
+     "lon": "135.5064250",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10672720302128631,
+     "addresstype": "neighbourhood",
+     "name": "日本橋三丁目",
+     "display_name": "日本橋三丁目, 浪速区, 大阪市, 大阪府, 日本",
+     "address": {
+      "neighbourhood": "日本橋三丁目",
+      "suburb": "浪速区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6608751",
+      "34.6631596",
+      "135.5049230",
+      "135.5080265"
+     ]
+    },
+    {
+     "place_id": 268169297,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 412489539,
+     "lat": "34.6630308",
+     "lon": "135.5059965",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006053635461962337,
+     "addresstype": "highway",
+     "name": "日本橋3丁目",
+     "display_name": "日本橋3丁目, 堺筋, 日本橋三丁目, 浪速区, 大阪市, 大阪府, 542-0073, 日本",
+     "address": {
+      "highway": "日本橋3丁目",
+      "road": "堺筋",
+      "neighbourhood": "日本橋三丁目",
+      "suburb": "浪速区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "542-0073",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6629808",
+      "34.6630808",
+      "135.5059465",
+      "135.5060465"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "cardbox-nabari",
+ "asked": [
+  {
+   "q": "三重県名張市夏見3303",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E5%A4%8F%E8%A6%8B3303&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:16.731Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "三重県名張市夏見",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E5%A4%8F%E8%A6%8B&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:18.605Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263854035,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9143730451,
+     "lat": "34.6152760",
+     "lon": "136.1043270",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.1333873662928206,
+     "addresstype": "quarter",
+     "name": "夏見",
+     "display_name": "夏見, 名張市, 三重県, 518-0441, 日本",
+     "address": {
+      "quarter": "夏見",
+      "city": "名張市",
+      "province": "三重県",
+      "ISO3166-2-lvl4": "JP-24",
+      "postcode": "518-0441",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6052760",
+      "34.6252760",
+      "136.0943270",
+      "136.1143270"
+     ]
+    },
+    {
+     "place_id": 263517597,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 6527914987,
+     "lat": "34.6191192",
+     "lon": "136.1063629",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.000054032959487251356,
+     "addresstype": "highway",
+     "name": "夏見",
+     "display_name": "夏見, 国道165号, 蔵持町原出, 名張市, 三重県, 518-0752, 日本",
+     "address": {
+      "highway": "夏見",
+      "road": "国道165号",
+      "quarter": "蔵持町原出",
+      "city": "名張市",
+      "province": "三重県",
+      "ISO3166-2-lvl4": "JP-24",
+      "postcode": "518-0752",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6190692",
+      "34.6191692",
+      "136.1063129",
+      "136.1064129"
+     ]
+    },
+    {
+     "place_id": 263757488,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 294111645,
+     "lat": "34.6198004",
+     "lon": "136.1039154",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.000054032959487251356,
+     "addresstype": "highway",
+     "name": "夏見",
+     "display_name": "夏見, 名張街道 (Nabari Kaidō), 桜ケ丘, 名張市, 三重県, 518-0441, 日本",
+     "address": {
+      "highway": "夏見",
+      "road": "名張街道 (Nabari Kaidō)",
+      "quarter": "桜ケ丘",
+      "city": "名張市",
+      "province": "三重県",
+      "ISO3166-2-lvl4": "JP-24",
+      "postcode": "518-0441",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6197504",
+      "34.6198504",
+      "136.1038654",
+      "136.1039654"
+     ]
+    }
+   ]
+  }
+ ]
+}

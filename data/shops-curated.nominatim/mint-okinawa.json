@@ -1,0 +1,116 @@
+{
+ "id": "mint-okinawa",
+ "asked": [
+  {
+   "q": "沖縄県中頭郡北中城村ライカム1番地",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E4%B8%AD%E5%9F%8E%E6%9D%91%E3%83%A9%E3%82%A4%E3%82%AB%E3%83%A01%E7%95%AA%E5%9C%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:13.008Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "沖縄県中頭郡北中城村ライカム",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E4%B8%AD%E5%9F%8E%E6%9D%91%E3%83%A9%E3%82%A4%E3%82%AB%E3%83%A0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:14.564Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 230218832,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1017824369,
+     "lat": "26.3152543",
+     "lon": "127.8025689",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.05338274891279465,
+     "addresstype": "primary",
+     "name": "県道85号沖縄環状線",
+     "display_name": "県道85号沖縄環状線, ライカム, 北中城村, 中頭郡, 沖縄県, 901-2301, 日本",
+     "address": {
+      "road": "県道85号沖縄環状線",
+      "quarter": "ライカム",
+      "village": "北中城村",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "901-2301",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3151736",
+      "26.3153350",
+      "127.8023247",
+      "127.8028131"
+     ]
+    },
+    {
+     "place_id": 232301890,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1017824367,
+     "lat": "26.3159069",
+     "lon": "127.8008693",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.05338274891279465,
+     "addresstype": "primary",
+     "name": "県道85号沖縄環状線",
+     "display_name": "県道85号沖縄環状線, 比嘉, 北中城村, 中頭郡, 沖縄県, 901-2393, 日本",
+     "address": {
+      "road": "県道85号沖縄環状線",
+      "quarter": "比嘉",
+      "village": "北中城村",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "901-2393",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3154133",
+      "26.3162800",
+      "127.7993461",
+      "127.8023603"
+     ]
+    },
+    {
+     "place_id": 235584321,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1017824360,
+     "lat": "26.3162710",
+     "lon": "127.7990489",
+     "category": "highway",
+     "type": "secondary",
+     "place_rank": 26,
+     "importance": 0.05338274891279465,
+     "addresstype": "secondary",
+     "name": "県道22号線",
+     "display_name": "県道22号線, 比嘉, 北中城村, 中頭郡, 沖縄県, 901-2393, 日本",
+     "address": {
+      "road": "県道22号線",
+      "quarter": "比嘉",
+      "village": "北中城村",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "901-2393",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3162243",
+      "26.3163176",
+      "127.7990337",
+      "127.7990641"
+     ]
+    }
+   ]
+  }
+ ]
+}

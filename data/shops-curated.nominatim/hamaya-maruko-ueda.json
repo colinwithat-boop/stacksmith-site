@@ -1,0 +1,82 @@
+{
+ "id": "hamaya-maruko-ueda",
+ "asked": [
+  {
+   "q": "長野県上田市長瀬2843-4",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8A%E7%94%B0%E5%B8%82%E9%95%B7%E7%80%AC2843-4&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:21.888Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "長野県上田市長瀬",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8A%E7%94%B0%E5%B8%82%E9%95%B7%E7%80%AC&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:23.901Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 260876342,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8962092225,
+     "lat": "36.3503330",
+     "lon": "138.2857940",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13339183718623635,
+     "addresstype": "quarter",
+     "name": "長瀬",
+     "display_name": "長瀬, 上田市, 長野県, 386-0152, 日本",
+     "address": {
+      "quarter": "長瀬",
+      "city": "上田市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "386-0152",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.3403330",
+      "36.3603330",
+      "138.2757940",
+      "138.2957940"
+     ]
+    },
+    {
+     "place_id": 260876325,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1711215165,
+     "lat": "36.3501976",
+     "lon": "138.2818823",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.000058503852902983406,
+     "addresstype": "highway",
+     "name": "長瀬",
+     "display_name": "長瀬, 国道152号, 長瀬, 上田市, 長野県, 386-0152, 日本",
+     "address": {
+      "highway": "長瀬",
+      "road": "国道152号",
+      "quarter": "長瀬",
+      "city": "上田市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "386-0152",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.3501476",
+      "36.3502476",
+      "138.2818323",
+      "138.2819323"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "mint-jac-odawara",
+ "asked": [
+  {
+   "q": "神奈川県小田原市栄町1-2-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82%E6%A0%84%E7%94%BA1-2-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:25.953Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県小田原市栄町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82%E6%A0%84%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:28.102Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265295912,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8670892505,
+     "lat": "35.2542330",
+     "lon": "139.1564740",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.080061013962005,
+     "addresstype": "neighbourhood",
+     "name": "栄町一丁目",
+     "display_name": "栄町一丁目, 小田原市, 神奈川県, 250-0011, 日本",
+     "address": {
+      "neighbourhood": "栄町一丁目",
+      "city": "小田原市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "250-0011",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.2442330",
+      "35.2642330",
+      "139.1464740",
+      "139.1664740"
+     ]
+    },
+    {
+     "place_id": 265813354,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 297209557,
+     "lat": "35.2539785",
+     "lon": "139.1586305",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.000061013962004989964,
+     "addresstype": "highway",
+     "name": "栄町一丁目",
+     "display_name": "栄町一丁目, ダイヤ街, 栄町二丁目, 小田原市, 神奈川県, 250-0011, 日本",
+     "address": {
+      "highway": "栄町一丁目",
+      "road": "ダイヤ街",
+      "neighbourhood": "栄町二丁目",
+      "city": "小田原市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "250-0011",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.2539285",
+      "35.2540285",
+      "139.1585805",
+      "139.1586805"
+     ]
+    }
+   ]
+  }
+ ]
+}

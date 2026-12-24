@@ -392,3 +392,132 @@ shows it as an open store on 2026-12-18.
 | `amenitydream-kyoto` | アメニティードリーム京都店 | https://amenitydream.co.jp/shop/kyoto-kyoto/ | store list https://amenitydream.co.jp/shop/ | 2026-12-18 |
 | `amenitydream-tachikawa` | アメニティードリーム立川店 | https://amenitydream.co.jp/shop/tokyo-tachikawa/ | store list https://amenitydream.co.jp/shop/ | 2026-12-18 |
 | `amenitydream-namba2` | アメニティードリームなんば2号店 | https://amenitydream.co.jp/shop/osaka-nanba2/ | store list https://amenitydream.co.jp/shop/ | 2026-12-18 |
+
+## Added 2026-12-24
+
+The owner asked for every store in Japan that carries Magic, and for shops
+without it to go. 105 rows were added, each read on 2026-12-24 from the store's or its
+chain's own site under the rules above (no Google Maps, no Wizards page, no
+third party's list; a web search only found official sites). Each has proof of
+Magic for that branch, listed below. Positions came from Nominatim the same day.
+
+- `mtg_stock`: "new" when the store's own page says its Magic is new sealed
+  product only, "all" when it sells singles too. Left out when the page does
+  not settle it: a chain selling singles is not proof for a branch.
+- `seats`: the usual number usable now. Not taken: "or more", an event
+  maximum above the usual number, a plan from before the store opened.
+- Japan now lists curated stores only (CHECKED_COUNTRIES in shops-data.mjs):
+  OpenStreetMap does not say which card shops carry Magic. 69 of its places
+  are not listed. Not proven, so worth a person's look: アブソリュートゼロ and
+  カッパのお城 (Okinawa), CardFox (Kyoto), 宝島 高蔵寺店, One Pack (Kiryu),
+  カードン (Akihabara), DRAGON STAR, バトロコ.
+- Left out: あなーば (Fuji), Magic events but no sign of product; stores whose
+  page gives no street address.
+
+| id | proof | page |
+|---|---|---|
+| yellowsubmarine-shinjuku | 開催するゲーム種別: マジック：ザ・ギャザリング | https://yellowsubmarine.co.jp/tournament/ |
+| yellowsubmarine-namba-honten | 開催するゲーム種別: マジック：ザ・ギャザリング | https://yellowsubmarine.co.jp/tournament/ |
+| hobbystation-nipponbashi | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/14/ |
+| hobbystation-nagoya-osu | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/16/ |
+| hobbystation-akihabara | マジック・ザ・ギャザリング | https://www.hbst.net/shop/19/ |
+| hobbystation-tokorozawa | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/22/ |
+| hobbystation-shonan-fujisawa | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/25/ |
+| hobbystation-omiya | 「MTG」 | https://www.hbst.net/shop/33/ |
+| hobbystation-honatsugi | MTG | https://www.hbst.net/shop/38/ |
+| hobbystation-minamikoshigaya | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/41/ |
+| hobbystation-hiroshima | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/42/ |
+| hobbystation-mizonokuchi | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/50/ |
+| hobbystation-kokura | 取り扱いタイトル: マジック：ザ・ギャザリング (logo; also in the chain's MTG shop filter) | https://www.hbst.net/shop/53/ |
+| mint-games-mtg | December 2026 schedule: MTG events (2026-12) | https://mint-web.jp/?pid=182160426 |
+| mint-games-ikebukuro | FNMスタンダード (2026-12) | https://mint-web.jp/?pid=175241713 |
+| mint-games-shinsaibashi | コマンダー交流会 / カジュアルPWS (2026-12) | https://mint-web.jp/?pid=175252306 |
+| mint-games-hiroshima | FNMスタンダード / マジックリーグ (2026-12) | https://mint-web.jp/?pid=175243079 |
+| mint-sapporo | FNM 統率者 (2026-12) | https://mint-web.jp/?pid=175242330 |
+| mint-sendai | MTG FNM スタンダード (2026-12) | https://mint-web.jp/?pid=175242559 |
+| mint-shibuya | Friday Night Magic (2026-12) | https://mint-web.jp/?pid=175242361 |
+| mint-kichijoji | FNMスタンダード (2026-12) | https://mint-web.jp/?pid=175242304 |
+| mint-yokohama | 金曜スタンダード / カオスドラフト (2026-12) | https://mint-web.jp/?pid=175242269 |
+| mint-nagoya | Friday Night Magic コマンダー (2026-12) | https://mint-web.jp/?pid=181191086 |
+| mint-umeda | FNM モダン (2026-12) | https://mint-web.jp/?pid=175242589 |
+| mint-sannomiya | FNMスタンダード (2026-12) | https://mint-web.jp/?pid=175242343 |
+| mint-fukuoka | FNM (2026-12) | https://mint-web.jp/?pid=175242612 |
+| mint-okinawa | カジュアルPWS / コマンダー (2026-12) | https://mint-web.jp/?pid=186721906 |
+| mint-shinjuku | 販売ジャンル: マジック | https://mint-web.jp/?pid=32810736 |
+| mint-yokohama-vivre | マジック：ザ・ギャザリング | https://mint-web.jp/?pid=192155001 |
+| mint-urawa | マジック：ザ・ギャザリング | https://mint-web.jp/?pid=4244730 |
+| mint-jac-hiratsuka | 販売取扱品一覧: マジック：ザ・ギャザリング | https://mint-web.jp/?pid=4245107 |
+| mint-jac-odawara | 販売取扱品一覧: マジック：ザ・ギャザリング | https://mint-web.jp/?pid=4245121 |
+| mint-hinasho-gamagori | 販売取扱品一覧: マジック：ザ・ギャザリング | https://mint-web.jp/?pid=4245828 |
+| furuhonichiba-soka | MTG スタンダード・ショーダウン 公認 (2026-12-25) | https://www.furu1.net/torecapark.html?userStartDate=&userPrefecture=&userShopCode=&userCardType=MTG&userFlagOfficial= |
+| pao-ome | 遊戯王、デュエマ、ヴァンガード、ＭＴＧ | https://pao-toreka.com/shop/oume.html |
+| cardrush-akihabara-0 | 販売取り扱いタイトル: 遊戯王・MTG | https://www.cardrush.jp/page/57 |
+| cardrush-akihabara-2 | 販売取り扱いタイトル: 遊戯王・MTG | https://www.cardrush.jp/page/57 |
+| cardrush-ikebukuro | 販売取り扱いタイトル: 遊戯王・MTG | https://www.cardrush.jp/page/57 |
+| hachimonjiya-tendo | マジック・リーグ 18：00 FNM (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| hokkokushorin-tatsunokuchi | フライデー・ナイト・マジック（スタン） (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-tsu | 【MTG】土曜モダン (2026-12-26) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-takatsuki | フライデーナイトマジック (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-osaka | 【MTG】Friday Night Magic (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-fukuyama | MTG FNM スタンダード (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| heiando-kawanakajima | スタンダードショーダウン (2026-12-25) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-nabari | MTGイベント プレモダン (2026-12-27) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-nipponbashi | コマンダー交流会：甘口 (2026-12-27) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-yokohama | マジック・リーグ (2026-12-29) | https://cardbox.online/event/list/?tx=1 |
+| bambi-hongo | フライデー・ナイトマジック パイオニア (2027-01-08) | https://cardbox.online/event/list/?tx=1 |
+| cardbox-ikebukuro | カジュアルPWS (2027-01-09) | https://cardbox.online/event/list/?tx=1 |
+| heiando-wakatsuki | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/4234/ |
+| cardbox-chatan | 現在買取中タイトル：マジック・ザ・ギャザリング（英語版） | https://cardbox.online/shop/detail/4226/ |
+| cardbox-kyoto | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/5030/ |
+| cardbox-tamashima | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/3530/ |
+| seibado-yako | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/4225/ |
+| hokkokushorin-matto | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/5005/ |
+| edoya-yachiyo | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/2299/ |
+| bookmarket-tonami | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/4271/ |
+| cardbox-nonoichi | マジック：ザ・ギャザリング 新品 / 中古シングル | https://cardbox.online/shop/detail/5069/ |
+| azumaya-akihabara | スター・トレック入荷しました MTG最新セット | https://azumayamtg.com/ |
+| todo-takadanobaba | MTGシングルカード・通信販売【ゲームショップ とど】 (2026-06-19) | https://todo.ocnk.net/ |
+| enndal-games-chofu | MTG専門ショップ ENNDAL GAMES (2026-12 (event calendar)) | https://www.enndalgames.com/contents/help.php |
+| satopin-tachikawa | MTG専門通販ショップ カードショップサトPin (stocks スター・トレック) | https://www.cardshopsatopin.net/ |
+| famicom-kun-tachikawa | マジック・ザ・ギャザリング「『Star Trek』」 (2026-11-13) | https://www.arrive.co.jp/ |
+| f-no-shukaijo-fussa | MTGとボードゲームで遊べるお店 (stocks スター・トレック) | https://www.f-conclave.net/ |
+| masters-square-hachioji | 【MTG・ロルカナ店】…八王子最安級のカードショップ (stocks スター・トレック) | https://www.square-3rd.jp/ |
+| card-wings-akihabara | マジック：ザ・ギャザリング 秋葉原駅前店／買取実施中 | https://card-wings.com/handling_titles/handling_titles-156/ |
+| cardmax-akihabara | MTG ノークティス：深淵の水府 prerelease (2027-01-31 (upcoming)) | https://www.cardmax.jp/html/page11.html |
+| wishboard-nishiwaseda | 取扱商品：マジック・ザ・ギャザリング (2026-05-12 (owner's opening note)) | https://wishboard.jp/help/about |
+| pitin-nishikasai | ◆FNM◆ 12月4日（金）スタンダード (2026-11-27) | https://note.com/toypitin/n/n1bde173853dd |
+| dayya-kamata | マジック：ザ・ギャザリング(MTG) メインページ | https://www.tcg-dayya.com/mtg?category_name=mtg |
+| single-star-sendai | シングルスターは楽しいMTGショップ日本一を目指します | https://www.singlestar.jp/ |
+| sinjintei-yokohama | 取り扱い製品 マジック：ザ・ギャザリング | https://www.sinjintei.com/ |
+| masters-guild-hamamatsu | ＭTG ＦNM（フライデーナイトマジック） パイオニア (2026-12-25) | https://tocage.jp/shop/1/event.html |
+| masters-guild-nayuta-hamamatsu | MTG FNM - パイオニア (2026-12-25) | https://tocage.jp/shop/75 |
+| library-fukushima | MTGモダン部を開催します (2026-12-20) | https://note.com/tcg_library/n/n203c156ea4f8 |
+| saikido-suzaka | MTG 公認大会 毎週金曜日21:00～ EDH開催してます | https://saikidobooks.jimdofree.com/ |
+| chikutaku-house-muroran | 『スター・トレック』プレリリース (2026-11) | https://ameblo.jp/tickinghouse/ |
+| diekarten-oami | ■取扱ゲーム マジック：ザ・ギャザリング | https://diekarten.hitomoshi.net/shop/ |
+| hamaya-satoyoshi-kofu | MTGの通販ショップ「はま屋.net」 リアリティ・フラクチャーのシングルカード販売 (sold from this store, pickup at 里吉店) (2026-09-25) | https://www.cardshophamaya.com/ |
+| hamaya-matsumoto | MTG web shop はま屋.net: カードショップはま屋 松本店の店頭にて、直接お渡しいたします | https://www.cardshophamaya.com/help |
+| hamaya-maruko-ueda | MTG web shop はま屋.net: はま屋デリシア丸子店にて受け取ることができます | https://www.cardshophamaya.com/help |
+| advantage-osu | 【スター・トレック】統率者 | https://www.advantagemtg.jp/ |
+| hobibi-toyota | 取扱商品 … マジックザギャザリング | https://www.hobibi.net/%E5%BA%97%E8%88%97%E7%B4%B9%E4%BB%8B |
+| tom-nagoya-shinsakae | MTG（マジック：ザ・ギャザリング）や統率者戦・EDH … 販売・買取 | https://hobbyshoptom.com/pages/nagoya-shinsakae |
+| chikatetsu-sabae | マジックザギャザリングのシングルカード (2025-01-01) | https://chikatetsu.base.shop/ |
+| genki302-otsu | MTG「タルキール:龍嵐録」FOILカード販売 (2025-04-18) | https://www.genki302.com/news-detail/527 |
+| tom-kyoto-kawaramachi | MTG（マジック：ザ・ギャザリング）や統率者戦・EDH … 販売・買取 | https://hobbyshoptom.com/pages/kyoto-kawaramachi |
+| blackfrog-nipponbashi | 12/23【MTG】…シングル一部補充 (2026-12-23) | https://blackfrog.jp/ |
+| flat-nakatsu | MTG専門店 … スタンダード、モダン、EDH、ドラフト、FNM | https://www.cs-flat.com/service |
+| rimikenn-namba | 主にMTGの販売買取専門店 | https://rimikenn.sakura.ne.jp/ |
+| sakaiya-namba | MTGシングルカード … MTG年末くじ | https://sakaiya-online.shop-pro.jp/ |
+| tom-sakai | MTG（マジック：ザ・ギャザリング）や統率者戦・EDH … 販売・買取 | https://hobbyshoptom.com/pages/osaka-sakai |
+| kidoriya-sakaihigashi | Magic: The Gathering・ポケモンカードゲームを取り扱っております | https://cardshop-kidoriya.amebaownd.com/ |
+| anoadesign-izumi | フライデー・ナイト・マジック 毎週金曜日 20:00～開催 (2026-12) | https://mtg.anoad.com/ |
+| dominariya-himeji | ポケカ・デュエマ・MTG・ワンピカードをお探しなら | http://www.rubiconian.co.jp/ |
+| shikanotsuno-nara | MTG専門店しかのつの … スター・トレック 神話レア&レア | https://www.shikanotsunomtg.com/info |
+| avalon-yazu | MTG マジックザギャザリング 新作 | https://dp00013984.shop-pro.jp/ |
+| wakain-okayama | MTG スタートレック (TRK) | https://www.wakain.com/ |
+| johnny-hiroshima | MTG専門店 … 2026年12月イベントカレンダー更新 (2026-11-24) | https://www.johnnymagic.jp/ |
+| spookydragon-oita | MTG 専門店・販売・買取 | https://www.spookydragonmtg.com/store-information/ |
+| bigred-miyazaki | チャンピオンズカップ 店舗予選 | https://www.bigredmtg.com/ |
+| boardwalk-okayama | MtG コマンダー交流会：甘口(統率者) (2026-12-04) | https://boardwalk.co.jp/okj/event/BWEVENTC12.html |
+| justice-higashimikuni | 9月4日 [公認]MTGフライデーナイトマジック | http://justice.follage.co.jp/event/index.html |
+| cardplace-tsurusaki | MTGフライデー20:00 (2026-11-30) | https://tocage.jp/shop/105/blog/1796034999.html |

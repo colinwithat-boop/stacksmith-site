@@ -85,6 +85,7 @@ export const FIELDS = [
   'events_url', // the store's own events page (curated)
   'entrance', // {en: '...', ja: '...'}: how to find the door (curated)
   'seats', // number of play seats (curated)
+  'mtg_stock', // 'new' (new sealed Magic only) or 'all' (singles too), when the store's own site says (curated)
 ];
 export const COL = Object.fromEntries(FIELDS.map((f, i) => [f, i]));
 
@@ -604,7 +605,7 @@ export const POS_SRC = /^nominatim:(node|way|relation)\/(\d+):(house|block|neigh
 
 const CURATED_KEYS = new Set([
   'id', 'name', 'name_en', 'kind', 'tcg', 'country', 'region', 'city', 'address', 'lat', 'lon', 'pos_src', 'tz', 'station',
-  'opening_hours', 'hours_text', 'phone', 'website', 'x', 'instagram', 'wpn', 'formats', 'events_url', 'entrance', 'seats',
+  'opening_hours', 'hours_text', 'phone', 'website', 'x', 'instagram', 'wpn', 'formats', 'events_url', 'entrance', 'seats', 'mtg_stock',
   'osm', 'checked', 'checked_by', 'source_url', 'note',
 ]);
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -641,6 +642,8 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
  *   wpn        https://locator.wizards.com/... found by hand (never read)
  *   formats    codes from FORMATS
  *   entrance   {"en": "...", "ja": "..."}; seats: a whole number
+ *   mtg_stock  "new" (new sealed Magic only) or "all" (singles too), only
+ *              when the store's own site says
  *   osm        the OSM object this row stands for ("node/123"), or "none"
  *              when no OSM object may be matched to it
  *   checked*   the day a person last checked the row (YYYY-MM-DD)
@@ -694,6 +697,7 @@ export function validateCurated(json, ctx) {
     } else if (hasLat && hasLon) err('lat/lon need pos_src: a position comes only from OpenStreetMap, through scripts/geocode-curated.mjs (or name the OSM object in osm)');
     if (c.formats !== undefined && (!Array.isArray(c.formats) || c.formats.some((f) => !FORMATS.includes(f)))) err(`formats must be a list of ${FORMATS.join(', ')}`);
     if (c.entrance !== undefined && (typeof c.entrance !== 'object' || c.entrance === null || Array.isArray(c.entrance) || Object.values(c.entrance).some((v) => typeof v !== 'string'))) err('entrance must be {"en": "...", "ja": "..."}');
+    if (c.mtg_stock !== undefined && c.mtg_stock !== 'new' && c.mtg_stock !== 'all') err('mtg_stock must be "new" or "all"');
     if (c.seats !== undefined && (!Number.isInteger(c.seats) || c.seats < 0)) err('seats must be a whole number');
     if (c.station !== undefined && typeof c.station !== 'string' && !(Array.isArray(c.station) && c.station.length === 2 && typeof c.station[0] === 'string' && (c.station[1] === null || typeof c.station[1] === 'string'))) err('station must be "name" or ["name", "English name"]');
     if (c.osm !== undefined && !(c.osm === 'none' || /^(node|way|relation)\/\d+$/.test(c.osm))) err('osm must be "node/123", "way/123", "relation/123" or "none"');
@@ -760,6 +764,7 @@ export function validateCurated(json, ctx) {
       events_url: c.events_url ?? null,
       entrance: c.entrance && Object.keys(c.entrance).length ? c.entrance : null,
       seats: c.seats ?? null,
+      mtg_stock: c.mtg_stock ?? null,
     });
   });
   return { rows, errors, warnings };
@@ -782,6 +787,14 @@ function nameRelation(cur, osm) {
   if (a.some((x) => b.some((y) => x.includes(y) || y.includes(x)))) return 'holds';
   return null;
 }
+
+/**
+ * Where only curated stores are listed (the owner, 2026-12-24: "Hide anything
+ * that doesnt have magic product"). OpenStreetMap does not say which card
+ * shops carry Magic, and these countries' stores were checked by hand.
+ */
+export const CHECKED_COUNTRIES = new Set(['JP']);
+export const isListed = (row) => row.source === 'curated' || !CHECKED_COUNTRIES.has(row.country);
 
 /**
  * The curated rows over the OSM rows. A curated row replaces the OSM row it

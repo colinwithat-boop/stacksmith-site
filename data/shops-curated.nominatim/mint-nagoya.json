@@ -1,0 +1,82 @@
+{
+ "id": "mint-nagoya",
+ "asked": [
+  {
+   "q": "愛知県名古屋市中区栄3-18-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%A0%843-18-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:00.122Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県名古屋市中区栄3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%A0%843%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:01.546Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265988693,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18224960,
+     "lat": "35.1651822",
+     "lon": "136.9064217",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.1067411924925612,
+     "addresstype": "neighbourhood",
+     "name": "栄三丁目",
+     "display_name": "栄三丁目, 栄, 中区, 名古屋市, 愛知県, 日本",
+     "address": {
+      "neighbourhood": "栄三丁目",
+      "suburb": "中区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1623961",
+      "35.1692905",
+      "136.9020674",
+      "136.9097185"
+     ]
+    },
+    {
+     "place_id": 266227191,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 321615621,
+     "lat": "35.1626609",
+     "lon": "136.9039511",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00007452582589451465,
+     "addresstype": "highway",
+     "name": "栄三丁目",
+     "display_name": "栄三丁目, 栄, 中区, 名古屋市, 愛知県, 460-8799, 日本",
+     "address": {
+      "highway": "栄三丁目",
+      "neighbourhood": "栄三丁目",
+      "suburb": "中区",
+      "city": "名古屋市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "460-8799",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1626109",
+      "35.1627109",
+      "136.9039011",
+      "136.9040011"
+     ]
+    }
+   ]
+  }
+ ]
+}

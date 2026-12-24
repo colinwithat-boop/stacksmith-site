@@ -1,0 +1,50 @@
+{
+ "id": "flat-nakatsu",
+ "asked": [
+  {
+   "q": "大阪府大阪市北区中津1-2-21",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E4%B8%AD%E6%B4%A51-2-21&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:53.211Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府大阪市北区中津1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E4%B8%AD%E6%B4%A51%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:54.573Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267528932,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16623421,
+     "lat": "34.7111677",
+     "lon": "135.4957992",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10672780117494467,
+     "addresstype": "neighbourhood",
+     "name": "中津一丁目",
+     "display_name": "中津一丁目, 北区, 大阪市, 大阪府, 日本",
+     "address": {
+      "neighbourhood": "中津一丁目",
+      "suburb": "北区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.7087083",
+      "34.7134553",
+      "135.4934674",
+      "135.4983222"
+     ]
+    }
+   ]
+  }
+ ]
+}

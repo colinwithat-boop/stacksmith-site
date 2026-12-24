@@ -1,0 +1,119 @@
+{
+ "id": "cardbox-chatan",
+ "asked": [
+  {
+   "q": "沖縄県中頭郡北谷町美浜9-8",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E7%BE%8E%E6%B5%9C9-8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:39.607Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "沖縄県中頭郡北谷町美浜",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E7%BE%8E%E6%B5%9C&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:41.165Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 233068475,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1312960246,
+     "lat": "26.3271223",
+     "lon": "127.7551292",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.053383575951781455,
+     "addresstype": "primary",
+     "name": "国体道路",
+     "display_name": "国体道路, 伊平二丁目, 浜川, 北谷町, 中頭郡, 沖縄県, 904-0120, 日本",
+     "address": {
+      "road": "国体道路",
+      "neighbourhood": "伊平二丁目",
+      "quarter": "浜川",
+      "town": "北谷町",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "904-0120",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3269012",
+      "26.3272262",
+      "127.7534945",
+      "127.7568770"
+     ]
+    },
+    {
+     "place_id": 233114206,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1324382792,
+     "lat": "26.3270952",
+     "lon": "127.7546781",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.053383575951781455,
+     "addresstype": "primary",
+     "name": "国体道路",
+     "display_name": "国体道路, 美浜三丁目, 浜川, 北谷町, 中頭郡, 沖縄県, 904-0120, 日本",
+     "address": {
+      "road": "国体道路",
+      "neighbourhood": "美浜三丁目",
+      "quarter": "浜川",
+      "town": "北谷町",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "904-0120",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3270307",
+      "26.3271556",
+      "127.7540524",
+      "127.7553036"
+     ]
+    },
+    {
+     "place_id": 233377737,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 1312960239,
+     "lat": "26.3270896",
+     "lon": "127.7538362",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.053383575951781455,
+     "addresstype": "primary",
+     "name": "国体道路",
+     "display_name": "国体道路, 美浜三丁目, 浜川, 北谷町, 中頭郡, 沖縄県, 904-0112, 日本",
+     "address": {
+      "road": "国体道路",
+      "neighbourhood": "美浜三丁目",
+      "quarter": "浜川",
+      "town": "北谷町",
+      "county": "中頭郡",
+      "province": "沖縄県",
+      "ISO3166-2-lvl4": "JP-47",
+      "postcode": "904-0112",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "26.3269556",
+      "26.3271556",
+      "127.7536525",
+      "127.7540524"
+     ]
+    }
+   ]
+  }
+ ]
+}

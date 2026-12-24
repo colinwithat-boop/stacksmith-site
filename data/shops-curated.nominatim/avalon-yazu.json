@@ -1,0 +1,19 @@
+{
+ "id": "avalon-yazu",
+ "asked": [
+  {
+   "q": "鳥取県八頭郡八頭町久能寺691-47",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%B3%A5%E5%8F%96%E7%9C%8C%E5%85%AB%E9%A0%AD%E9%83%A1%E5%85%AB%E9%A0%AD%E7%94%BA%E4%B9%85%E8%83%BD%E5%AF%BA691-47&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:18.847Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "鳥取県八頭郡八頭町久能寺",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%B3%A5%E5%8F%96%E7%9C%8C%E5%85%AB%E9%A0%AD%E9%83%A1%E5%85%AB%E9%A0%AD%E7%94%BA%E4%B9%85%E8%83%BD%E5%AF%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:20.705Z",
+   "status": 200,
+   "results": []
+  }
+ ]
+}

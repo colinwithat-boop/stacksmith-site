@@ -1,0 +1,82 @@
+{
+ "id": "hamaya-matsumoto",
+ "asked": [
+  {
+   "q": "長野県松本市双葉12-56",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E6%9D%BE%E6%9C%AC%E5%B8%82%E5%8F%8C%E8%91%8912-56&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:18.458Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "長野県松本市双葉",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E6%9D%BE%E6%9C%AC%E5%B8%82%E5%8F%8C%E8%91%89&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:20.050Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262934795,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8962042789,
+     "lat": "36.2102610",
+     "lon": "137.9644430",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13339643015182726,
+     "addresstype": "quarter",
+     "name": "双葉",
+     "display_name": "双葉, 松本市, 長野県, 390-0833, 日本",
+     "address": {
+      "quarter": "双葉",
+      "city": "松本市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "390-0833",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.2002610",
+      "36.2202610",
+      "137.9544430",
+      "137.9744430"
+     ]
+    },
+    {
+     "place_id": 263010902,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1626051710,
+     "lat": "36.2108874",
+     "lon": "137.9626107",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006309681849388902,
+     "addresstype": "highway",
+     "name": "双葉",
+     "display_name": "双葉, 南松本二丁目, 双葉, 松本市, 長野県, 390-0833, 日本",
+     "address": {
+      "highway": "双葉",
+      "neighbourhood": "南松本二丁目",
+      "quarter": "双葉",
+      "city": "松本市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "390-0833",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.2108374",
+      "36.2109374",
+      "137.9625607",
+      "137.9626607"
+     ]
+    }
+   ]
+  }
+ ]
+}

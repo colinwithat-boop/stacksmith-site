@@ -1,0 +1,51 @@
+{
+ "id": "cardplace-tsurusaki",
+ "asked": [
+  {
+   "q": "大分県大分市南鶴崎3丁目1-6",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E5%A4%A7%E5%88%86%E5%B8%82%E5%8D%97%E9%B6%B4%E5%B4%8E3%E4%B8%81%E7%9B%AE1-6&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T04:05:08.240Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大分県大分市南鶴崎3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E5%A4%A7%E5%88%86%E5%B8%82%E5%8D%97%E9%B6%B4%E5%B4%8E3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T04:05:09.838Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 269012008,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9130656893,
+     "lat": "33.2385590",
+     "lon": "131.6925470",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006300068665595,
+     "addresstype": "neighbourhood",
+     "name": "南鶴崎三丁目",
+     "display_name": "南鶴崎三丁目, 鶴崎, 大分市, 大分県, 870-8504, 日本",
+     "address": {
+      "neighbourhood": "南鶴崎三丁目",
+      "quarter": "鶴崎",
+      "city": "大分市",
+      "province": "大分県",
+      "ISO3166-2-lvl4": "JP-44",
+      "postcode": "870-8504",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.2285590",
+      "33.2485590",
+      "131.6825470",
+      "131.7025470"
+     ]
+    }
+   ]
+  }
+ ]
+}

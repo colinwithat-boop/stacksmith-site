@@ -1,0 +1,83 @@
+{
+ "id": "cardbox-nonoichi",
+ "asked": [
+  {
+   "q": "石川県野々市市上林4丁目666",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%8E%E3%80%85%E5%B8%82%E5%B8%82%E4%B8%8A%E6%9E%974%E4%B8%81%E7%9B%AE666&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:03.915Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "石川県野々市市上林4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%8E%E3%80%85%E5%B8%82%E5%B8%82%E4%B8%8A%E6%9E%974%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:05.807Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263388178,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9106741911,
+     "lat": "36.5048480",
+     "lon": "136.6056680",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08005000152590216,
+     "addresstype": "neighbourhood",
+     "name": "上林四丁目",
+     "display_name": "上林四丁目, 上林, 野々市市, 石川県, 921-8835, 日本",
+     "address": {
+      "neighbourhood": "上林四丁目",
+      "quarter": "上林",
+      "city": "野々市市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "921-8835",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.4948480",
+      "36.5148480",
+      "136.5956680",
+      "136.6156680"
+     ]
+    },
+    {
+     "place_id": 263424031,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 663914477,
+     "lat": "36.5060745",
+     "lon": "136.6072110",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00005000152590214416,
+     "addresstype": "highway",
+     "name": "上林四丁目",
+     "display_name": "上林四丁目, 新庄六丁目, 中林, 野々市市, 石川県, 921-8835, 日本",
+     "address": {
+      "highway": "上林四丁目",
+      "neighbourhood": "新庄六丁目",
+      "quarter": "中林",
+      "city": "野々市市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "921-8835",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.5060245",
+      "36.5061245",
+      "136.6071610",
+      "136.6072610"
+     ]
+    }
+   ]
+  }
+ ]
+}

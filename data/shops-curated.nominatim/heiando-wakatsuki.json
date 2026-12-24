@@ -1,0 +1,84 @@
+{
+ "id": "heiando-wakatsuki",
+ "asked": [
+  {
+   "q": "長野県長野市稲田1-14-21",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E7%A8%B2%E7%94%B01-14-21&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:36.784Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "長野県長野市稲田1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E7%A8%B2%E7%94%B01%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:38.355Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262138545,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9106379315,
+     "lat": "36.6748130",
+     "lon": "138.2175760",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.0800690798809796,
+     "addresstype": "neighbourhood",
+     "name": "稲田一丁目",
+     "display_name": "稲田一丁目, 大字若槻団地, 長野市, 長野県, 381-0045, 日本",
+     "address": {
+      "neighbourhood": "稲田一丁目",
+      "quarter": "大字若槻団地",
+      "city": "長野市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "381-0045",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6648130",
+      "36.6848130",
+      "138.2075760",
+      "138.2275760"
+     ]
+    },
+    {
+     "place_id": 260056861,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 970570532,
+     "lat": "36.6756068",
+     "lon": "138.2185542",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.0000690798809795837,
+     "addresstype": "highway",
+     "name": "稲田1丁目",
+     "display_name": "稲田1丁目, サンロード, 稲田一丁目, 大字若槻団地, 長野市, 長野県, 381-0045, 日本",
+     "address": {
+      "highway": "稲田1丁目",
+      "road": "サンロード",
+      "neighbourhood": "稲田一丁目",
+      "quarter": "大字若槻団地",
+      "city": "長野市",
+      "province": "長野県",
+      "ISO3166-2-lvl4": "JP-20",
+      "postcode": "381-0045",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6755568",
+      "36.6756568",
+      "138.2185042",
+      "138.2186042"
+     ]
+    }
+   ]
+  }
+ ]
+}

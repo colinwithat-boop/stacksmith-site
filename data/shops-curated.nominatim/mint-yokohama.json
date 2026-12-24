@@ -1,0 +1,53 @@
+{
+ "id": "mint-yokohama",
+ "asked": [
+  {
+   "q": "神奈川県横浜市西区高島2-19-12",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E9%AB%98%E5%B3%B62-19-12&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:56.788Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県横浜市西区高島2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E9%AB%98%E5%B3%B62%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:58.657Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 419201199,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 301926811,
+     "lat": "35.4625130",
+     "lon": "139.6219343",
+     "category": "highway",
+     "type": "primary",
+     "place_rank": 26,
+     "importance": 0.3492426022163027,
+     "addresstype": "primary",
+     "name": "県道80号",
+     "display_name": "県道80号, 高島二丁目, 高島, 西区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "road": "県道80号",
+      "neighbourhood": "高島二丁目",
+      "quarter": "高島",
+      "suburb": "西区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4619188",
+      "35.4631153",
+      "139.6214226",
+      "139.6224364"
+     ]
+    }
+   ]
+  }
+ ]
+}

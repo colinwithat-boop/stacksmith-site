@@ -1,0 +1,113 @@
+{
+ "id": "pitin-nishikasai",
+ "asked": [
+  {
+   "q": "東京都江戸川区西葛西6-5-14",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E8%A5%BF%E8%91%9B%E8%A5%BF6-5-14&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:39.445Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都江戸川区西葛西6丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E8%A5%BF%E8%91%9B%E8%A5%BF6%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:40.908Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265930584,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18016758,
+     "lat": "35.6633655",
+     "lon": "139.8608574",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "西葛西六丁目",
+     "display_name": "西葛西六丁目, 西葛西, 江戸川区, 東京, 日本",
+     "address": {
+      "neighbourhood": "西葛西六丁目",
+      "quarter": "西葛西",
+      "city": "江戸川区",
+      "ISO3166-2-lvl4": "JP-13",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6618046",
+      "35.6651432",
+      "139.8529969",
+      "139.8643697"
+     ]
+    },
+    {
+     "place_id": 265351460,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 600693452,
+     "lat": "35.6616959",
+     "lon": "139.8640813",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "西葛西六丁目",
+     "display_name": "西葛西六丁目, 清砂大橋通り, 西葛西七丁目, 西葛西, 江戸川区, 東京, 134-0083, 日本",
+     "address": {
+      "highway": "西葛西六丁目",
+      "road": "清砂大橋通り",
+      "neighbourhood": "西葛西七丁目",
+      "quarter": "西葛西",
+      "city": "江戸川区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "134-0083",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6616459",
+      "35.6617459",
+      "139.8640313",
+      "139.8641313"
+     ]
+    },
+    {
+     "place_id": 266131864,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 600693448,
+     "lat": "35.6615522",
+     "lon": "139.8640693",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "西葛西六丁目",
+     "display_name": "西葛西六丁目, 清砂大橋通り, 西葛西七丁目, 西葛西, 江戸川区, 東京, 134-0088, 日本",
+     "address": {
+      "highway": "西葛西六丁目",
+      "road": "清砂大橋通り",
+      "neighbourhood": "西葛西七丁目",
+      "quarter": "西葛西",
+      "city": "江戸川区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "134-0088",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6615022",
+      "35.6616022",
+      "139.8640193",
+      "139.8641193"
+     ]
+    }
+   ]
+  }
+ ]
+}

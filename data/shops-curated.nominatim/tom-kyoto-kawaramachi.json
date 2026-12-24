@@ -1,0 +1,53 @@
+{
+ "id": "tom-kyoto-kawaramachi",
+ "asked": [
+  {
+   "q": "京都府京都市中京区紙屋町356番2",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E7%B4%99%E5%B1%8B%E7%94%BA356%E7%95%AA2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:46.722Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "京都府京都市中京区紙屋町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E7%B4%99%E5%B1%8B%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:48.264Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266738229,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2503730838,
+     "lat": "35.0125769",
+     "lon": "135.7688755",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00007531471732657385,
+     "addresstype": "highway",
+     "name": "京都市役所前",
+     "display_name": "京都市役所前, 河原町通, 一之船入町, 中京区, 京都市, 京都府, 604-0924, 日本",
+     "address": {
+      "highway": "京都市役所前",
+      "road": "河原町通",
+      "neighbourhood": "一之船入町",
+      "suburb": "中京区",
+      "city": "京都市",
+      "province": "京都府",
+      "ISO3166-2-lvl4": "JP-26",
+      "postcode": "604-0924",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0125269",
+      "35.0126269",
+      "135.7688255",
+      "135.7689255"
+     ]
+    }
+   ]
+  }
+ ]
+}

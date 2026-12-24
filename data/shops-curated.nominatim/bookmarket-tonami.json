@@ -1,0 +1,114 @@
+{
+ "id": "bookmarket-tonami",
+ "asked": [
+  {
+   "q": "富山県砺波市太郎丸584",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%A0%BA%E6%B3%A2%E5%B8%82%E5%A4%AA%E9%83%8E%E4%B8%B8584&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:00.398Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "富山県砺波市太郎丸",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%A0%BA%E6%B3%A2%E5%B8%82%E5%A4%AA%E9%83%8E%E4%B8%B8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:02.044Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 259383692,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8727402374,
+     "lat": "36.6255020",
+     "lon": "136.9597730",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08005233615625236,
+     "addresstype": "neighbourhood",
+     "name": "太郎丸",
+     "display_name": "太郎丸, 砺波市, 富山県, 939-1363, 日本",
+     "address": {
+      "neighbourhood": "太郎丸",
+      "city": "砺波市",
+      "province": "富山県",
+      "ISO3166-2-lvl4": "JP-16",
+      "postcode": "939-1363",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6155020",
+      "36.6355020",
+      "136.9497730",
+      "136.9697730"
+     ]
+    },
+    {
+     "place_id": 262700487,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8098851964,
+     "lat": "36.6275707",
+     "lon": "136.9577236",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00005233615625233871,
+     "addresstype": "highway",
+     "name": "太郎丸",
+     "display_name": "太郎丸, 国道359号, 豊町二丁目, 砺波市, 富山県, 939-1399, 日本",
+     "address": {
+      "highway": "太郎丸",
+      "road": "国道359号",
+      "neighbourhood": "豊町二丁目",
+      "city": "砺波市",
+      "province": "富山県",
+      "ISO3166-2-lvl4": "JP-16",
+      "postcode": "939-1399",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6275207",
+      "36.6276207",
+      "136.9576736",
+      "136.9577736"
+     ]
+    },
+    {
+     "place_id": 262782290,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5237894453,
+     "lat": "36.6276428",
+     "lon": "136.9578126",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00005233615625233871,
+     "addresstype": "highway",
+     "name": "太郎丸",
+     "display_name": "太郎丸, 国道156号, 五郎丸, 砺波市, 富山県, 939-1327, 日本",
+     "address": {
+      "highway": "太郎丸",
+      "road": "国道156号",
+      "neighbourhood": "五郎丸",
+      "city": "砺波市",
+      "province": "富山県",
+      "ISO3166-2-lvl4": "JP-16",
+      "postcode": "939-1327",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6275928",
+      "36.6276928",
+      "136.9577626",
+      "136.9578626"
+     ]
+    }
+   ]
+  }
+ ]
+}

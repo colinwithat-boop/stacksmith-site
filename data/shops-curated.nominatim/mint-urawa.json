@@ -1,0 +1,52 @@
+{
+ "id": "mint-urawa",
+ "asked": [
+  {
+   "q": "埼玉県さいたま市浦和区高砂3-7-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E9%AB%98%E7%A0%823-7-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:19.509Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県さいたま市浦和区高砂3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E9%AB%98%E7%A0%823%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:20.900Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265417958,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 20501416,
+     "lat": "35.8571534",
+     "lon": "139.6492608",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10673556038757913,
+     "addresstype": "neighbourhood",
+     "name": "高砂三丁目",
+     "display_name": "高砂三丁目, 高砂, 浦和区, さいたま市, 埼玉県, 330-0063, 日本",
+     "address": {
+      "neighbourhood": "高砂三丁目",
+      "quarter": "高砂",
+      "suburb": "浦和区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "330-0063",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8544442",
+      "35.8591249",
+      "139.6470591",
+      "139.6530804"
+     ]
+    }
+   ]
+  }
+ ]
+}

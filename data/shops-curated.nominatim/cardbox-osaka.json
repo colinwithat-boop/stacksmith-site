@@ -1,0 +1,51 @@
+{
+ "id": "cardbox-osaka",
+ "asked": [
+  {
+   "q": "大阪府大阪市北区梅田2丁目4-9",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B02%E4%B8%81%E7%9B%AE4-9&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:06.596Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府大阪市北区梅田2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B02%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:07.961Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268197719,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16623587,
+     "lat": "34.6985409",
+     "lon": "135.4938377",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10672780117494467,
+     "addresstype": "neighbourhood",
+     "name": "梅田二丁目",
+     "display_name": "梅田二丁目, 北区, 大阪市, 大阪府, 530-8281, 日本",
+     "address": {
+      "neighbourhood": "梅田二丁目",
+      "suburb": "北区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "530-8281",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6967154",
+      "34.7005176",
+      "135.4898903",
+      "135.4956508"
+     ]
+    }
+   ]
+  }
+ ]
+}

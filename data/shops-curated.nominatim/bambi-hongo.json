@@ -1,0 +1,82 @@
+{
+ "id": "bambi-hongo",
+ "asked": [
+  {
+   "q": "富山県富山市本郷新16-8",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AF%8C%E5%B1%B1%E7%9C%8C%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%9C%AC%E9%83%B7%E6%96%B016-8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:31.188Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "富山県富山市本郷新",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AF%8C%E5%B1%B1%E7%9C%8C%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%9C%AC%E9%83%B7%E6%96%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:32.839Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 260762593,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8419927392,
+     "lat": "36.6697057",
+     "lon": "137.2298466",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006314259555959,
+     "addresstype": "neighbourhood",
+     "name": "本郷新",
+     "display_name": "本郷新, 富山市, 富山県, 939-8045, 日本",
+     "address": {
+      "neighbourhood": "本郷新",
+      "city": "富山市",
+      "province": "富山県",
+      "ISO3166-2-lvl4": "JP-16",
+      "postcode": "939-8045",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6597057",
+      "36.6797057",
+      "137.2198466",
+      "137.2398466"
+     ]
+    },
+    {
+     "place_id": 261927805,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 925444580,
+     "lat": "36.6681386",
+     "lon": "137.2301084",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006314259555957911,
+     "addresstype": "highway",
+     "name": "本郷新",
+     "display_name": "本郷新, 三室荒屋富山線, 本郷新, 富山市, 富山県, 939-8630, 日本",
+     "address": {
+      "highway": "本郷新",
+      "road": "三室荒屋富山線",
+      "neighbourhood": "本郷新",
+      "city": "富山市",
+      "province": "富山県",
+      "ISO3166-2-lvl4": "JP-16",
+      "postcode": "939-8630",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.6680886",
+      "36.6681886",
+      "137.2300584",
+      "137.2301584"
+     ]
+    }
+   ]
+  }
+ ]
+}

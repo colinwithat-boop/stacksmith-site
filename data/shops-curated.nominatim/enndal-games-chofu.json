@@ -1,0 +1,49 @@
+{
+ "id": "enndal-games-chofu",
+ "asked": [
+  {
+   "q": "東京都調布市小島町2-56-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%AA%BF%E5%B8%83%E5%B8%82%E5%B0%8F%E5%B3%B6%E7%94%BA2-56-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:11.856Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都調布市小島町2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%AA%BF%E5%B8%83%E5%B8%82%E5%B0%8F%E5%B3%B6%E7%94%BA2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:13.936Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 432004498,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 21847831,
+     "lat": "35.6514906",
+     "lon": "139.5403825",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "小島町二丁目",
+     "display_name": "小島町二丁目, 小島町, 調布市, 東京, 日本",
+     "address": {
+      "neighbourhood": "小島町二丁目",
+      "quarter": "小島町",
+      "city": "調布市",
+      "ISO3166-2-lvl4": "JP-13",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6486238",
+      "35.6537745",
+      "139.5369297",
+      "139.5435454"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "hobbystation-omiya",
+ "asked": [
+  {
+   "q": "埼玉県さいたま市大宮区宮町1-60",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E5%AE%AE%E7%94%BA1-60&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:21.482Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "埼玉県さいたま市大宮区宮町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E5%AE%AE%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:23.145Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265855307,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 292288984,
+     "lat": "35.9213319",
+     "lon": "139.6303385",
+     "category": "tourism",
+     "type": "museum",
+     "place_rank": 30,
+     "importance": 0.29892160108322774,
+     "addresstype": "tourism",
+     "name": "埼玉県立歴史と民族の博物館",
+     "display_name": "埼玉県立歴史と民族の博物館, 高鼻町四丁目, 大宮区, さいたま市, 埼玉県, 330-0801, 日本",
+     "address": {
+      "tourism": "埼玉県立歴史と民族の博物館",
+      "neighbourhood": "高鼻町四丁目",
+      "suburb": "大宮区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "330-0801",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9208183",
+      "35.9218404",
+      "139.6293510",
+      "139.6306429"
+     ]
+    },
+    {
+     "place_id": 265779845,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 201074029,
+     "lat": "35.8942838",
+     "lon": "139.6117225",
+     "category": "amenity",
+     "type": "school",
+     "place_rank": 30,
+     "importance": 0.23648094285300414,
+     "addresstype": "amenity",
+     "name": "埼玉県立いずみ高等学校",
+     "display_name": "埼玉県立いずみ高等学校, 小村田通り, 円阿弥七丁目, 円阿弥, 中央区, さいたま市, 埼玉県, 331-0853, 日本",
+     "address": {
+      "amenity": "埼玉県立いずみ高等学校",
+      "road": "小村田通り",
+      "neighbourhood": "円阿弥七丁目",
+      "quarter": "円阿弥",
+      "suburb": "中央区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "331-0853",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.8927745",
+      "35.8958941",
+      "139.6090195",
+      "139.6136006"
+     ]
+    },
+    {
+     "place_id": 265704736,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 97209893,
+     "lat": "35.9195420",
+     "lon": "139.6278902",
+     "category": "amenity",
+     "type": "place_of_worship",
+     "place_rank": 30,
+     "importance": 0.13618373728802152,
+     "addresstype": "amenity",
+     "name": "埼玉縣護國神社",
+     "display_name": "埼玉縣護國神社, 高鼻町三丁目, 大宮区, さいたま市, 埼玉県, 330-0801, 日本",
+     "address": {
+      "amenity": "埼玉縣護國神社",
+      "neighbourhood": "高鼻町三丁目",
+      "suburb": "大宮区",
+      "city": "さいたま市",
+      "province": "埼玉県",
+      "ISO3166-2-lvl4": "JP-11",
+      "postcode": "330-0801",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.9192913",
+      "35.9198482",
+      "139.6275913",
+      "139.6282345"
+     ]
+    }
+   ]
+  }
+ ]
+}

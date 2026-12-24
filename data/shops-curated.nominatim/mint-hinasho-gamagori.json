@@ -1,0 +1,50 @@
+{
+ "id": "mint-hinasho-gamagori",
+ "asked": [
+  {
+   "q": "愛知県蒲郡市中央本町3-8",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%92%B2%E9%83%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E6%9C%AC%E7%94%BA3-8&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:29.713Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県蒲郡市中央本町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%92%B2%E9%83%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E6%9C%AC%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:31.190Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264023938,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8431994309,
+     "lat": "34.8293178",
+     "lon": "137.2266220",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13338971007858394,
+     "addresstype": "quarter",
+     "name": "中央本町",
+     "display_name": "中央本町, 蒲郡市, 愛知県, 443-0057, 日本",
+     "address": {
+      "quarter": "中央本町",
+      "city": "蒲郡市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "443-0057",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.8193178",
+      "34.8393178",
+      "137.2166220",
+      "137.2366220"
+     ]
+    }
+   ]
+  }
+ ]
+}

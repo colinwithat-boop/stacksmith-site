@@ -1,0 +1,88 @@
+{
+ "id": "mint-fukuoka",
+ "asked": [
+  {
+   "q": "福岡県福岡市中央区大名1丁目10-29",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1%E4%B8%81%E7%9B%AE10-29&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:09.596Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "福岡県福岡市中央区大名1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:11.161Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 269279333,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1423781531,
+     "lat": "33.5873941",
+     "lon": "130.3898592",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "office",
+     "name": "福岡県福岡労働福祉事務所",
+     "display_name": "福岡県福岡労働福祉事務所, 新雁林町通り, 赤坂一丁目, 天神, 中央区, 福岡市, 福岡県, 810-0041, 日本",
+     "address": {
+      "office": "福岡県福岡労働福祉事務所",
+      "road": "新雁林町通り",
+      "neighbourhood": "赤坂一丁目",
+      "quarter": "天神",
+      "suburb": "中央区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "810-0041",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5873441",
+      "33.5874441",
+      "130.3898092",
+      "130.3899092"
+     ]
+    },
+    {
+     "place_id": 268764085,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1423781534,
+     "lat": "33.5873413",
+     "lon": "130.3896296",
+     "category": "office",
+     "type": "government",
+     "place_rank": 30,
+     "importance": 0.00007194552529178329,
+     "addresstype": "office",
+     "name": "福岡県福岡農林事務所",
+     "display_name": "福岡県福岡農林事務所, 新雁林町通り, 赤坂一丁目, 天神, 中央区, 福岡市, 福岡県, 810-0041, 日本",
+     "address": {
+      "office": "福岡県福岡農林事務所",
+      "road": "新雁林町通り",
+      "neighbourhood": "赤坂一丁目",
+      "quarter": "天神",
+      "suburb": "中央区",
+      "city": "福岡市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "810-0041",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.5872913",
+      "33.5873913",
+      "130.3895796",
+      "130.3896796"
+     ]
+    }
+   ]
+  }
+ ]
+}

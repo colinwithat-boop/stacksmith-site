@@ -1,0 +1,119 @@
+{
+ "id": "single-star-sendai",
+ "asked": [
+  {
+   "q": "宮城県仙台市青葉区中央二丁目1-30",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%AD%E5%A4%AE%E4%BA%8C%E4%B8%81%E7%9B%AE1-30&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:44.595Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "宮城県仙台市青葉区中央2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%AD%E5%A4%AE2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:46.450Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261194127,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 19194605,
+     "lat": "38.2616284",
+     "lon": "140.8767951",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10673661326009,
+     "addresstype": "neighbourhood",
+     "name": "中央二丁目",
+     "display_name": "中央二丁目, 中央, 青葉区, 仙台市, 宮城県, 日本",
+     "address": {
+      "neighbourhood": "中央二丁目",
+      "quarter": "中央",
+      "suburb": "青葉区",
+      "city": "仙台市",
+      "province": "宮城県",
+      "ISO3166-2-lvl4": "JP-04",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "38.2601611",
+      "38.2630085",
+      "140.8735127",
+      "140.8792997"
+     ]
+    },
+    {
+     "place_id": 267778590,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 460478017,
+     "lat": "38.2630609",
+     "lon": "140.8779572",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006994659342331606,
+     "addresstype": "highway",
+     "name": "中央2丁目",
+     "display_name": "中央2丁目, 広瀬通, 本町二丁目, 本町, 青葉区, 仙台市, 宮城県, 980-0014, 日本",
+     "address": {
+      "highway": "中央2丁目",
+      "road": "広瀬通",
+      "neighbourhood": "本町二丁目",
+      "quarter": "本町",
+      "suburb": "青葉区",
+      "city": "仙台市",
+      "province": "宮城県",
+      "ISO3166-2-lvl4": "JP-04",
+      "postcode": "980-0014",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "38.2630109",
+      "38.2631109",
+      "140.8779072",
+      "140.8780072"
+     ]
+    },
+    {
+     "place_id": 261232366,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1201448523,
+     "lat": "38.2630708",
+     "lon": "140.8781198",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006994659342331606,
+     "addresstype": "highway",
+     "name": "中央2丁目",
+     "display_name": "中央2丁目, 愛宕上杉通, 本町一丁目, 本町, 青葉区, 仙台市, 宮城県, 980-8550, 日本",
+     "address": {
+      "highway": "中央2丁目",
+      "road": "愛宕上杉通",
+      "neighbourhood": "本町一丁目",
+      "quarter": "本町",
+      "suburb": "青葉区",
+      "city": "仙台市",
+      "province": "宮城県",
+      "ISO3166-2-lvl4": "JP-04",
+      "postcode": "980-8550",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "38.2630208",
+      "38.2631208",
+      "140.8780698",
+      "140.8781698"
+     ]
+    }
+   ]
+  }
+ ]
+}

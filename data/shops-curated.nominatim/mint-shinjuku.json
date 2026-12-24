@@ -1,0 +1,109 @@
+{
+ "id": "mint-shinjuku",
+ "asked": [
+  {
+   "q": "東京都新宿区新宿3-1-26",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-1-26&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:15.889Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265429142,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 12356925152,
+     "lat": "35.6900306",
+     "lon": "139.7057853",
+     "category": "shop",
+     "type": "clothes",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "shop",
+     "name": "アリス　アンド　ザ　パイレーツ",
+     "display_name": "アリス　アンド　ザ　パイレーツ, 26, 新宿三丁目, 新宿, 新宿区, 東京, 160-0022, 日本",
+     "address": {
+      "shop": "アリス　アンド　ザ　パイレーツ",
+      "house_number": "26",
+      "administrative": "新宿三丁目",
+      "quarter": "新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0022",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6899806",
+      "35.6900806",
+      "139.7057353",
+      "139.7058353"
+     ]
+    },
+    {
+     "place_id": 265517751,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5899710060,
+     "lat": "35.6900843",
+     "lon": "139.7061060",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "shop",
+     "name": "アニメイトカフェショップ",
+     "display_name": "アニメイトカフェショップ, 26, 新宿三丁目, 新宿, 新宿区, 東京, 160-0022, 日本",
+     "address": {
+      "shop": "アニメイトカフェショップ",
+      "house_number": "26",
+      "administrative": "新宿三丁目",
+      "quarter": "新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0022",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6900343",
+      "35.6901343",
+      "139.7060560",
+      "139.7061560"
+     ]
+    },
+    {
+     "place_id": 262106573,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 12620486604,
+     "lat": "35.6900942",
+     "lon": "139.7057755",
+     "category": "shop",
+     "type": "electronics",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "shop",
+     "name": "駿河屋",
+     "display_name": "駿河屋, 26, 新宿三丁目, 新宿, 新宿区, 東京, 160-0022, 日本",
+     "address": {
+      "shop": "駿河屋",
+      "house_number": "26",
+      "administrative": "新宿三丁目",
+      "quarter": "新宿",
+      "city": "新宿区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "160-0022",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6900442",
+      "35.6901442",
+      "139.7057255",
+      "139.7058255"
+     ]
+    }
+   ]
+  }
+ ]
+}

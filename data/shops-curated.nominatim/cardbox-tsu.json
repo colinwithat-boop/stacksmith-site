@@ -1,0 +1,50 @@
+{
+ "id": "cardbox-tsu",
+ "asked": [
+  {
+   "q": "三重県津市一身田上津部田115-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E6%B4%A5%E5%B8%82%E4%B8%80%E8%BA%AB%E7%94%B0%E4%B8%8A%E6%B4%A5%E9%83%A8%E7%94%B0115-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:57.735Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "三重県津市一身田上津部田",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E6%B4%A5%E5%B8%82%E4%B8%80%E8%BA%AB%E7%94%B0%E4%B8%8A%E6%B4%A5%E9%83%A8%E7%94%B0&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:59.641Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 263708149,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9113068827,
+     "lat": "34.7465800",
+     "lon": "136.4989900",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.1333947653925383,
+     "addresstype": "quarter",
+     "name": "一身田上津部田",
+     "display_name": "一身田上津部田, 津市, 三重県, 514-0061, 日本",
+     "address": {
+      "quarter": "一身田上津部田",
+      "city": "津市",
+      "province": "三重県",
+      "ISO3166-2-lvl4": "JP-24",
+      "postcode": "514-0061",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.7365800",
+      "34.7565800",
+      "136.4889900",
+      "136.5089900"
+     ]
+    }
+   ]
+  }
+ ]
+}

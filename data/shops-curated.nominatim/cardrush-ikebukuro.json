@@ -1,0 +1,82 @@
+{
+ "id": "cardrush-ikebukuro",
+ "asked": [
+  {
+   "q": "東京都豊島区東池袋1-13-10",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%9D%B1%E6%B1%A0%E8%A2%8B1-13-10&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:08:41.510Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都豊島区東池袋1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%9D%B1%E6%B1%A0%E8%A2%8B1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:31.884Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266942736,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18672897,
+     "lat": "35.7311554",
+     "lon": "139.7149383",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "東池袋一丁目",
+     "display_name": "東池袋一丁目, 東池袋, 豊島区, 東京, 170-0013, 日本",
+     "address": {
+      "neighbourhood": "東池袋一丁目",
+      "quarter": "東池袋",
+      "city": "豊島区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "170-0013",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7271783",
+      "35.7344589",
+      "139.7121385",
+      "139.7172763"
+     ]
+    },
+    {
+     "place_id": 264025557,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2233880408,
+     "lat": "35.7277680",
+     "lon": "139.7160081",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "highway",
+     "name": "東池袋一丁目",
+     "display_name": "東池袋一丁目, グリーン大通り, 南池袋二丁目, 南池袋, 豊島区, 東京, 171-0022, 日本",
+     "address": {
+      "highway": "東池袋一丁目",
+      "road": "グリーン大通り",
+      "neighbourhood": "南池袋二丁目",
+      "quarter": "南池袋",
+      "city": "豊島区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "171-0022",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.7277180",
+      "35.7278180",
+      "139.7159581",
+      "139.7160581"
+     ]
+    }
+   ]
+  }
+ ]
+}

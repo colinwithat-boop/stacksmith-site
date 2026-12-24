@@ -35,6 +35,7 @@ import { inflateRawSync } from 'node:zlib';
 import {
   COL,
   countByCountry,
+  isListed,
   mergeShops,
   osmRow,
   overpassProblem,
@@ -181,6 +182,8 @@ const merged = mergeShops(
   osmRows.filter((r) => r.tz),
   curated.rows,
 );
+const unchecked = merged.rows.filter((r) => !isListed(r));
+merged.rows = merged.rows.filter(isListed);
 for (const w of merged.warnings) console.warn(`::warning::${w}`);
 const zoneless = merged.rows.filter((r) => !r.tz);
 if (zoneless.length) {
@@ -211,6 +214,7 @@ console.log(
   [
     `Wrote ${path.relative(ROOT, OUT)}: ${rows.length} stores (${osmRows.length - noTz.length} from OSM, ${curated.rows.length} curated, ${merged.matches.length} of them matched to an OSM object), ${(text.length / 1e6).toFixed(2)} MB, updated ${file.updated}${file.updated !== TODAY ? ' (unchanged)' : ''}.`,
     `Left out: ${leftOut} OSM objects (bridge and poker clubs, mahjong, casinos, no name), ${noTz.length} with no time zone${noTz.length ? ` (${noTz.slice(0, 5).map((r) => r.id).join(', ')})` : ''}.`,
+    `Not listed: ${unchecked.length} OSM stores in Japan nobody has checked for Magic.`,
     `Hours: ${withHours} stores give opening_hours, ${parsed} of them normalized (${withHours - parsed} kept as the raw string only).`,
     `Japan: ${jp.length} stores, ${jp.filter((r) => r.station).length} with a station within 1 km, ${jp.filter((r) => r.tcg).length} that say trading cards.`,
     `By country: ${countByCountry(rows)

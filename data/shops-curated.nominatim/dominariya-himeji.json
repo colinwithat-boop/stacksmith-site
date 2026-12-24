@@ -1,0 +1,50 @@
+{
+ "id": "dominariya-himeji",
+ "asked": [
+  {
+   "q": "兵庫県姫路市本町239",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%A7%AB%E8%B7%AF%E5%B8%82%E6%9C%AC%E7%94%BA239&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:12.583Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "兵庫県姫路市本町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%A7%AB%E8%B7%AF%E5%B8%82%E6%9C%AC%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:14.225Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267284946,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 2449077911,
+     "lat": "34.8380847",
+     "lon": "134.6940370",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.13339647135118637,
+     "addresstype": "quarter",
+     "name": "本町",
+     "display_name": "本町, 姫路市, 兵庫県, 670-0012, 日本",
+     "address": {
+      "quarter": "本町",
+      "city": "姫路市",
+      "province": "兵庫県",
+      "ISO3166-2-lvl4": "JP-28",
+      "postcode": "670-0012",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.8280847",
+      "34.8480847",
+      "134.6840370",
+      "134.7040370"
+     ]
+    }
+   ]
+  }
+ ]
+}

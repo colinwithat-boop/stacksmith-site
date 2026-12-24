@@ -1,0 +1,120 @@
+{
+ "id": "chikutaku-house-muroran",
+ "asked": [
+  {
+   "q": "北海道室蘭市中島町3-17-7",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AE%A4%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B3%B6%E7%94%BA3-17-7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:07.935Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "北海道室蘭市中島町3丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AE%A4%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B3%B6%E7%94%BA3%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:09.940Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 271905841,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8386461054,
+     "lat": "42.3502437",
+     "lon": "141.0240805",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.2681408123538118,
+     "addresstype": "neighbourhood",
+     "name": "中島町三丁目",
+     "display_name": "中島町三丁目, 室蘭市, 胆振総合振興局, 北海道, 北海道地方, 050-0074, 日本",
+     "address": {
+      "neighbourhood": "中島町三丁目",
+      "city": "室蘭市",
+      "subprovince": "胆振総合振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "050-0074",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "42.3402437",
+      "42.3602437",
+      "141.0140805",
+      "141.0340805"
+     ]
+    },
+    {
+     "place_id": 270825172,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 795686313,
+     "lat": "42.3517560",
+     "lon": "141.0216652",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.000058978408483970665,
+     "addresstype": "highway",
+     "name": "中島町3丁目",
+     "display_name": "中島町3丁目, 東室蘭停車場線, 中島町三丁目, 室蘭市, 胆振総合振興局, 北海道, 北海道地方, 050-0074, 日本",
+     "address": {
+      "highway": "中島町3丁目",
+      "road": "東室蘭停車場線",
+      "neighbourhood": "中島町三丁目",
+      "city": "室蘭市",
+      "subprovince": "胆振総合振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "050-0074",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "42.3517060",
+      "42.3518060",
+      "141.0216152",
+      "141.0217152"
+     ]
+    },
+    {
+     "place_id": 271841261,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 3582445698,
+     "lat": "42.3527066",
+     "lon": "141.0214655",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.000058978408483970665,
+     "addresstype": "highway",
+     "name": "中島町3丁目",
+     "display_name": "中島町3丁目, 中島公園通, 中島町二丁目, 室蘭市, 胆振総合振興局, 北海道, 北海道地方, 050-0074, 日本",
+     "address": {
+      "highway": "中島町3丁目",
+      "road": "中島公園通",
+      "neighbourhood": "中島町二丁目",
+      "city": "室蘭市",
+      "subprovince": "胆振総合振興局",
+      "province": "北海道",
+      "ISO3166-2-lvl4": "JP-01",
+      "region": "北海道地方",
+      "postcode": "050-0074",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "42.3526566",
+      "42.3527566",
+      "141.0214155",
+      "141.0215155"
+     ]
+    }
+   ]
+  }
+ ]
+}

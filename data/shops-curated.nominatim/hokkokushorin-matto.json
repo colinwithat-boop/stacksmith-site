@@ -1,0 +1,50 @@
+{
+ "id": "hokkokushorin-matto",
+ "asked": [
+  {
+   "q": "石川県白山市幸明町180-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%99%BD%E5%B1%B1%E5%B8%82%E5%B9%B8%E6%98%8E%E7%94%BA180-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:53.448Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "石川県白山市幸明町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%99%BD%E5%B1%B1%E5%B8%82%E5%B9%B8%E6%98%8E%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:55.233Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262989736,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9109589717,
+     "lat": "36.5159890",
+     "lon": "136.5780220",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.1333833348592355,
+     "addresstype": "quarter",
+     "name": "幸明町",
+     "display_name": "幸明町, 白山市, 石川県, 924-0817, 日本",
+     "address": {
+      "quarter": "幸明町",
+      "city": "白山市",
+      "province": "石川県",
+      "ISO3166-2-lvl4": "JP-17",
+      "postcode": "924-0817",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "36.5059890",
+      "36.5259890",
+      "136.5680220",
+      "136.5880220"
+     ]
+    }
+   ]
+  }
+ ]
+}

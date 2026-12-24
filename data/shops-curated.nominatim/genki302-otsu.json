@@ -1,0 +1,116 @@
+{
+ "id": "genki302-otsu",
+ "asked": [
+  {
+   "q": "滋賀県大津市今堅田2-40-25",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%BB%8B%E8%B3%80%E7%9C%8C%E5%A4%A7%E6%B4%A5%E5%B8%82%E4%BB%8A%E5%A0%85%E7%94%B02-40-25&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:38.869Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "滋賀県大津市今堅田2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%BB%8B%E8%B3%80%E7%9C%8C%E5%A4%A7%E6%B4%A5%E5%B8%82%E4%BB%8A%E5%A0%85%E7%94%B02%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:40.913Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267391052,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9114087646,
+     "lat": "35.1225930",
+     "lon": "135.9219250",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006324177920192,
+     "addresstype": "neighbourhood",
+     "name": "今堅田二丁目",
+     "display_name": "今堅田二丁目, 堅田, 大津市, 滋賀県, 520-0299, 日本",
+     "address": {
+      "neighbourhood": "今堅田二丁目",
+      "quarter": "堅田",
+      "city": "大津市",
+      "province": "滋賀県",
+      "ISO3166-2-lvl4": "JP-25",
+      "postcode": "520-0299",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1125930",
+      "35.1325930",
+      "135.9119250",
+      "135.9319250"
+     ]
+    },
+    {
+     "place_id": 266389352,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 9192301522,
+     "lat": "35.1226087",
+     "lon": "135.9210693",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00006324177920190765,
+     "addresstype": "highway",
+     "name": "今堅田二丁目",
+     "display_name": "今堅田二丁目, 国道477号, 今堅田二丁目, 堅田, 大津市, 滋賀県, 520-0299, 日本",
+     "address": {
+      "highway": "今堅田二丁目",
+      "road": "国道477号",
+      "neighbourhood": "今堅田二丁目",
+      "quarter": "堅田",
+      "city": "大津市",
+      "province": "滋賀県",
+      "ISO3166-2-lvl4": "JP-25",
+      "postcode": "520-0299",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1225587",
+      "35.1226587",
+      "135.9210193",
+      "135.9211193"
+     ]
+    },
+    {
+     "place_id": 266782000,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1353572576,
+     "lat": "35.1228758",
+     "lon": "135.9213481",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006324177920190765,
+     "addresstype": "highway",
+     "name": "今堅田二丁目",
+     "display_name": "今堅田二丁目, 堅田, 大津市, 滋賀県, 520-0299, 日本",
+     "address": {
+      "highway": "今堅田二丁目",
+      "neighbourhood": "今堅田二丁目",
+      "quarter": "堅田",
+      "city": "大津市",
+      "province": "滋賀県",
+      "ISO3166-2-lvl4": "JP-25",
+      "postcode": "520-0299",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1228258",
+      "35.1229258",
+      "135.9212981",
+      "135.9213981"
+     ]
+    }
+   ]
+  }
+ ]
+}

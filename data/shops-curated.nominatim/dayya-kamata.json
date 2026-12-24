@@ -1,0 +1,114 @@
+{
+ "id": "dayya-kamata",
+ "asked": [
+  {
+   "q": "東京都大田区西蒲田7丁目4-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A4%A7%E7%94%B0%E5%8C%BA%E8%A5%BF%E8%92%B2%E7%94%B07%E4%B8%81%E7%9B%AE4-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:42.954Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "東京都大田区西蒲田7丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A4%A7%E7%94%B0%E5%8C%BA%E8%A5%BF%E8%92%B2%E7%94%B07%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:13:13.443Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 261823825,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18019821,
+     "lat": "35.5629644",
+     "lon": "139.7128102",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10675260166323336,
+     "addresstype": "neighbourhood",
+     "name": "西蒲田七丁目",
+     "display_name": "西蒲田七丁目, 西蒲田, 大田区, 東京, 144-0051, 日本",
+     "address": {
+      "neighbourhood": "西蒲田七丁目",
+      "quarter": "西蒲田",
+      "city": "大田区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "144-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5613963",
+      "35.5646737",
+      "139.7084288",
+      "139.7167035"
+     ]
+    },
+    {
+     "place_id": 262433716,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 13190051886,
+     "lat": "35.5644115",
+     "lon": "139.7114218",
+     "category": "amenity",
+     "type": "bicycle_rental",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "amenity",
+     "name": "西蒲田7丁目",
+     "display_name": "西蒲田7丁目, 多摩堤通り, 西蒲田七丁目, 西蒲田, 大田区, 東京, 144-0051, 日本",
+     "address": {
+      "amenity": "西蒲田7丁目",
+      "road": "多摩堤通り",
+      "neighbourhood": "西蒲田七丁目",
+      "quarter": "西蒲田",
+      "city": "大田区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "144-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5643615",
+      "35.5644615",
+      "139.7113718",
+      "139.7114718"
+     ]
+    },
+    {
+     "place_id": 262433171,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 1145457664,
+     "lat": "35.5627133",
+     "lon": "139.7104167",
+     "category": "junction",
+     "type": "yes",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "junction",
+     "name": "西蒲田七丁目",
+     "display_name": "西蒲田七丁目, 補助第37号線, 西蒲田七丁目, 西蒲田, 大田区, 東京, 144-0051, 日本",
+     "address": {
+      "junction": "西蒲田七丁目",
+      "road": "補助第37号線",
+      "neighbourhood": "西蒲田七丁目",
+      "quarter": "西蒲田",
+      "city": "大田区",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "144-0051",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5626633",
+      "35.5627633",
+      "139.7103667",
+      "139.7104667"
+     ]
+    }
+   ]
+  }
+ ]
+}

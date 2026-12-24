@@ -1,0 +1,80 @@
+{
+ "id": "hobibi-toyota",
+ "asked": [
+  {
+   "q": "愛知県豊田市西町5-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E8%A5%BF%E7%94%BA5-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:27.758Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "愛知県豊田市西町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E8%A5%BF%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:29.663Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 266710750,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5902147787,
+     "lat": "35.1344090",
+     "lon": "137.3146391",
+     "category": "place",
+     "type": "hamlet",
+     "place_rank": 20,
+     "importance": 0.1333833348592355,
+     "addresstype": "hamlet",
+     "name": "西町",
+     "display_name": "西町, 豊田市, 愛知県, 471-8501, 日本",
+     "address": {
+      "hamlet": "西町",
+      "city": "豊田市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "471-8501",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.1144090",
+      "35.1544090",
+      "137.2946391",
+      "137.3346391"
+     ]
+    },
+    {
+     "place_id": 266837013,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5919129037,
+     "lat": "35.0853998",
+     "lon": "137.1565148",
+     "category": "place",
+     "type": "quarter",
+     "place_rank": 20,
+     "importance": 0.1333833348592355,
+     "addresstype": "quarter",
+     "name": "西町",
+     "display_name": "西町, 豊田市, 愛知県, 471-8501, 日本",
+     "address": {
+      "quarter": "西町",
+      "city": "豊田市",
+      "province": "愛知県",
+      "ISO3166-2-lvl4": "JP-23",
+      "postcode": "471-8501",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.0753998",
+      "35.0953998",
+      "137.1465148",
+      "137.1665148"
+     ]
+    }
+   ]
+  }
+ ]
+}

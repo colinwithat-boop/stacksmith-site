@@ -1,0 +1,83 @@
+{
+ "id": "hobbystation-shonan-fujisawa",
+ "asked": [
+  {
+   "q": "神奈川県藤沢市南藤沢22-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%97%A4%E6%B2%A2%E5%B8%82%E5%8D%97%E8%97%A4%E6%B2%A222-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:18.059Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県藤沢市南藤沢",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%97%A4%E6%B2%A2%E5%B8%82%E5%8D%97%E8%97%A4%E6%B2%A2&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:19.486Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262707879,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8837263845,
+     "lat": "35.3370395",
+     "lon": "139.4914031",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006078049896999,
+     "addresstype": "neighbourhood",
+     "name": "南藤沢",
+     "display_name": "南藤沢, 鵠沼石上, 藤沢市, 神奈川県, 251-8601, 日本",
+     "address": {
+      "neighbourhood": "南藤沢",
+      "quarter": "鵠沼石上",
+      "city": "藤沢市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "251-8601",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.3270395",
+      "35.3470395",
+      "139.4814031",
+      "139.5014031"
+     ]
+    },
+    {
+     "place_id": 262707854,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 306137743,
+     "lat": "35.3366379",
+     "lon": "139.4901028",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006078049896997051,
+     "addresstype": "highway",
+     "name": "南藤沢",
+     "display_name": "南藤沢, 鵠沼石上, 藤沢市, 神奈川県, 251-0025, 日本",
+     "address": {
+      "highway": "南藤沢",
+      "neighbourhood": "南藤沢",
+      "quarter": "鵠沼石上",
+      "city": "藤沢市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "251-0025",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.3365879",
+      "35.3366879",
+      "139.4900528",
+      "139.4901528"
+     ]
+    }
+   ]
+  }
+ ]
+}

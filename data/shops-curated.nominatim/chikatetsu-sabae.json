@@ -1,0 +1,19 @@
+{
+ "id": "chikatetsu-sabae",
+ "asked": [
+  {
+   "q": "福井県鯖江市下河端町4-17-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E4%BA%95%E7%9C%8C%E9%AF%96%E6%B1%9F%E5%B8%82%E4%B8%8B%E6%B2%B3%E7%AB%AF%E7%94%BA4-17-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:34.810Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "福井県鯖江市下河端町4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E4%BA%95%E7%9C%8C%E9%AF%96%E6%B1%9F%E5%B8%82%E4%B8%8B%E6%B2%B3%E7%AB%AF%E7%94%BA4%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:11:36.819Z",
+   "status": 200,
+   "results": []
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "seibado-yako",
+ "asked": [
+  {
+   "q": "神奈川県横浜市鶴見区矢向5丁目8-42",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%E7%9F%A2%E5%90%915%E4%B8%81%E7%9B%AE8-42&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:50.465Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県横浜市鶴見区矢向5丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%E7%9F%A2%E5%90%915%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:51.925Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 271327696,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8780565020,
+     "lat": "35.5380694",
+     "lon": "139.6828771",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006833066300448,
+     "addresstype": "neighbourhood",
+     "name": "矢向五丁目",
+     "display_name": "矢向五丁目, 鶴見区, 横浜市, 神奈川県, 231-0017, 日本",
+     "address": {
+      "neighbourhood": "矢向五丁目",
+      "suburb": "鶴見区",
+      "city": "横浜市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "231-0017",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.5280694",
+      "35.5480694",
+      "139.6728771",
+      "139.6928771"
+     ]
+    }
+   ]
+  }
+ ]
+}

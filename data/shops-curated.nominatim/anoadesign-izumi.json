@@ -1,0 +1,50 @@
+{
+ "id": "anoadesign-izumi",
+ "asked": [
+  {
+   "q": "大阪府和泉市府中町1-9-1",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%92%8C%E6%B3%89%E5%B8%82%E5%BA%9C%E4%B8%AD%E7%94%BA1-9-1&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:09.311Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府和泉市府中町1丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%92%8C%E6%B3%89%E5%B8%82%E5%BA%9C%E4%B8%AD%E7%94%BA1%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:12:11.320Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268332903,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 8752306932,
+     "lat": "34.4869624",
+     "lon": "135.4247105",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08005460822461277,
+     "addresstype": "neighbourhood",
+     "name": "府中町一丁目",
+     "display_name": "府中町一丁目, 和泉市, 大阪府, 594-0076, 日本",
+     "address": {
+      "neighbourhood": "府中町一丁目",
+      "city": "和泉市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "594-0076",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.4769624",
+      "34.4969624",
+      "135.4147105",
+      "135.4347105"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "hobbystation-honatsugi",
+ "asked": [
+  {
+   "q": "神奈川県厚木市中町4丁目14-6",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%8E%9A%E6%9C%A8%E5%B8%82%E4%B8%AD%E7%94%BA4%E4%B8%81%E7%9B%AE14-6&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:24.628Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "神奈川県厚木市中町4丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%8E%9A%E6%9C%A8%E5%B8%82%E4%B8%AD%E7%94%BA4%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:26.661Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 265020454,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 15541372,
+     "lat": "35.4379270",
+     "lon": "139.3612850",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10671666819256884,
+     "addresstype": "neighbourhood",
+     "name": "中町四丁目",
+     "display_name": "中町四丁目, 中町, 厚木市, 神奈川県, 日本",
+     "address": {
+      "neighbourhood": "中町四丁目",
+      "hamlet": "中町",
+      "city": "厚木市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4353176",
+      "35.4393910",
+      "139.3600110",
+      "139.3634506"
+     ]
+    },
+    {
+     "place_id": 265777291,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5596005797,
+     "lat": "35.4382128",
+     "lon": "139.3619929",
+     "category": "highway",
+     "type": "bus_stop",
+     "place_rank": 30,
+     "importance": 0.00005000152590214416,
+     "addresstype": "highway",
+     "name": "中町四丁目",
+     "display_name": "中町四丁目, 国道129号, 恩名一丁目, 恩名, 厚木市, 神奈川県, 243-0016, 日本",
+     "address": {
+      "highway": "中町四丁目",
+      "road": "国道129号",
+      "neighbourhood": "恩名一丁目",
+      "hamlet": "恩名",
+      "city": "厚木市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "243-0016",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4381628",
+      "35.4382628",
+      "139.3619429",
+      "139.3620429"
+     ]
+    },
+    {
+     "place_id": 265513396,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 362467006,
+     "lat": "35.4368660",
+     "lon": "139.3601452",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00005000152590214416,
+     "addresstype": "highway",
+     "name": "中町四丁目",
+     "display_name": "中町四丁目, 田村町, 厚木市, 神奈川県, 243-0016, 日本",
+     "address": {
+      "highway": "中町四丁目",
+      "neighbourhood": "田村町",
+      "hamlet": "田村町",
+      "city": "厚木市",
+      "province": "神奈川県",
+      "ISO3166-2-lvl4": "JP-14",
+      "postcode": "243-0016",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.4368160",
+      "35.4369160",
+      "139.3600952",
+      "139.3601952"
+     ]
+    }
+   ]
+  }
+ ]
+}

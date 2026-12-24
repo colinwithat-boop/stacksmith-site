@@ -1,0 +1,51 @@
+{
+ "id": "masters-guild-hamamatsu",
+ "asked": [
+  {
+   "q": "静岡県浜松市中央区常盤町143-18",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B5%9C%E6%9D%BE%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%B8%B8%E7%9B%A4%E7%94%BA143-18&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:49.689Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "静岡県浜松市中央区常盤町",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B5%9C%E6%9D%BE%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%B8%B8%E7%9B%A4%E7%94%BA&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:51.777Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 262433611,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 18497377,
+     "lat": "34.7110440",
+     "lon": "137.7320550",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.36341195681131827,
+     "addresstype": "neighbourhood",
+     "name": "常盤町",
+     "display_name": "常盤町, 中央区, 浜松市, 静岡県, 430-0917, 日本",
+     "address": {
+      "neighbourhood": "常盤町",
+      "suburb": "中央区",
+      "city": "浜松市",
+      "province": "静岡県",
+      "ISO3166-2-lvl4": "JP-22",
+      "postcode": "430-0917",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.7092195",
+      "34.7128991",
+      "137.7304456",
+      "137.7340716"
+     ]
+    }
+   ]
+  }
+ ]
+}

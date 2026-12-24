@@ -1,0 +1,83 @@
+{
+ "id": "yellowsubmarine-namba-honten",
+ "asked": [
+  {
+   "q": "大阪府大阪市浪速区難波中2丁目1-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2%E4%B8%81%E7%9B%AE1-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:01.413Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "大阪府大阪市浪速区難波中2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:11:52.766Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 267991616,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "relation",
+     "osm_id": 16640319,
+     "lat": "34.6614225",
+     "lon": "135.5027072",
+     "category": "boundary",
+     "type": "administrative",
+     "place_rank": 22,
+     "importance": 0.10672395284962231,
+     "addresstype": "neighbourhood",
+     "name": "難波中二丁目",
+     "display_name": "難波中二丁目, 浪速区, 大阪市, 大阪府, 日本",
+     "address": {
+      "neighbourhood": "難波中二丁目",
+      "suburb": "浪速区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6592782",
+      "34.6636166",
+      "135.5002178",
+      "135.5051799"
+     ]
+    },
+    {
+     "place_id": 267990548,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 412489543,
+     "lat": "34.6631507",
+     "lon": "135.5030165",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00005728618295562703,
+     "addresstype": "highway",
+     "name": "難波中2丁目",
+     "display_name": "難波中2丁目, 蔵前通, 難波中二丁目, 浪速区, 大阪市, 大阪府, 542-8503, 日本",
+     "address": {
+      "highway": "難波中2丁目",
+      "road": "蔵前通",
+      "neighbourhood": "難波中二丁目",
+      "suburb": "浪速区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "542-8503",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6631007",
+      "34.6632007",
+      "135.5029665",
+      "135.5030665"
+     ]
+    }
+   ]
+  }
+ ]
+}

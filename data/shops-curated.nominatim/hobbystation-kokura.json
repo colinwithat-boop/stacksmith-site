@@ -1,0 +1,183 @@
+{
+ "id": "hobbystation-kokura",
+ "asked": [
+  {
+   "q": "福岡県北九州市小倉北区浅野2-14-5",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E6%B5%85%E9%87%8E2-14-5&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:00.099Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 270006295,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5875685175,
+     "lat": "33.8876027",
+     "lon": "130.8848792",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00006584191653310472,
+     "addresstype": "shop",
+     "name": "らしんばん",
+     "display_name": "らしんばん, 5, 小倉北区, 北九州市, 福岡県, 802-0001, 日本",
+     "address": {
+      "shop": "らしんばん",
+      "house_number": "5",
+      "administrative": "小倉北区",
+      "city": "北九州市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "802-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.8875527",
+      "33.8876527",
+      "130.8848292",
+      "130.8849292"
+     ]
+    },
+    {
+     "place_id": 269840085,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5858930490,
+     "lat": "33.8874563",
+     "lon": "130.8846988",
+     "category": "shop",
+     "type": "hobby",
+     "place_rank": 30,
+     "importance": 0.00006584191653310472,
+     "addresstype": "shop",
+     "name": "ゲーマーズ",
+     "display_name": "ゲーマーズ, 5, 小倉北区, 北九州市, 福岡県, 802-0001, 日本",
+     "address": {
+      "shop": "ゲーマーズ",
+      "house_number": "5",
+      "administrative": "小倉北区",
+      "city": "北九州市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "802-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.8874063",
+      "33.8875063",
+      "130.8846488",
+      "130.8847488"
+     ]
+    },
+    {
+     "place_id": 269971628,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 5875272471,
+     "lat": "33.8876344",
+     "lon": "130.8847591",
+     "category": "shop",
+     "type": "books",
+     "place_rank": 30,
+     "importance": 0.00006584191653310472,
+     "addresstype": "shop",
+     "name": "メロンブックス",
+     "display_name": "メロンブックス, 5, 小倉北区, 北九州市, 福岡県, 802-0001, 日本",
+     "address": {
+      "shop": "メロンブックス",
+      "house_number": "5",
+      "administrative": "小倉北区",
+      "city": "北九州市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "802-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.8875844",
+      "33.8876844",
+      "130.8847091",
+      "130.8848091"
+     ]
+    }
+   ]
+  },
+  {
+   "q": "福岡県北九州市小倉北区浅野2丁目",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E6%B5%85%E9%87%8E2%E4%B8%81%E7%9B%AE&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-18T03:12:01.691Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268992293,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 7713002938,
+     "lat": "33.8877591",
+     "lon": "130.8862156",
+     "category": "place",
+     "type": "neighbourhood",
+     "place_rank": 24,
+     "importance": 0.08006584191653313,
+     "addresstype": "neighbourhood",
+     "name": "浅野二丁目",
+     "display_name": "浅野二丁目, 長浜町, 小倉北区, 北九州市, 福岡県, 802-0001, 日本",
+     "address": {
+      "neighbourhood": "浅野二丁目",
+      "quarter": "長浜町",
+      "suburb": "小倉北区",
+      "city": "北九州市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "802-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.8777591",
+      "33.8977591",
+      "130.8762156",
+      "130.8962156"
+     ]
+    },
+    {
+     "place_id": 268908578,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 772375143,
+     "lat": "33.8884954",
+     "lon": "130.8805228",
+     "category": "highway",
+     "type": "traffic_signals",
+     "place_rank": 30,
+     "importance": 0.00006584191653310472,
+     "addresstype": "highway",
+     "name": "浅野二丁目",
+     "display_name": "浅野二丁目, 小倉港線, 京町二丁目, 船頭町, 小倉北区, 北九州市, 福岡県, 802-0001, 日本",
+     "address": {
+      "highway": "浅野二丁目",
+      "road": "小倉港線",
+      "neighbourhood": "京町二丁目",
+      "quarter": "船頭町",
+      "suburb": "小倉北区",
+      "city": "北九州市",
+      "province": "福岡県",
+      "ISO3166-2-lvl4": "JP-40",
+      "postcode": "802-0001",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "33.8884454",
+      "33.8885454",
+      "130.8804728",
+      "130.8805728"
+     ]
+    }
+   ]
+  }
+ ]
+}

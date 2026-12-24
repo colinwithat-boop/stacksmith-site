@@ -1,0 +1,46 @@
+{
+ "id": "mint-games-shinsaibashi",
+ "asked": [
+  {
+   "q": "大阪府大阪市中央区西心斎橋1-6-14",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B1-6-14&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:07:41.072Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 268442413,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "node",
+     "osm_id": 6158559896,
+     "lat": "34.6725549",
+     "lon": "135.4988027",
+     "category": "amenity",
+     "type": "restaurant",
+     "place_rank": 30,
+     "importance": 0.00005728618295562703,
+     "addresstype": "amenity",
+     "name": "サイゼリヤ",
+     "display_name": "サイゼリヤ, 14, 西心斎橋一丁目, 中央区, 大阪市, 大阪府, 542-0086, 日本",
+     "address": {
+      "amenity": "サイゼリヤ",
+      "house_number": "14",
+      "administrative": "西心斎橋一丁目",
+      "suburb": "中央区",
+      "city": "大阪市",
+      "province": "大阪府",
+      "ISO3166-2-lvl4": "JP-27",
+      "postcode": "542-0086",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "34.6725049",
+      "34.6726049",
+      "135.4987527",
+      "135.4988527"
+     ]
+    }
+   ]
+  }
+ ]
+}

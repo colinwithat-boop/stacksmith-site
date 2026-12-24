@@ -1,0 +1,19 @@
+{
+ "id": "edoya-yachiyo",
+ "asked": [
+  {
+   "q": "茨城県結城郡八千代町菅谷283-3",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%B5%90%E5%9F%8E%E9%83%A1%E5%85%AB%E5%8D%83%E4%BB%A3%E7%94%BA%E8%8F%85%E8%B0%B7283-3&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:56.740Z",
+   "status": 200,
+   "results": []
+  },
+  {
+   "q": "茨城県結城郡八千代町菅谷",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%B5%90%E5%9F%8E%E9%83%A1%E5%85%AB%E5%8D%83%E4%BB%A3%E7%94%BA%E8%8F%85%E8%B0%B7&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:09:58.549Z",
+   "status": 200,
+   "results": []
+  }
+ ]
+}

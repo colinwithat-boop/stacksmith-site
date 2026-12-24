@@ -1,0 +1,45 @@
+{
+ "id": "famicom-kun-tachikawa",
+ "asked": [
+  {
+   "q": "東京都立川市曙町2-4-9",
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%B7%9D%E5%B8%82%E6%9B%99%E7%94%BA2-4-9&format=jsonv2&countrycodes=jp&addressdetails=1&limit=3&accept-language=ja",
+   "at": "2026-12-24T03:10:19.311Z",
+   "status": 200,
+   "results": [
+    {
+     "place_id": 264541396,
+     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+     "osm_type": "way",
+     "osm_id": 823068851,
+     "lat": "35.6990473",
+     "lon": "139.4119461",
+     "category": "building",
+     "type": "commercial",
+     "place_rank": 30,
+     "importance": 0.00008593499656667457,
+     "addresstype": "building",
+     "name": "小町ビル",
+     "display_name": "小町ビル, 9, 曙町二丁目, 曙町, 立川市, 東京, 190-0012, 日本",
+     "address": {
+      "building": "小町ビル",
+      "house_number": "9",
+      "administrative": "曙町二丁目",
+      "quarter": "曙町",
+      "city": "立川市",
+      "ISO3166-2-lvl4": "JP-13",
+      "postcode": "190-0012",
+      "country": "日本",
+      "country_code": "jp"
+     },
+     "boundingbox": [
+      "35.6989090",
+      "35.6991327",
+      "139.4119081",
+      "139.4119859"
+     ]
+    }
+   ]
+  }
+ ]
+}
