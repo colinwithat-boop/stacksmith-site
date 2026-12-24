@@ -36,6 +36,7 @@ import {
   COL,
   countByCountry,
   isListed,
+  lostShare,
   mergeShops,
   osmRow,
   overpassProblem,
@@ -76,6 +77,8 @@ const OVERPASS = (process.env.SHOPS_OVERPASS || 'https://overpass.private.coffee
   });
 /** A week's OSM stores may not fall below this share of the committed file's (a cut-short answer). */
 const MIN_RATIO = Number(process.env.SHOPS_MIN_RATIO || '0.8');
+/** Nor may more than this share of the committed file's OSM stores be gone from the map (an old copy of it). */
+const MAX_LOST = Number(process.env.SHOPS_MAX_LOST || '0.05');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -130,7 +133,7 @@ async function askOverpass() {
                 signal: AbortSignal.timeout(300_000),
               });
         const text = await res.text();
-        const problem = res.ok ? overpassProblem(text, res.headers.get('content-type') ?? '') : `${res.status}`;
+        const problem = res.ok ? overpassProblem(text, res.headers.get('content-type') ?? '', Date.now()) : `${res.status}`;
         if (!problem) {
           console.log(`Overpass: ${url} answered in ${((Date.now() - started) / 1000).toFixed(0)} s (${(text.length / 1e6).toFixed(2)} MB).`);
           return text;
@@ -193,6 +196,14 @@ if (zoneless.length) {
 
 const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : null;
 if (previous?.shops?.length) {
+  const lost = lostShare(
+    previous.shops.filter((r) => r[COL.source] === 'osm').map((r) => r[COL.osm]),
+    osmRows.map((r) => r.osm),
+  );
+  if (lost > MAX_LOST) {
+    console.error(`::error::${(lost * 100).toFixed(1)}% of the committed file's OSM stores are gone (over ${MAX_LOST * 100}%): an old copy of the map? Nothing written.`);
+    process.exit(1);
+  }
   const before = previous.shops.filter((r) => r[COL.source] === 'osm').length;
   const now = merged.rows.filter((r) => r.source === 'osm').length;
   if (before && now < before * MIN_RATIO) {

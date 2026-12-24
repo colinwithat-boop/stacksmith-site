@@ -145,7 +145,7 @@ export function overpassQuery() {
  * out-of-memory into the JSON's `remark`, both of which would otherwise
  * read as "no stores".
  */
-export function overpassProblem(text, contentType = '') {
+export function overpassProblem(text, contentType = '', now = null) {
   if (!/json/i.test(contentType) && !/^\s*\{/.test(text)) {
     const err = /<strong[^>]*>Error<\/strong>:\s*([^<]*)/i.exec(text);
     return `not JSON (${contentType || 'no content type'})${err ? `: ${err[1].trim()}` : ''}`;
@@ -158,7 +158,18 @@ export function overpassProblem(text, contentType = '') {
   }
   if (typeof json.remark === 'string' && /error|timed out|out of memory|runtime/i.test(json.remark)) return `remark: ${json.remark}`;
   if (!Array.isArray(json.elements)) return 'no elements';
+  const base = Date.parse(json.osm3s?.timestamp_osm_base ?? '');
+  if (now !== null && !(now - base <= MAX_AGE_DAYS * 86_400_000)) return `old data (${json.osm3s?.timestamp_osm_base ?? 'no date'})`;
   return null;
+}
+
+/** An Overpass copy of the map may be this old. On 2026-12-24 a mirror answered from one months behind. */
+const MAX_AGE_DAYS = 14;
+
+/** The share of the last file's OSM stores the map no longer has: about 0.4% in a normal week, 15% from the old copy. */
+export function lostShare(previousOsm, osmNow) {
+  const now = new Set(osmNow);
+  return previousOsm.length ? previousOsm.filter((x) => !now.has(x)).length / previousOsm.length : 0;
 }
 
 /** An Overpass answer split into the stores' elements and the stations. */

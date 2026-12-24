@@ -25,6 +25,7 @@ import {
   COL,
   FIELDS,
   isListed,
+  lostShare,
   HARERUYA_CLOSED,
   HARERUYA_SHOPS,
   OSM_CREDIT,
@@ -190,6 +191,12 @@ check('Overpass: the query is one; an error page or a remark is not data', () =>
   assert.match(overpassProblem('<html><body><p><strong style="color:#FF0000">Error</strong>: runtime error: open64: 2 No such file</p></body></html>', 'text/html; charset=utf-8'), /runtime error/);
   assert.match(overpassProblem('{"elements":[],"remark":"runtime error: Query timed out in \\"query\\" at line 3 after 241 seconds."}', 'application/json'), /timed out/);
   assert.equal(overpassProblem('{"elements":[]}', 'application/json'), null);
+  const at = (day) => overpassProblem(JSON.stringify({ osm3s: { timestamp_osm_base: day }, elements: [] }), 'application/json', Date.parse('2026-12-24T04:00:00Z'));
+  assert.equal(at('2026-12-20T00:00:00Z'), null);
+  assert.match(at('2026-07-01T00:00:00Z'), /old data/);
+  assert.match(at(undefined), /old data \(no date\)/);
+  assert.equal(lostShare(['node/1', 'node/2', 'node/3', 'node/4'], ['node/1', 'node/2', 'node/3', 'node/9']), 0.25);
+  assert.equal(lostShare([], ['node/1']), 0);
   assert.equal(overpassProblem(read('overpass-sample.json'), 'application/json'), null);
 });
 
