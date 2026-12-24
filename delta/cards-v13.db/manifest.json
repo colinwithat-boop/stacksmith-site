@@ -2,14 +2,6 @@
  "v": 1,
  "db": "cards-v13.db",
  "sets": {
-  "nac": {
-   "count": 4,
-   "bundleCount": 0,
-   "scryfallCount": 4,
-   "cards": "nac.json",
-   "sigs": "nac.bin",
-   "records": 4
-  },
   "nau": {
    "count": 24,
    "bundleCount": 0,
@@ -18,12 +10,12 @@
    "sigs": "nau.bin",
    "records": 24
   },
-  "pw27": {
+  "nac": {
    "count": 4,
    "bundleCount": 0,
    "scryfallCount": 4,
-   "cards": "pw27.json",
-   "sigs": "pw27.bin",
+   "cards": "nac.json",
+   "sigs": "nac.bin",
    "records": 4
   },
   "pf27": {
@@ -34,13 +26,29 @@
    "sigs": "pf27.bin",
    "records": 1
   },
-  "trc": {
-   "count": 515,
-   "bundleCount": 41,
-   "scryfallCount": 556,
-   "cards": "trc.json",
-   "sigs": "trc.bin",
-   "records": 515
+  "pw27": {
+   "count": 4,
+   "bundleCount": 0,
+   "scryfallCount": 4,
+   "cards": "pw27.json",
+   "sigs": "pw27.bin",
+   "records": 4
+  },
+  "ttrk": {
+   "count": 26,
+   "bundleCount": 1,
+   "scryfallCount": 27,
+   "cards": "ttrk.json",
+   "sigs": "ttrk.bin",
+   "records": 26
+  },
+  "trk": {
+   "count": 451,
+   "bundleCount": 135,
+   "scryfallCount": 587,
+   "cards": "trk.json",
+   "sigs": "trk.bin",
+   "records": 451
   },
   "ttrc": {
    "count": 14,
@@ -58,21 +66,13 @@
    "sigs": "sds.bin",
    "records": 29
   },
-  "ttrk": {
-   "count": 26,
-   "bundleCount": 1,
-   "scryfallCount": 27,
-   "cards": "ttrk.json",
-   "sigs": "ttrk.bin",
-   "records": 26
-  },
-  "trk": {
-   "count": 451,
-   "bundleCount": 135,
-   "scryfallCount": 587,
-   "cards": "trk.json",
-   "sigs": "trk.bin",
-   "records": 451
+  "trc": {
+   "count": 515,
+   "bundleCount": 41,
+   "scryfallCount": 556,
+   "cards": "trc.json",
+   "sigs": "trc.bin",
+   "records": 515
   },
   "slz": {
    "count": 17,
@@ -179,12 +179,12 @@
    "records": 2
   },
   "sld": {
-   "count": 98,
+   "count": 101,
    "bundleCount": 2843,
-   "scryfallCount": 2941,
+   "scryfallCount": 2944,
    "cards": "sld.json",
    "sigs": "sld.bin",
-   "records": 107
+   "records": 111
   },
   "hho": {
    "count": 2,
