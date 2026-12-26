@@ -2,16 +2,8 @@
   "v": 1,
   "stores": {
     "bigmagic-akihabara": {
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "events": [
-        {
-          "storeId": "bigmagic-akihabara",
-          "title": "Star Trek Standard Showdown",
-          "date": "2026-12-25",
-          "time": "17:00",
-          "format": "Standard",
-          "website": "https://mtg.bigweb.co.jp/shop/akihabara#bmakiba-sch"
-        },
         {
           "storeId": "bigmagic-akihabara",
           "title": "Star Trek Standard Showdown",
@@ -56,34 +48,8 @@
       ]
     },
     "bigmagic-ikebukuro": {
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "events": [
-        {
-          "storeId": "bigmagic-ikebukuro",
-          "title": "MTG マジックリーグ",
-          "date": "2026-12-25",
-          "time": "17:00",
-          "fee": "¥200",
-          "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
-        },
-        {
-          "storeId": "bigmagic-ikebukuro",
-          "title": "MTG FNMスタンダード",
-          "date": "2026-12-25",
-          "time": "19:00",
-          "format": "Standard",
-          "fee": "¥500",
-          "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
-        },
-        {
-          "storeId": "bigmagic-ikebukuro",
-          "title": "MTG FNMモダン",
-          "date": "2026-12-25",
-          "time": "20:00",
-          "format": "Modern",
-          "fee": "¥500",
-          "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
-        },
         {
           "storeId": "bigmagic-ikebukuro",
           "title": "MTG スタンダードショーダウン",
@@ -293,7 +259,7 @@
       ]
     },
     "bigmagic-nagoya": {
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "events": [
         {
           "storeId": "bigmagic-nagoya",
