@@ -168,15 +168,6 @@
         },
         {
           "storeId": "bigmagic-ikebukuro",
-          "title": "MTG スタンダードショーダウン",
-          "date": "2027-01-31",
-          "time": "17:00",
-          "format": "Standard",
-          "fee": "¥500",
-          "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
-        },
-        {
-          "storeId": "bigmagic-ikebukuro",
           "title": "MTG FNMスタンダード",
           "date": "2027-02-05",
           "time": "19:00",
