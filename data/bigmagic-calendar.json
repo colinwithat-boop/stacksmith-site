@@ -2,7 +2,7 @@
   "v": 1,
   "stores": {
     "bigmagic-akihabara": {
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "events": [
         {
           "storeId": "bigmagic-akihabara",
@@ -48,7 +48,7 @@
       ]
     },
     "bigmagic-ikebukuro": {
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "events": [
         {
           "storeId": "bigmagic-ikebukuro",
@@ -247,11 +247,20 @@
           "format": "Modern",
           "fee": "¥500",
           "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
+        },
+        {
+          "storeId": "bigmagic-ikebukuro",
+          "title": "MTG スタンダードショーダウン",
+          "date": "2027-02-28",
+          "time": "17:00",
+          "format": "Standard",
+          "fee": "¥500",
+          "website": "https://mtg.bigweb.co.jp/shop/ikebukuro#bmikebukuro-sch"
         }
       ]
     },
     "bigmagic-nagoya": {
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "events": []
     }
   }
