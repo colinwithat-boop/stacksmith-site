@@ -1,7 +1,16 @@
 {
  "v": 1,
  "db": "cards-v14.db",
- "sets": {},
+ "sets": {
+  "ttrk": {
+   "count": 12,
+   "bundleCount": 27,
+   "scryfallCount": 39,
+   "cards": "ttrk.json",
+   "sigs": "ttrk.bin",
+   "records": 0
+  }
+ },
  "locales": {
   "en": {
    "file": "en-bdc6274036ae7da2328b060d1eb5b19088e76dfce4e6c7b27da5ac35d57c70f2.json",
