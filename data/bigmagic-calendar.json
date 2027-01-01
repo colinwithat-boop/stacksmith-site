@@ -2,7 +2,7 @@
   "v": 1,
   "stores": {
     "bigmagic-akihabara": {
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "events": [
         {
           "storeId": "bigmagic-akihabara",
@@ -48,7 +48,7 @@
       ]
     },
     "bigmagic-ikebukuro": {
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "events": [
         {
           "storeId": "bigmagic-ikebukuro",
@@ -260,7 +260,7 @@
       ]
     },
     "bigmagic-nagoya": {
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "events": []
     }
   }
